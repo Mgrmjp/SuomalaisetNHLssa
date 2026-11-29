@@ -131,11 +131,25 @@ onDestroy(() => {
 
 <style>
 .vertical-ad-container {
+    --ad-label-space: 32px;
+    --ad-bottom-clearance: var(--site-notices-clearance, 1rem);
+    --ad-slot-height: clamp(
+        0px,
+        calc(100dvh - 1rem - var(--ad-label-space) - var(--ad-bottom-clearance)),
+        600px
+    );
     justify-items: center;
     gap: 8px;
     position: fixed;
     right: 1rem;
     top: 50%;
+    top: min(
+        50%,
+        calc(
+            100dvh - var(--ad-bottom-clearance) - (var(--ad-slot-height) + var(--ad-label-space)) /
+                2
+        )
+    );
     transform: translateY(-50%);
     z-index: 40;
     display: none;
@@ -154,20 +168,7 @@ onDestroy(() => {
 @media (min-width: 1728px) {
     .vertical-ad-container {
         display: grid;
-        position: fixed;
-        right: 1rem;
-        top: 50%;
-        transform: translateY(-50%);
         width: 160px;
-        max-height: 100vh;
-        max-height: 100dvh;
-        overflow: visible;
-    }
-
-    .ad-wrapper {
-        width: 160px;
-        height: 600px;
-        max-height: calc(100dvh - 2rem - 32px);
     }
 
     .ad-link {
@@ -181,7 +182,7 @@ onDestroy(() => {
     position: relative;
     width: 160px;
     height: 600px;
-    max-height: calc(100dvh - 2rem - 32px);
+    max-height: var(--ad-slot-height);
     background: #ffffff;
     border-radius: 0;
     border: 1px solid rgba(16, 24, 40, 0.12);

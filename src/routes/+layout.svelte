@@ -5,14 +5,20 @@ import { onMount } from 'svelte'
 import { base } from '$app/paths'
 import { page } from '$app/stores'
 import ErrorBoundary from '$lib/components/ui/ErrorBoundary.svelte'
+import SiteNotices from '$lib/components/ui/SiteNotices.svelte'
 import VerticalAd from '$lib/components/ui/VerticalAd.svelte'
 import VerticalAdLeft from '$lib/components/ui/VerticalAdLeft.svelte'
+import siteNotices from '$lib/config/site-notices.json'
 import { initializeGameData } from '$lib/stores/gameData.js'
 
 const { children } = $props()
+let previewNotices = $state(false)
 
 // Own the app-wide data lifecycle: start on mount, stop on dispose.
-onMount(() => initializeGameData())
+onMount(() => {
+    previewNotices = ['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname)
+    return initializeGameData()
+})
 
 const _siteUrl = 'https://suomalaisetnhlssa.fi'
 const _siteName = 'Suomalaiset NHL:ssä'
@@ -105,6 +111,7 @@ const _isDesignSystemExempt = $derived($page.route.id === '/ads')
 <div
     class="app-shell min-h-screen flex flex-col relative"
     class:design-system-exempt={_isDesignSystemExempt}
+    class:app-shell--site-notices={!_isDesignSystemExempt}
     style="color-scheme: light;"
 >
     <!-- Vertical Ad Sidebars -->
@@ -117,5 +124,19 @@ const _isDesignSystemExempt = $derived($page.route.id === '/ads')
             {@render children()}
         </ErrorBoundary>
     </main>
+    {#if !_isDesignSystemExempt}
+        <SiteNotices notices={siteNotices} preview={previewNotices} />
+    {/if}
     <!-- <Footer /> -->
 </div>
+
+<style>
+.app-shell--site-notices {
+    --site-notices-button-size: 2.75rem;
+    --site-notices-bottom: max(var(--space-4), env(safe-area-inset-bottom));
+    --site-notices-clearance: calc(
+        var(--site-notices-bottom) + var(--site-notices-button-size) + var(--space-2)
+    );
+    padding-bottom: var(--site-notices-clearance);
+}
+</style>

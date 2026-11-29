@@ -84,7 +84,7 @@
 }
 
 .card--compact .card__save-gauge--legendary .card__stat-value {
-    color: #9a6700;
+    color: var(--color-legendary-gold-text);
 }
 
 .card--compact .card__save-breakdown {
