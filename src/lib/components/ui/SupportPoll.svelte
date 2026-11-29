@@ -88,7 +88,6 @@ async function submit(choice: Answer) {
         {answer ? 'Kiitos vastauksestasi.' : ''}
     </p>
     {#if !answer}
-        <p>Vastaukset lasketaan yhteen.</p>
         <div class="support-poll__answers">
             {#each answers as choice (choice.value)}
                 <Button onclick={() => submit(choice)}>{choice.label}</Button>

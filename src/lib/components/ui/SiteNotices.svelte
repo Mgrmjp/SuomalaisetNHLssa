@@ -153,17 +153,10 @@ function handleEscape(event: KeyboardEvent) {
 .site-notices {
     --notice-right: max(var(--space-4), env(safe-area-inset-right));
     --notice-left: max(var(--space-4), env(safe-area-inset-left));
-    --notice-panel-offset: 0px;
     position: fixed;
     right: var(--notice-right);
     bottom: var(--site-notices-bottom);
     z-index: 50;
-}
-
-@media (min-width: 1728px) {
-    .site-notices {
-        --notice-panel-offset: calc(160px + var(--space-4));
-    }
 }
 
 .site-notices__launcher {
@@ -212,12 +205,9 @@ function handleEscape(event: KeyboardEvent) {
 
 .site-notices__panel {
     position: absolute;
-    right: var(--notice-panel-offset);
+    right: 0;
     bottom: calc(100% + var(--space-2));
-    width: min(
-        22rem,
-        calc(100vw - var(--notice-right) - var(--notice-panel-offset) - var(--notice-left))
-    );
+    width: min(22rem, calc(100vw - var(--notice-right) - var(--notice-left)));
     --panel-clearance: calc(
         var(--site-notices-clearance) + max(var(--space-4), env(safe-area-inset-top))
     );
@@ -233,6 +223,30 @@ function handleEscape(event: KeyboardEvent) {
     box-shadow: 0 6px 24px var(--accent-glow);
     color: var(--color-ink);
     font-size: 0.875rem;
+    transform-origin: bottom right;
+    transition:
+        opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+        display 0.18s allow-discrete;
+}
+
+.site-notices__panel[hidden] {
+    display: none;
+    opacity: 0;
+    transform: translateY(var(--space-2)) scale(0.92);
+}
+
+@starting-style {
+    .site-notices__panel:not([hidden]) {
+        opacity: 0;
+        transform: translateY(var(--space-2)) scale(0.92);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-notices__panel {
+        transition: none;
+    }
 }
 
 .site-notices__header {
