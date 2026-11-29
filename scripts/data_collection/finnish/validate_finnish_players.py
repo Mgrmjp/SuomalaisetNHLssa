@@ -18,66 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from config import FINNISH_CACHE_FILE
 from utils import load_json
 
-import requests
-
-
-def get_master_finnish_ids_from_api():
-    """
-    Fetch all Finnish player IDs from NHL Stats API.
-
-    Returns:
-        Dict mapping player_id -> {firstName, lastName, position, teamAbbrev}
-    """
-    players = {}
-
-    print("Fetching master Finnish player list from NHL Stats API...")
-
-    params = {"limit": -1, "cayenneExp": 'nationalityCode="FIN"'}
-
-    # Fetch skaters
-    try:
-        url = "https://api.nhle.com/stats/rest/en/skater/bios"
-        r = requests.get(url, params=params, timeout=15)
-        r.raise_for_status()
-        data = r.json()
-        for player in data.get("data", []):
-            player_id = player.get("playerId")
-            if player_id:
-                players[player_id] = {
-                    "firstName": player.get("firstName", ""),
-                    "lastName": player.get("lastName", ""),
-                    "position": player.get("positionCode", "N/A"),
-                    "teamAbbrev": player.get("teamAbbrev", ""),
-                }
-        print(f"   Found {len(players)} skaters")
-    except Exception as e:
-        print(f"   ❌ Error fetching skaters: {e}")
-        return None
-
-    # Fetch goalies
-    try:
-        url = "https://api.nhle.com/stats/rest/en/goalie/bios"
-        r = requests.get(url, params=params, timeout=15)
-        r.raise_for_status()
-        data = r.json()
-        goalie_count = 0
-        for player in data.get("data", []):
-            player_id = player.get("playerId")
-            if player_id:
-                players[player_id] = {
-                    "firstName": player.get("firstName", ""),
-                    "lastName": player.get("lastName", ""),
-                    "position": "G",
-                    "teamAbbrev": player.get("teamAbbrev", ""),
-                }
-                goalie_count += 1
-        print(f"   Found {goalie_count} goalies")
-    except Exception as e:
-        print(f"   ❌ Error fetching goalies: {e}")
-        return None
-
-    print(f"   Total: {len(players)} Finnish players\n")
-    return players
+from build_cache import get_master_finnish_players
 
 
 def validate_cache():
@@ -100,8 +41,8 @@ def validate_cache():
     print(f"Cache file: {FINNISH_CACHE_FILE}\n")
 
     # Fetch master list
-    master_players = get_master_finnish_ids_from_api()
-    if master_players is None:
+    master_players, complete = get_master_finnish_players()
+    if not complete:
         print("❌ Failed to fetch master list. Cannot validate.")
         return None, None, None
 

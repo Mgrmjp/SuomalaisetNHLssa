@@ -41,6 +41,7 @@ Use the virtual environment; these tests do not require live provider credential
 .venv/bin/python3 scripts/test_check_deployment.py
 .venv/bin/python3 scripts/data_collection/finnish/test_fetch_results.py
 .venv/bin/python3 scripts/data_collection/test_realtime_poll.py
+.venv/bin/python3 scripts/data_collection/finnish/test_build_cache.py
 .venv/bin/python3 scripts/data_collection/finnish/test_sync_roster.py
 .venv/bin/python3 scripts/data_collection/finnish/test_prospects_cache.py
 ```

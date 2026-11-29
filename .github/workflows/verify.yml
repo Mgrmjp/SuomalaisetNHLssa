@@ -91,6 +91,9 @@ jobs:
       - name: Roster sync field-preservation tests
         run: python scripts/data_collection/finnish/test_sync_roster.py
 
+      - name: Finnish roster pagination tests
+        run: python scripts/data_collection/finnish/test_build_cache.py
+
       - name: Prospects cache guard tests
         run: python scripts/data_collection/finnish/test_prospects_cache.py
 

@@ -33,7 +33,7 @@ npm run prebuild
 
 For a stale local points leaderboard or player-season table, run `npm run data:stats` and reload the page. `npm run dev` and `npm run build:quick` use the existing snapshots; they do not refresh season statistics. The update time in `static/data/player-stats/metadata.json` records collection time.
 
-The cache builder owns the internal Finnish-player cache. The sync step publishes the master roster, preserving inactive-player `lastTeam` and `gamesPlayed`. The Node prebuild scripts enrich season stats and inactive-player history. They are also invoked by `npm run build`.
+The cache builder owns the internal Finnish-player cache. The builder and validator fetch all pages of NHL skater and goalie bios and deduplicate by player ID. The builder prunes IDs only after both paginated lists pass validation. The sync step publishes the master roster, preserving inactive-player `lastTeam` and `gamesPlayed`. The Node prebuild scripts enrich season stats and inactive-player history. They are also invoked by `npm run build`.
 
 Player totals and team membership change over time; inspect the generated files rather than assuming a fixed roster size. See [Name correction](NAME_CORRECTION.md) before changing normalization.
 

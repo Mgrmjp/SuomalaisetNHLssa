@@ -33,77 +33,80 @@ NHL_API_BASE = "https://api-web.nhle.com"
 NHL_STATS_API = "https://api.nhle.com/stats/rest/en"
 
 
-def get_master_finnish_players():
-    """
-    Fetch ALL Finnish players (skaters and goalies) from NHL Stats API.
-
-    This uses nationalityCode="FIN" which correctly identifies all Finnish players
-    regardless of birth country or current team assignment.
-
-    Returns:
-        Tuple of (player_ids_dict, is_reliable)
-        - player_ids_dict: {player_id: {firstName, lastName, position, teamAbbrev}}
-        - is_reliable: True if both skater and goalie endpoints succeeded
-    """
+def fetch_finnish_bios(kind):
+    """Read and validate every page before returning player IDs for one position group."""
+    url = f"{NHL_STATS_API}/{kind}/bios"
+    page_size = 100
     players = {}
-    skaters_ok = False
-    goalies_ok = False
+    start = 0
+    total = None
+    previous_id = 0
+
+    while total is None or start < total:
+        response = requests.get(
+            url,
+            params={
+                "limit": page_size,
+                "start": start,
+                "sort": '[{"property":"playerId","direction":"ASC"}]',
+                "cayenneExp": 'nationalityCode="FIN"',
+            },
+            timeout=15,
+        )
+        response.raise_for_status()
+        payload = response.json()
+        if not isinstance(payload, dict):
+            raise ValueError(f"Invalid bios response at offset {start}")
+
+        reported_total = payload.get("total")
+        if type(reported_total) is not int or reported_total <= 0:
+            raise ValueError(f"Invalid bios row total at offset {start}")
+        if total is not None and reported_total != total:
+            raise ValueError(f"Bios row total changed at offset {start}")
+        total = reported_total
+
+        rows = payload.get("data")
+        if not isinstance(rows, list) or len(rows) != min(page_size, total - start):
+            raise ValueError(f"Incomplete bios page at offset {start}")
+
+        for row in rows:
+            player_id = row.get("playerId") if isinstance(row, dict) else None
+            if type(player_id) is not int or player_id <= 0 or player_id < previous_id:
+                raise ValueError(f"Invalid or out-of-order player ID at offset {start}")
+            previous_id = player_id
+            players[player_id] = {
+                "firstName": row.get("firstName", ""),
+                "lastName": row.get("lastName", ""),
+                "position": "G" if kind == "goalie" else row.get("positionCode", "N/A"),
+                "teamAbbrev": row.get("teamAbbrev", ""),
+                "birthCountry": row.get("birthCountry", ""),
+                "nationalityCode": row.get("nationalityCode", ""),
+            }
+
+        # The endpoint totals and offsets count rows. Multiple rows can share a player ID.
+        start += len(rows)
+
+    return players
+
+
+def get_master_finnish_players():
+    """Return Finnish players and whether both bios lists were collected in full."""
+    players = {}
+    complete = True
 
     print("Fetching master list of Finnish players from NHL Stats API...")
+    for kind in ("skater", "goalie"):
+        try:
+            bios = fetch_finnish_bios(kind)
+        except (requests.RequestException, ValueError) as error:
+            print(f"   ❌ Error fetching {kind} bios: {error}")
+            complete = False
+        else:
+            players.update(bios)
+            print(f"   Found {len(bios)} {kind}s")
 
-    # Fetch skaters
-    skater_url = f"{NHL_STATS_API}/skater/bios"
-    params = {"limit": -1, "cayenneExp": 'nationalityCode="FIN"'}
-
-    try:
-        r = requests.get(skater_url, params=params, timeout=15)
-        r.raise_for_status()
-        data = r.json()
-        count = 0
-        for player in data.get("data", []):
-            player_id = player.get("playerId")
-            if player_id:
-                players[player_id] = {
-                    "firstName": player.get("firstName", ""),
-                    "lastName": player.get("lastName", ""),
-                    "position": player.get("positionCode", "N/A"),
-                    "teamAbbrev": player.get("teamAbbrev", ""),
-                    "birthCountry": player.get("birthCountry", ""),
-                    "nationalityCode": player.get("nationalityCode", ""),
-                }
-                count += 1
-        print(f"   Found {count} skaters")
-        skaters_ok = True
-    except Exception as e:
-        print(f"   ❌ Error fetching skaters: {e}")
-
-    # Fetch goalies
-    goalie_url = f"{NHL_STATS_API}/goalie/bios"
-    try:
-        r = requests.get(goalie_url, params=params, timeout=15)
-        r.raise_for_status()
-        data = r.json()
-        count = 0
-        for player in data.get("data", []):
-            player_id = player.get("playerId")
-            if player_id:
-                players[player_id] = {
-                    "firstName": player.get("firstName", ""),
-                    "lastName": player.get("lastName", ""),
-                    "position": "G",
-                    "teamAbbrev": player.get("teamAbbrev", ""),
-                    "birthCountry": player.get("birthCountry", ""),
-                    "nationalityCode": player.get("nationalityCode", ""),
-                }
-                count += 1
-        print(f"   Found {count} goalies")
-        goalies_ok = True
-    except Exception as e:
-        print(f"   ❌ Error fetching goalies: {e}")
-
-    is_reliable = skaters_ok and goalies_ok and len(players) > 0
     print(f"   Total unique Finnish players: {len(players)}\n")
-    return players, is_reliable
+    return players, complete
 
 
 def get_current_nhl_rosters():
