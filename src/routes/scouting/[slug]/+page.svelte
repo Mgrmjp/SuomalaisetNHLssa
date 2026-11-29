@@ -72,11 +72,11 @@ const breadcrumbSchema = $derived({
     <meta property="og:description" content={data.metadata.description} />
     <meta property="og:type" content="article" />
     <meta property="og:url" content={data.metadata.url} />
-    <meta property="og:image" content="https://suomalaisetnhlssa.fi/og-image.svg" />
+    <meta property="og:image" content="https://suomalaisetnhlssa.fi/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={data.metadata.pageTitle} />
     <meta name="twitter:description" content={data.metadata.description} />
-    <meta name="twitter:image" content="https://suomalaisetnhlssa.fi/og-image.svg" />
+    <meta name="twitter:image" content="https://suomalaisetnhlssa.fi/og-image.png" />
 
     {@html jsonLdScript(articleSchema)}
     {@html jsonLdScript(breadcrumbSchema)}

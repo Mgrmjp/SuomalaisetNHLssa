@@ -16,6 +16,7 @@ onMount(() => initializeGameData())
 
 const _siteUrl = 'https://suomalaisetnhlssa.fi'
 const _siteName = 'Suomalaiset NHL:ssä'
+const _socialImage = `${_siteUrl}/og-image.png`
 const _defaultDescription =
     'Miten suomalaisilla kulkee NHL:ssä? Tutki päivän ottelut, pisteet ja onnistumiset.'
 const _canonicalUrl = $derived(
@@ -35,7 +36,7 @@ const _isDesignSystemExempt = $derived($page.route.id === '/ads')
     <meta property="og:site_name" content={_siteName} />
     <meta property="og:locale" content="fi_FI" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="{_siteUrl}/og-image.svg" />
+    <meta property="og:image" content={_socialImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
@@ -47,7 +48,7 @@ const _isDesignSystemExempt = $derived($page.route.id === '/ads')
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={_siteName} />
     <meta name="twitter:description" content={_defaultDescription} />
-    <meta name="twitter:image" content="{_siteUrl}/og-image.svg" />
+    <meta name="twitter:image" content={_socialImage} />
     <meta
         name="twitter:image:alt"
         content="Suomalaiset NHL:ssä - Suomalaisten NHL-pelaajien tilastot"
@@ -60,7 +61,7 @@ const _isDesignSystemExempt = $derived($page.route.id === '/ads')
     <link rel="alternate" hreflang="fi" href={_canonicalUrl} />
     <link rel="alternate" hreflang="x-default" href={_canonicalUrl} />
 
-    <link rel="icon" type="image/svg+xml" href={base + '/logo.svg'} />
+    <link rel="icon" type="image/svg+xml" href={base + '/logo.svg?v=2'} sizes="any" />
 
     <!-- Note: Google Fonts loaded in app.html with async pattern -->
 

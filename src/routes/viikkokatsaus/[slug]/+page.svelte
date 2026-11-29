@@ -18,7 +18,7 @@ const articleDescription = $derived(
     data.article.excerpt ||
         `Viikon ${data.article.week} katsaus suomalaisten NHL-pelaajien menestykseen.`
 )
-const articleImage = 'https://suomalaisetnhlssa.fi/og-image.svg'
+const articleImage = 'https://suomalaisetnhlssa.fi/og-image.png'
 
 function formatDate(dateStr) {
     return new Date(dateStr).toLocaleDateString('fi-FI', {
