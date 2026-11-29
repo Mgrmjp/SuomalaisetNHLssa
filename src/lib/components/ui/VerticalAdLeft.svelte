@@ -18,6 +18,11 @@ const ads = [
         src: 'https://track.adtraction.com/t/t?a=1875158502&as=2038972948&t=1&tk=1&i=1',
         alt: 'Mainos',
     },
+    {
+        href: 'https://on.kahvikaveri.fi/t/t?a=1895089437&as=2038972948&t=2&tk=1',
+        src: 'https://track.adtraction.com/t/t?a=1895089437&as=2038972948&t=1&tk=1&i=1',
+        alt: 'Kahvikaveri',
+    },
 ]
 
 let currentAdIndex = 0
