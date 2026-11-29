@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:52:12Z",
+  "updatedAt": "2026-11-29T13:10:17Z",
   "games": [
     {
       "gameId": 2026020428,
@@ -10,6 +10,10 @@
         {
           "name": "Olli Määttä",
           "team": "MIN"
+        },
+        {
+          "name": "Teuvo Teravainen",
+          "team": "CHI"
         }
       ]
     },
@@ -56,7 +60,27 @@
       "homeTeam": "NYR",
       "finnishPlayers": [
         {
+          "name": "Jesperi Kotkaniemi",
+          "team": "CAR"
+        },
+        {
+          "name": "Juuso Välimäki",
+          "team": "CAR"
+        },
+        {
+          "name": "Sebastian Aho",
+          "team": "CAR"
+        },
+        {
+          "name": "Eeli Tolvanen",
+          "team": "NYR"
+        },
+        {
           "name": "Joonas Korpisalo",
+          "team": "NYR"
+        },
+        {
+          "name": "Juuso Parssinen",
           "team": "NYR"
         }
       ]
@@ -68,8 +92,40 @@
       "homeTeam": "PIT",
       "finnishPlayers": [
         {
+          "name": "Mikael Pyyhtia",
+          "team": "CBJ"
+        },
+        {
           "name": "Ville Koivunen",
           "team": "PIT"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020433,
+      "startTime": "2026-12-01T00:30:00Z",
+      "awayTeam": "PHI",
+      "homeTeam": "TOR",
+      "finnishPlayers": [
+        {
+          "name": "Rasmus Ristolainen",
+          "team": "PHI"
+        },
+        {
+          "name": "Aatu Raty",
+          "team": "TOR"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020434,
+      "startTime": "2026-12-01T00:30:00Z",
+      "awayTeam": "CHI",
+      "homeTeam": "WPG",
+      "finnishPlayers": [
+        {
+          "name": "Teuvo Teravainen",
+          "team": "CHI"
         }
       ]
     },
@@ -82,38 +138,6 @@
         {
           "name": "Oliver Kapanen",
           "team": "MTL"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020438,
-      "startTime": "2026-12-02T00:00:00Z",
-      "awayTeam": "FLA",
-      "homeTeam": "NYI",
-      "finnishPlayers": [
-        {
-          "name": "Aleksander Barkov",
-          "team": "FLA"
-        },
-        {
-          "name": "Eetu Luostarinen",
-          "team": "FLA"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020439,
-      "startTime": "2026-12-02T00:00:00Z",
-      "awayTeam": "VAN",
-      "homeTeam": "WSH",
-      "finnishPlayers": [
-        {
-          "name": "Kevin Lankinen",
-          "team": "VAN"
-        },
-        {
-          "name": "Leevi Meriläinen",
-          "team": "VAN"
         }
       ]
     }
