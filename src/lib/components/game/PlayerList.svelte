@@ -22,7 +22,7 @@ import {
 } from '$lib/stores/gameData.js'
 import { didParticipate, getDailyHighlights, sortDailyPlayers } from '$lib/utils/dailyPlayers.js'
 import { formatDate } from '$lib/utils/dateUtils.js'
-import { isDefense, isGoalie } from '$lib/utils/positionHelpers.js'
+import { hasPoints, isDefense, isGoalie } from '$lib/utils/positionHelpers.js'
 import { selectUpcomingFinnishGames } from '$lib/utils/upcomingFinnishGames.js'
 import { previousCalendarDate, shouldShowYesterdayResult } from '$lib/utils/yesterdayResult.js'
 import EmptyState from './EmptyState.svelte'
@@ -44,12 +44,15 @@ const scheduledFinnishGames = $derived(
 let fallbackNews = $state([])
 let newsLookupToken = 0
 let viewMode = $state('cards')
+let pointsOnly = $state(false)
 const viewModeKey = 'player-view-mode'
+const pointsOnlyKey = 'player-points-only'
 onMount(() => {
     try {
         if (window.localStorage.getItem(viewModeKey) === 'compact') viewMode = 'compact'
+        pointsOnly = window.localStorage.getItem(pointsOnlyKey) === 'true'
     } catch {
-        // Keep the default view when browser storage is unavailable.
+        // Keep the defaults when browser storage is unavailable.
     }
 })
 
@@ -62,6 +65,15 @@ function setViewMode(mode) {
     }
 }
 
+function togglePointsOnly() {
+    pointsOnly = !pointsOnly
+    try {
+        window.localStorage.setItem(pointsOnlyKey, String(pointsOnly))
+    } catch {
+        // The filter still works without persistence.
+    }
+}
+
 let sortBy = $state('points')
 let positionFilter = $state('all')
 let expandedGroups = $state({ forwards: false, defenders: false, goalies: false })
@@ -70,12 +82,15 @@ function _handleRetry() {
     setDate($selectedDate)
 }
 
-const filteredPlayers = $derived(
+const participatingPlayers = $derived(
     ($players || []).filter((player) => didParticipate(player, $games))
+)
+const visiblePlayers = $derived(
+    pointsOnly ? participatingPlayers.filter(hasPoints) : participatingPlayers
 )
 const highlights = $derived(
     new Map(
-        getDailyHighlights(filteredPlayers, $games).map((highlight) => [
+        getDailyHighlights(participatingPlayers, $games).map((highlight) => [
             `${highlight.playerId}-${highlight.gameId}`,
             highlight,
         ])
@@ -83,18 +98,18 @@ const highlights = $derived(
 )
 const forwards = $derived(
     sortDailyPlayers(
-        filteredPlayers.filter((p) => !isGoalie(p) && !isDefense(p)),
+        visiblePlayers.filter((p) => !isGoalie(p) && !isDefense(p)),
         sortBy
     )
 )
 const defenders = $derived(
     sortDailyPlayers(
-        filteredPlayers.filter((p) => !isGoalie(p) && isDefense(p)),
+        visiblePlayers.filter((p) => !isGoalie(p) && isDefense(p)),
         sortBy
     )
 )
 const goalies = $derived(
-    sortDailyPlayers(filteredPlayers.filter(isGoalie), sortBy === 'name' ? 'name' : 'time')
+    sortDailyPlayers(visiblePlayers.filter(isGoalie), sortBy === 'name' ? 'name' : 'time')
 )
 const visibleGroups = $derived(
     [
@@ -106,7 +121,7 @@ const visibleGroups = $derived(
             (positionFilter === 'all' || positionFilter === group.key) && group.players.length
     )
 )
-const hasAnyPlayers = $derived(filteredPlayers.length > 0)
+const hasAnyPlayers = $derived(participatingPlayers.length > 0)
 const playerStatsPending = $derived($games.games.some((game) => game.playerStatsPending))
 const resultsDelayed = $derived($games.games.some((game) => game.resultDelayed))
 const yesterdayPreviewDate = $derived(
@@ -262,7 +277,7 @@ $effect(() => {
                     <List size={16} aria-hidden="true" /> Tiivis
                 </Button>
             </ControlGroup>
-            {#if filteredPlayers.length > 1}
+            {#if participatingPlayers.length > 1 || positionFilter !== 'all'}
                 <label
                     >Pelipaikka
                     <select bind:value={positionFilter}>
@@ -283,6 +298,13 @@ $effect(() => {
                     </select>
                 </label>
             {/if}
+            <Button
+                class="scoring-list__points-toggle"
+                selected={pointsOnly}
+                onclick={togglePointsOnly}
+            >
+                Vain pisteitä tehneet
+            </Button>
         </div>
         {#each visibleGroups as group, groupIndex (group.key)}
             <div class="scoring-list__section">
@@ -330,8 +352,12 @@ $effect(() => {
                 {/if}
             </div>
         {/each}
-        {#if positionFilter !== 'all' && ((positionFilter === 'forwards' && !forwards.length) || (positionFilter === 'defenders' && !defenders.length) || (positionFilter === 'goalies' && !goalies.length))}
-            <p class="scoring-list__empty">Ei pelaajia tällä pelipaikalla valittuna päivänä.</p>
+        {#if visibleGroups.length === 0}
+            <p class="scoring-list__empty" role="status">
+                {pointsOnly
+                    ? 'Ei pisteitä tehneitä pelaajia valituilla suodattimilla.'
+                    : 'Ei pelaajia tällä pelipaikalla valittuna päivänä.'}
+            </p>
         {/if}
     </section>
 {/if}
@@ -467,6 +493,12 @@ $effect(() => {
     }
     .scoring-list__controls select {
         width: 100%;
+    }
+}
+@media (max-width: 479px) {
+    .scoring-list__controls :global(.scoring-list__points-toggle) {
+        width: 100%;
+        justify-content: center;
     }
 }
 @media (min-width: 768px) {
