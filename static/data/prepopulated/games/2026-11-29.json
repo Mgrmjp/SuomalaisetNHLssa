@@ -54,7 +54,7 @@
       "game_id": 2026020428,
       "game_date": "2026-11-29",
       "game_status": "OFF",
-      "created_at": "2026-11-30T02:53:12.803325",
+      "created_at": "2026-11-30T18:13:09.579879",
       "headshot_url": "https://assets.nhle.com/mugs/nhl/20252026/CHI/8476882.png",
       "goals": 2,
       "assists": 1,
@@ -170,11 +170,11 @@
       "game_result": "L",
       "game_venue": "TD Garden",
       "game_city": "Boston",
-      "game_address": "100 Legends Way, Boston, Massachusetts, United States",
+      "game_address": "",
       "game_id": 2026020429,
       "game_date": "2026-11-29",
       "game_status": "OFF",
-      "created_at": "2026-11-30T02:53:21.648899",
+      "created_at": "2026-11-30T18:13:23.169527",
       "headshot_url": "https://assets.nhle.com/mugs/nhl/20252026/VAN/8480947.png",
       "goals": 0,
       "assists": 0,
@@ -294,11 +294,11 @@
       "game_result": "L",
       "game_venue": "TD Garden",
       "game_city": "Boston",
-      "game_address": "100 Legends Way, Boston, Massachusetts, United States",
+      "game_address": "",
       "game_id": 2026020429,
       "game_date": "2026-11-29",
       "game_status": "OFF",
-      "created_at": "2026-11-30T02:53:18.476780",
+      "created_at": "2026-11-30T18:13:19.735054",
       "headshot_url": "https://assets.nhle.com/mugs/nhl/20252026/OTT/8482447.png",
       "goals": 0,
       "assists": 0,
@@ -319,9 +319,9 @@
       "short_handed_assists": 0,
       "shifts": 0,
       "average_ice_time": "00:00",
-      "saves": 34,
-      "shots_against": 38,
-      "save_percentage": 0.895,
+      "saves": 35,
+      "shots_against": 39,
+      "save_percentage": 0.897,
       "goals_against": 4,
       "recent_results": [
         {
@@ -335,9 +335,9 @@
           "assists": 0,
           "points": 0,
           "goals_against": 4,
-          "save_percentage": 0.895,
-          "shots_against": 38,
-          "saves": 34
+          "save_percentage": 0.897,
+          "shots_against": 39,
+          "saves": 35
         },
         {
           "date": "2026-11-27",
@@ -403,6 +403,6 @@
     }
   ],
   "total_players": 3,
-  "generated_at": "2026-11-30T02:53:24.850199+00:00",
+  "generated_at": "2026-11-30T18:13:26.398240+00:00",
   "source": "NHL API - Enhanced with Empty Net Goal Tracking"
 }
