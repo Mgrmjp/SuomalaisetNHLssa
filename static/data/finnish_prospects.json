@@ -9,10 +9,10 @@
     "currentTeam": "HC AmbrÃ¬-Piotta",
     "league": "NL",
     "stats": {
-      "gp": 25,
-      "goals": 15,
+      "gp": 26,
+      "goals": 16,
       "assists": 17,
-      "points": 32,
+      "points": 33,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
@@ -544,7 +544,7 @@
     "currentTeam": "Florida Panthers",
     "league": "NHL",
     "stats": {
-      "gp": 26,
+      "gp": 27,
       "goals": 8,
       "assists": 6,
       "points": 14,
@@ -840,7 +840,7 @@
     "currentTeam": "New York Islanders",
     "league": "NHL",
     "stats": {
-      "gp": 17,
+      "gp": 18,
       "goals": 3,
       "assists": 9,
       "points": 12,
@@ -988,7 +988,7 @@
     "currentTeam": "Carolina Hurricanes",
     "league": "NHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 5,
       "assists": 6,
       "points": 11,
@@ -1306,7 +1306,7 @@
     "currentTeam": "HPK",
     "league": "Liiga",
     "stats": {
-      "gp": 22,
+      "gp": 23,
       "goals": 4,
       "assists": 5,
       "points": 9,
@@ -1453,7 +1453,7 @@
     "currentTeam": "Pittsburgh Penguins",
     "league": "NHL",
     "stats": {
-      "gp": 22,
+      "gp": 23,
       "goals": 3,
       "assists": 6,
       "points": 9,
@@ -1501,7 +1501,7 @@
     "currentTeam": "Florida Panthers",
     "league": "NHL",
     "stats": {
-      "gp": 27,
+      "gp": 28,
       "goals": 4,
       "assists": 4,
       "points": 8,
@@ -1772,7 +1772,7 @@
     "currentTeam": "New York Rangers",
     "league": "NHL",
     "stats": {
-      "gp": 26,
+      "gp": 27,
       "goals": 4,
       "assists": 2,
       "points": 6,
@@ -3144,7 +3144,7 @@
     "currentTeam": "Columbus Blue Jackets",
     "league": "NHL",
     "stats": {
-      "gp": 3,
+      "gp": 4,
       "goals": 1,
       "assists": 0,
       "points": 1,
@@ -3525,13 +3525,7 @@
     "id": "8483497",
     "name": "Jani Nyman",
     "nhlRights": "SEA",
-    "position": "R",
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483497.png",
-    "height": 193,
-    "weight": 96,
-    "birthDate": "2004-07-30",
     "sources": [
-      "team_prospects:SEA",
       "draft_picks:2022"
     ],
     "currentTeam": "Seattle Kraken",
@@ -3546,7 +3540,10 @@
       "shutouts": 0
     },
     "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483497.png",
+    "position": "R",
+    "birthDate": "2004-07-30"
   },
   {
     "id": "8484766",
@@ -3713,11 +3710,11 @@
     "currentTeam": "HPK",
     "league": "Liiga",
     "stats": {
-      "gp": 17,
+      "gp": 18,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.911,
+      "savePct": 0.912,
       "gaa": 0.0,
       "shutouts": 1
     },
