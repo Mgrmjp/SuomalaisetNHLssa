@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-02T01:02:14Z",
+  "updatedAt": "2026-12-03T06:10:22Z",
   "games": [
-    {
-      "gameId": 2026020445,
-      "startTime": "2026-12-03T00:30:00Z",
-      "awayTeam": "TBL",
-      "homeTeam": "MTL",
-      "finnishPlayers": [
-        {
-          "name": "Oliver Kapanen",
-          "team": "MTL"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020446,
-      "startTime": "2026-12-03T01:00:00Z",
-      "awayTeam": "PIT",
-      "homeTeam": "STL",
-      "finnishPlayers": [
-        {
-          "name": "Ville Koivunen",
-          "team": "PIT"
-        },
-        {
-          "name": "Aleksanteri Kaskimaki",
-          "team": "STL"
-        }
-      ]
-    },
     {
       "gameId": 2026020448,
       "startTime": "2026-12-04T00:00:00Z",
@@ -63,6 +35,10 @@
       "awayTeam": "NJD",
       "homeTeam": "OTT",
       "finnishPlayers": [
+        {
+          "name": "Lenni Hämeenaho",
+          "team": "NJD"
+        },
         {
           "name": "Nikolas Matinpalo",
           "team": "OTT"
@@ -134,6 +110,42 @@
         {
           "name": "Rasmus Ristolainen",
           "team": "PHI"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020454,
+      "startTime": "2026-12-04T01:00:00Z",
+      "awayTeam": "CHI",
+      "homeTeam": "NSH",
+      "finnishPlayers": [
+        {
+          "name": "Teuvo Teravainen",
+          "team": "CHI"
+        },
+        {
+          "name": "Justus Annunen",
+          "team": "NSH"
+        },
+        {
+          "name": "Juuse Saros",
+          "team": "NSH"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020455,
+      "startTime": "2026-12-04T01:00:00Z",
+      "awayTeam": "BUF",
+      "homeTeam": "CGY",
+      "finnishPlayers": [
+        {
+          "name": "Konsta Helenius",
+          "team": "BUF"
+        },
+        {
+          "name": "Ukko-Pekka Luukkonen",
+          "team": "BUF"
         }
       ]
     }
