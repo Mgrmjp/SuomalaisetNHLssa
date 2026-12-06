@@ -9,10 +9,10 @@
     "currentTeam": "HC AmbrÃ¬-Piotta",
     "league": "NL",
     "stats": {
-      "gp": 26,
+      "gp": 27,
       "goals": 16,
-      "assists": 17,
-      "points": 33,
+      "assists": 18,
+      "points": 34,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
@@ -33,10 +33,10 @@
     "currentTeam": "HC Ajoie",
     "league": "NL",
     "stats": {
-      "gp": 27,
+      "gp": 28,
       "goals": 11,
-      "assists": 13,
-      "points": 24,
+      "assists": 14,
+      "points": 25,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
@@ -57,7 +57,7 @@
     "currentTeam": "Lukko",
     "league": "Liiga",
     "stats": {
-      "gp": 25,
+      "gp": 26,
       "goals": 10,
       "assists": 12,
       "points": 22,
@@ -87,10 +87,10 @@
     "currentTeam": "Belleville Senators",
     "league": "AHL",
     "stats": {
-      "gp": 24,
+      "gp": 25,
       "goals": 14,
-      "assists": 7,
-      "points": 21,
+      "assists": 8,
+      "points": 22,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
@@ -108,7 +108,7 @@
     "currentTeam": "SaiPa",
     "league": "Liiga",
     "stats": {
-      "gp": 23,
+      "gp": 24,
       "goals": 4,
       "assists": 17,
       "points": 21,
@@ -132,7 +132,7 @@
     "currentTeam": "MalmÃ¶ Redhawks",
     "league": "SHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 4,
       "assists": 16,
       "points": 20,
@@ -147,6 +147,54 @@
     "birthDate": "1998-05-25"
   },
   {
+    "id": "8480036",
+    "name": "Miro Heiskanen",
+    "nhlRights": "DAL",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "currentTeam": "Dallas Stars",
+    "league": "NHL",
+    "stats": {
+      "gp": 24,
+      "goals": 7,
+      "assists": 13,
+      "points": 20,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480036.png",
+    "position": "D",
+    "birthDate": "1999-07-18"
+  },
+  {
+    "id": "8482757",
+    "name": "Niko Huuhtanen",
+    "nhlRights": "TBL",
+    "sources": [
+      "draft_picks:2021"
+    ],
+    "currentTeam": "HIFK",
+    "league": "Liiga",
+    "stats": {
+      "gp": 25,
+      "goals": 7,
+      "assists": 13,
+      "points": 20,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482757.png",
+    "position": "R",
+    "birthDate": "2003-06-26"
+  },
+  {
     "id": "8482130",
     "name": "Roni Hirvonen",
     "nhlRights": "TOR",
@@ -156,7 +204,7 @@
     "currentTeam": "KÃ¤rpÃ¤t",
     "league": "Liiga",
     "stats": {
-      "gp": 29,
+      "gp": 30,
       "goals": 7,
       "assists": 13,
       "points": 20,
@@ -180,7 +228,7 @@
     "currentTeam": "Tappara",
     "league": "Liiga",
     "stats": {
-      "gp": 26,
+      "gp": 27,
       "goals": 6,
       "assists": 13,
       "points": 19,
@@ -195,30 +243,6 @@
     "birthDate": "2002-01-11"
   },
   {
-    "id": "8480036",
-    "name": "Miro Heiskanen",
-    "nhlRights": "DAL",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Dallas Stars",
-    "league": "NHL",
-    "stats": {
-      "gp": 23,
-      "goals": 6,
-      "assists": 13,
-      "points": 19,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480036.png",
-    "position": "D",
-    "birthDate": "1999-07-18"
-  },
-  {
     "id": "8482519",
     "name": "Veeti Miettinen",
     "nhlRights": "TOR",
@@ -228,7 +252,7 @@
     "currentTeam": "KooKoo",
     "league": "Liiga",
     "stats": {
-      "gp": 27,
+      "gp": 28,
       "goals": 11,
       "assists": 8,
       "points": 19,
@@ -241,6 +265,30 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482519.png",
     "position": "R",
     "birthDate": "2001-09-20"
+  },
+  {
+    "id": "8479404",
+    "name": "Henrik Borgstrom",
+    "nhlRights": "FLA",
+    "sources": [
+      "draft_picks:2016"
+    ],
+    "currentTeam": "HC Fribourg-GottÃ©ron",
+    "league": "NL",
+    "stats": {
+      "gp": 19,
+      "goals": 10,
+      "assists": 8,
+      "points": 18,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479404.png",
+    "position": "C",
+    "birthDate": "1997-08-06"
   },
   {
     "id": "8481554",
@@ -276,7 +324,7 @@
     "currentTeam": "SCL Tigers",
     "league": "NL",
     "stats": {
-      "gp": 25,
+      "gp": 26,
       "goals": 3,
       "assists": 15,
       "points": 18,
@@ -291,52 +339,28 @@
     "birthDate": "1999-03-25"
   },
   {
-    "id": "8479404",
-    "name": "Henrik Borgstrom",
-    "nhlRights": "FLA",
+    "id": "8482759",
+    "name": "Viljami Marjala",
+    "nhlRights": "BUF",
     "sources": [
-      "draft_picks:2016"
+      "draft_picks:2021"
     ],
-    "currentTeam": "HC Fribourg-GottÃ©ron",
-    "league": "NL",
+    "currentTeam": "Bakersfield Condors",
+    "league": "AHL",
     "stats": {
-      "gp": 18,
-      "goals": 10,
-      "assists": 7,
-      "points": 17,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479404.png",
-    "position": "C",
-    "birthDate": "1997-08-06"
-  },
-  {
-    "id": "8485076",
-    "name": "Joona Väisänen",
-    "nhlRights": "PIT",
-    "sources": [
-      "draft_picks:2024"
-    ],
-    "currentTeam": "Western Michigan Univ.",
-    "league": "NCAA",
-    "stats": {
-      "gp": 14,
-      "goals": 8,
-      "assists": 9,
-      "points": 17,
+      "gp": 21,
+      "goals": 2,
+      "assists": 16,
+      "points": 18,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485076.png",
-    "position": "D",
-    "birthDate": "2004-07-29"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482759.png",
+    "position": "L",
+    "birthDate": "2003-01-29"
   },
   {
     "id": "8481052",
@@ -348,10 +372,10 @@
     "currentTeam": "KÃ¤rpÃ¤t",
     "league": "Liiga",
     "stats": {
-      "gp": 29,
+      "gp": 30,
       "goals": 10,
-      "assists": 6,
-      "points": 16,
+      "assists": 7,
+      "points": 17,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
@@ -378,10 +402,10 @@
     "currentTeam": "Milwaukee Admirals",
     "league": "AHL",
     "stats": {
-      "gp": 22,
+      "gp": 23,
       "goals": 8,
-      "assists": 8,
-      "points": 16,
+      "assists": 9,
+      "points": 17,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
@@ -390,18 +414,18 @@
     "hasCurrentSeasonStats": false
   },
   {
-    "id": "8485047",
-    "name": "Joona Saarelainen",
-    "nhlRights": "TBL",
+    "id": "8481695",
+    "name": "Henri Nikkanen",
+    "nhlRights": "WPG",
     "sources": [
-      "draft_picks:2024"
+      "draft_picks:2019"
     ],
-    "currentTeam": "KalPa",
+    "currentTeam": "Jokerit",
     "league": "Liiga",
     "stats": {
-      "gp": 27,
-      "goals": 12,
-      "assists": 4,
+      "gp": 28,
+      "goals": 8,
+      "assists": 8,
       "points": 16,
       "savePct": 0.0,
       "gaa": 0.0,
@@ -409,9 +433,9 @@
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8485047.png",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481695.png",
     "position": "C",
-    "birthDate": "2006-04-04"
+    "birthDate": "2001-04-28"
   },
   {
     "id": "8486104",
@@ -426,7 +450,7 @@
     "currentTeam": "Tappara",
     "league": "Liiga",
     "stats": {
-      "gp": 26,
+      "gp": 27,
       "goals": 3,
       "assists": 13,
       "points": 16,
@@ -439,52 +463,28 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8486104.png"
   },
   {
-    "id": "8479610",
-    "name": "Petrus Palmu",
-    "nhlRights": "VAN",
+    "id": "8482113",
+    "name": "Anton Lundell",
+    "nhlRights": "FLA",
     "sources": [
-      "draft_picks:2017"
+      "draft_picks:2020"
     ],
-    "currentTeam": "SaiPa",
-    "league": "Liiga",
+    "currentTeam": "Florida Panthers",
+    "league": "NHL",
     "stats": {
-      "gp": 20,
+      "gp": 29,
       "goals": 9,
-      "assists": 7,
-      "points": 16,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479610.png",
-    "position": "R",
-    "birthDate": "1997-07-16"
-  },
-  {
-    "id": "8481695",
-    "name": "Henri Nikkanen",
-    "nhlRights": "WPG",
-    "sources": [
-      "draft_picks:2019"
-    ],
-    "currentTeam": "Jokerit",
-    "league": "Liiga",
-    "stats": {
-      "gp": 27,
-      "goals": 8,
-      "assists": 7,
+      "assists": 6,
       "points": 15,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
     },
     "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481695.png",
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8482113.png",
     "position": "C",
-    "birthDate": "2001-04-28"
+    "birthDate": "2001-10-03"
   },
   {
     "id": "8479533",
@@ -496,7 +496,7 @@
     "currentTeam": "LuleÃ¥ HF",
     "league": "SHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 10,
       "assists": 5,
       "points": 15,
@@ -511,28 +511,57 @@
     "birthDate": "1998-02-25"
   },
   {
-    "id": "8482113",
-    "name": "Anton Lundell",
-    "nhlRights": "FLA",
+    "id": "8486110",
+    "name": "Matias Vanhanen",
+    "nhlRights": "NJD",
+    "position": "L",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8486110.png",
+    "height": 180,
+    "weight": 80,
+    "birthDate": "2007-09-11",
     "sources": [
-      "draft_picks:2020"
+      "team_prospects:NJD",
+      "draft_picks:2026",
+      "draft_rankings:2026:north_american_skaters"
     ],
-    "currentTeam": "Florida Panthers",
-    "league": "NHL",
+    "currentTeam": "Boston College",
+    "league": "NCAA",
     "stats": {
-      "gp": 28,
-      "goals": 8,
-      "assists": 6,
-      "points": 14,
+      "gp": 13,
+      "goals": 5,
+      "assists": 10,
+      "points": 15,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
     },
     "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8482113.png",
-    "position": "C",
-    "birthDate": "2001-10-03"
+    "hasCurrentSeasonStats": {}
+  },
+  {
+    "id": "8486046",
+    "name": "Oscar Hemming",
+    "nhlRights": "CBJ",
+    "sources": [
+      "draft_picks:2026",
+      "draft_rankings:2026:north_american_skaters"
+    ],
+    "birthDate": "2008-08-13",
+    "position": "LW",
+    "currentTeam": "Boston College",
+    "league": "NCAA",
+    "stats": {
+      "gp": 16,
+      "goals": 6,
+      "assists": 9,
+      "points": 15,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8486046.png"
   },
   {
     "id": "8481704",
@@ -611,79 +640,6 @@
     "birthDate": "2000-10-14"
   },
   {
-    "id": "8481034",
-    "name": "Mikael Hakkarainen",
-    "nhlRights": "CHI",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "Västerås IK",
-    "league": "HockeyAllsvenskan",
-    "stats": {
-      "gp": 26,
-      "goals": 3,
-      "assists": 11,
-      "points": 14,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20212022,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481034.png",
-    "position": "C",
-    "birthDate": "1998-01-26"
-  },
-  {
-    "id": "8480875",
-    "name": "Niklas Nordgren",
-    "nhlRights": "CHI",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "TUTO Hockey",
-    "league": "Mestis",
-    "stats": {
-      "gp": 18,
-      "goals": 3,
-      "assists": 11,
-      "points": 14,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480875.png",
-    "position": "R",
-    "birthDate": "2000-05-04"
-  },
-  {
-    "id": "8486046",
-    "name": "Oscar Hemming",
-    "nhlRights": "CBJ",
-    "sources": [
-      "draft_picks:2026",
-      "draft_rankings:2026:north_american_skaters"
-    ],
-    "birthDate": "2008-08-13",
-    "position": "LW",
-    "currentTeam": "Boston College",
-    "league": "NCAA",
-    "stats": {
-      "gp": 15,
-      "goals": 6,
-      "assists": 8,
-      "points": 14,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8486046.png"
-  },
-  {
     "id": "8480986",
     "name": "Lauri Pajuniemi",
     "nhlRights": "NYR",
@@ -699,7 +655,7 @@
     "currentTeam": "MalmÃ¶ Redhawks",
     "league": "SHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 3,
       "assists": 10,
       "points": 13,
@@ -711,44 +667,16 @@
     "hasCurrentSeasonStats": {}
   },
   {
-    "id": "8486110",
-    "name": "Matias Vanhanen",
-    "nhlRights": "NJD",
-    "position": "L",
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8486110.png",
-    "height": 180,
-    "weight": 80,
-    "birthDate": "2007-09-11",
+    "id": "8479408",
+    "name": "Eetu Tuulola",
+    "nhlRights": "CGY",
     "sources": [
-      "team_prospects:NJD",
-      "draft_picks:2026",
-      "draft_rankings:2026:north_american_skaters"
+      "draft_picks:2016"
     ],
-    "currentTeam": "Boston College",
-    "league": "NCAA",
+    "currentTeam": "Jokerit",
+    "league": "Liiga",
     "stats": {
-      "gp": 12,
-      "goals": 5,
-      "assists": 8,
-      "points": 13,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {}
-  },
-  {
-    "id": "8480829",
-    "name": "Jesperi Kotkaniemi",
-    "nhlRights": "MTL",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "Carolina Hurricanes",
-    "league": "NHL",
-    "stats": {
-      "gp": 23,
+      "gp": 28,
       "goals": 5,
       "assists": 7,
       "points": 12,
@@ -757,10 +685,10 @@
       "shutouts": 0
     },
     "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480829.png",
-    "position": "C",
-    "birthDate": "2000-07-06"
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479408.png",
+    "position": "R",
+    "birthDate": "1998-03-17"
   },
   {
     "id": "8486483",
@@ -773,7 +701,7 @@
     "currentTeam": "Edmonton Oil Kings",
     "league": "WHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 4,
       "assists": 8,
       "points": 12,
@@ -787,78 +715,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8486483.png"
   },
   {
-    "id": "8481047",
-    "name": "Otto Kivenmaki",
-    "nhlRights": "DET",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "TimrÃ¥ IK",
-    "league": "SHL",
-    "stats": {
-      "gp": 21,
-      "goals": 2,
-      "assists": 10,
-      "points": 12,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481047.png",
-    "position": "R",
-    "birthDate": "2000-03-24"
-  },
-  {
-    "id": "8480273",
-    "name": "Patrik Virta",
-    "nhlRights": "NYR",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Jokerit",
-    "league": "Liiga",
-    "stats": {
-      "gp": 20,
-      "goals": 5,
-      "assists": 7,
-      "points": 12,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480273.png",
-    "position": "C",
-    "birthDate": "1996-03-06"
-  },
-  {
-    "id": "8480207",
-    "name": "Roope Laavainen",
-    "nhlRights": "CHI",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "SÃ¶dertÃ¤lje SK",
-    "league": "HockeyAllsvenskan",
-    "stats": {
-      "gp": 26,
-      "goals": 2,
-      "assists": 10,
-      "points": 12,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480207.png",
-    "position": "D",
-    "birthDate": "1998-08-23"
-  },
-  {
     "id": "8482463",
     "name": "Axel Rindell",
     "nhlRights": "TOR",
@@ -868,7 +724,7 @@
     "currentTeam": "BrynÃ¤s IF",
     "league": "SHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 5,
       "assists": 6,
       "points": 11,
@@ -881,30 +737,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482463.png",
     "position": "D",
     "birthDate": "2000-04-23"
-  },
-  {
-    "id": "8479408",
-    "name": "Eetu Tuulola",
-    "nhlRights": "CGY",
-    "sources": [
-      "draft_picks:2016"
-    ],
-    "currentTeam": "Jokerit",
-    "league": "Liiga",
-    "stats": {
-      "gp": 27,
-      "goals": 5,
-      "assists": 6,
-      "points": 11,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479408.png",
-    "position": "R",
-    "birthDate": "1998-03-17"
   },
   {
     "id": "8482203",
@@ -931,30 +763,6 @@
     "birthDate": "2002-06-03"
   },
   {
-    "id": "8485611",
-    "name": "Max Westergard",
-    "nhlRights": "PHI",
-    "sources": [
-      "draft_picks:2025"
-    ],
-    "currentTeam": "FrÃ¶lunda HC",
-    "league": "SHL",
-    "stats": {
-      "gp": 24,
-      "goals": 4,
-      "assists": 7,
-      "points": 11,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8485611.png",
-    "position": "L",
-    "birthDate": "2007-09-03"
-  },
-  {
     "id": "8481703",
     "name": "Valtteri Puustinen",
     "nhlRights": "PIT",
@@ -964,7 +772,7 @@
     "currentTeam": "LuleÃ¥ HF",
     "league": "SHL",
     "stats": {
-      "gp": 19,
+      "gp": 20,
       "goals": 6,
       "assists": 5,
       "points": 11,
@@ -1039,7 +847,7 @@
     "currentTeam": "KooKoo",
     "league": "Liiga",
     "stats": {
-      "gp": 27,
+      "gp": 28,
       "goals": 2,
       "assists": 8,
       "points": 10,
@@ -1102,30 +910,6 @@
     "birthDate": "1998-06-29"
   },
   {
-    "id": "8480983",
-    "name": "Miska Kukkonen",
-    "nhlRights": "BUF",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "HPK",
-    "league": "Liiga",
-    "stats": {
-      "gp": 24,
-      "goals": 5,
-      "assists": 5,
-      "points": 10,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480983.png",
-    "position": "D",
-    "birthDate": "2000-06-19"
-  },
-  {
     "id": "8484472",
     "name": "Oiva Keskinen",
     "nhlRights": "CBJ",
@@ -1141,7 +925,7 @@
     "currentTeam": "Cleveland Monsters",
     "league": "AHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 5,
       "assists": 5,
       "points": 10,
@@ -1153,76 +937,28 @@
     "hasCurrentSeasonStats": {}
   },
   {
-    "id": "8480194",
-    "name": "Oskari Laaksonen",
-    "nhlRights": "BUF",
+    "id": "8482758",
+    "name": "Ville Koivunen",
+    "nhlRights": "CAR",
     "sources": [
-      "draft_picks:2017"
+      "draft_picks:2021"
     ],
-    "currentTeam": "LuleÃ¥ HF",
-    "league": "SHL",
+    "currentTeam": "Pittsburgh Penguins",
+    "league": "NHL",
     "stats": {
-      "gp": 21,
-      "goals": 1,
-      "assists": 9,
+      "gp": 25,
+      "goals": 3,
+      "assists": 7,
       "points": 10,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
     },
     "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480194.png",
-    "position": "D",
-    "birthDate": "1999-07-02"
-  },
-  {
-    "id": "8481048",
-    "name": "Patrik Siikanen",
-    "nhlRights": "EDM",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "SaiPa",
-    "league": "Liiga",
-    "stats": {
-      "gp": 21,
-      "goals": 8,
-      "assists": 2,
-      "points": 10,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481048.png",
-    "position": "L",
-    "birthDate": "2000-04-16"
-  },
-  {
-    "id": "8480071",
-    "name": "Robin Salo",
-    "nhlRights": "NYI",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Ã–rebro HK",
-    "league": "SHL",
-    "stats": {
-      "gp": 18,
-      "goals": 5,
-      "assists": 5,
-      "points": 10,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480071.png",
-    "position": "D",
-    "birthDate": "1998-10-13"
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482758.png",
+    "position": "R",
+    "birthDate": "2003-06-13"
   },
   {
     "id": "8482466",
@@ -1273,6 +1009,30 @@
     "birthDate": "2001-07-05"
   },
   {
+    "id": "8482882",
+    "name": "Eetu Liukas",
+    "nhlRights": "NYI",
+    "sources": [
+      "draft_picks:2021"
+    ],
+    "currentTeam": "HIFK",
+    "league": "Liiga",
+    "stats": {
+      "gp": 26,
+      "goals": 7,
+      "assists": 2,
+      "points": 9,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482882.png",
+    "position": "L",
+    "birthDate": "2002-09-25"
+  },
+  {
     "id": "8484773",
     "name": "Julius Miettinen",
     "nhlRights": "SEA",
@@ -1300,16 +1060,16 @@
     "hasCurrentSeasonStats": {}
   },
   {
-    "id": "8482758",
-    "name": "Ville Koivunen",
+    "id": "8481574",
+    "name": "Patrik Puistola",
     "nhlRights": "CAR",
     "sources": [
-      "draft_picks:2021"
+      "draft_picks:2019"
     ],
-    "currentTeam": "Pittsburgh Penguins",
-    "league": "NHL",
+    "currentTeam": "FrÃ¶lunda HC",
+    "league": "SHL",
     "stats": {
-      "gp": 24,
+      "gp": 17,
       "goals": 3,
       "assists": 6,
       "points": 9,
@@ -1318,34 +1078,10 @@
       "shutouts": 0
     },
     "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482758.png",
-    "position": "R",
-    "birthDate": "2003-06-13"
-  },
-  {
-    "id": "8480237",
-    "name": "Aarne Talvitie",
-    "nhlRights": "NJD",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Kiekko-Espoo",
-    "league": "Liiga",
-    "stats": {
-      "gp": 28,
-      "goals": 5,
-      "assists": 3,
-      "points": 8,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480237.png",
-    "position": "C",
-    "birthDate": "1999-02-11"
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481574.png",
+    "position": "R",
+    "birthDate": "2001-01-11"
   },
   {
     "id": "8484877",
@@ -1400,102 +1136,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8486310.png"
   },
   {
-    "id": "8485587",
-    "name": "Benjamin Rautiainen",
-    "nhlRights": "TBL",
-    "sources": [
-      "draft_picks:2025"
-    ],
-    "currentTeam": "Tappara",
-    "league": "Liiga",
-    "stats": {
-      "gp": 18,
-      "goals": 3,
-      "assists": 5,
-      "points": 8,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8485587.png",
-    "position": "C",
-    "birthDate": "2005-06-12"
-  },
-  {
-    "id": "8480185",
-    "name": "Eetu Luostarinen",
-    "nhlRights": "CAR",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Florida Panthers",
-    "league": "NHL",
-    "stats": {
-      "gp": 29,
-      "goals": 4,
-      "assists": 4,
-      "points": 8,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8480185.png",
-    "position": "C",
-    "birthDate": "1998-09-02"
-  },
-  {
-    "id": "8481574",
-    "name": "Patrik Puistola",
-    "nhlRights": "CAR",
-    "sources": [
-      "draft_picks:2019"
-    ],
-    "currentTeam": "FrÃ¶lunda HC",
-    "league": "SHL",
-    "stats": {
-      "gp": 16,
-      "goals": 3,
-      "assists": 5,
-      "points": 8,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481574.png",
-    "position": "R",
-    "birthDate": "2001-01-11"
-  },
-  {
-    "id": "8480845",
-    "name": "Rasmus Kupari",
-    "nhlRights": "LAK",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "HC Lugano",
-    "league": "NL",
-    "stats": {
-      "gp": 23,
-      "goals": 3,
-      "assists": 5,
-      "points": 8,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480845.png",
-    "position": "C",
-    "birthDate": "2000-03-15"
-  },
-  {
     "id": "8482860",
     "name": "Aleksi Heimosalmi",
     "nhlRights": "CAR",
@@ -1511,7 +1151,7 @@
     "currentTeam": "Chicago Wolves",
     "league": "AHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 4,
       "assists": 3,
       "points": 7,
@@ -1523,6 +1163,30 @@
     "hasCurrentSeasonStats": {}
   },
   {
+    "id": "8481587",
+    "name": "Antti Tuomisto",
+    "nhlRights": "DET",
+    "sources": [
+      "draft_picks:2019"
+    ],
+    "currentTeam": "Henderson Silver Knights",
+    "league": "AHL",
+    "stats": {
+      "gp": 18,
+      "goals": 3,
+      "assists": 4,
+      "points": 7,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8481587.png",
+    "position": "D",
+    "birthDate": "2001-01-20"
+  },
+  {
     "id": "8485636",
     "name": "Daniel Nieminen",
     "nhlRights": "NSH",
@@ -1532,7 +1196,7 @@
     "currentTeam": "Milwaukee Admirals",
     "league": "AHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 1,
       "assists": 6,
       "points": 7,
@@ -1545,54 +1209,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8485636.png",
     "position": "D",
     "birthDate": "2006-03-01"
-  },
-  {
-    "id": "8480009",
-    "name": "Eeli Tolvanen",
-    "nhlRights": "NSH",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "New York Rangers",
-    "league": "NHL",
-    "stats": {
-      "gp": 28,
-      "goals": 4,
-      "assists": 3,
-      "points": 7,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480009.png",
-    "position": "R",
-    "birthDate": "1999-04-22"
-  },
-  {
-    "id": "8480000",
-    "name": "Kasper Kotkansalo",
-    "nhlRights": "DET",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Kiekko-Espoo",
-    "league": "Liiga",
-    "stats": {
-      "gp": 28,
-      "goals": 2,
-      "assists": 5,
-      "points": 7,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480000.png",
-    "position": "D",
-    "birthDate": "1998-11-16"
   },
   {
     "id": "8480005",
@@ -1619,18 +1235,18 @@
     "birthDate": "1999-06-01"
   },
   {
-    "id": "8485377",
-    "name": "Sascha Boumedienne",
-    "nhlRights": "WPG",
+    "id": "8482158",
+    "name": "Topi Niemela",
+    "nhlRights": "TOR",
     "sources": [
-      "draft_picks:2025"
+      "draft_picks:2020"
     ],
-    "currentTeam": "Ohio State Univ.",
-    "league": "NCAA",
+    "currentTeam": "IF BjÃ¶rklÃ¶ven",
+    "league": "SHL",
     "stats": {
-      "gp": 12,
-      "goals": 2,
-      "assists": 5,
+      "gp": 22,
+      "goals": 1,
+      "assists": 6,
       "points": 7,
       "savePct": 0.0,
       "gaa": 0.0,
@@ -1638,33 +1254,9 @@
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8485377.png",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482158.png",
     "position": "D",
-    "birthDate": "2007-01-17"
-  },
-  {
-    "id": "8481587",
-    "name": "Antti Tuomisto",
-    "nhlRights": "DET",
-    "sources": [
-      "draft_picks:2019"
-    ],
-    "currentTeam": "Henderson Silver Knights",
-    "league": "AHL",
-    "stats": {
-      "gp": 17,
-      "goals": 2,
-      "assists": 4,
-      "points": 6,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8481587.png",
-    "position": "D",
-    "birthDate": "2001-01-20"
+    "birthDate": "2002-03-25"
   },
   {
     "id": "8484213",
@@ -1694,30 +1286,6 @@
     "hasCurrentSeasonStats": {}
   },
   {
-    "id": "8485014",
-    "name": "Heikki Ruohonen",
-    "nhlRights": "PHI",
-    "sources": [
-      "draft_picks:2024"
-    ],
-    "currentTeam": "Harvard Univ.",
-    "league": "NCAA",
-    "stats": {
-      "gp": 11,
-      "goals": 1,
-      "assists": 5,
-      "points": 6,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8485014.png",
-    "position": "C",
-    "birthDate": "2006-06-19"
-  },
-  {
     "id": "8480035",
     "name": "Henri Jokiharju",
     "nhlRights": "CHI",
@@ -1740,30 +1308,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480035.png",
     "position": "D",
     "birthDate": "1999-06-17"
-  },
-  {
-    "id": "8480038",
-    "name": "Joni Ikonen",
-    "nhlRights": "MTL",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "SÃ¶dertÃ¤lje SK",
-    "league": "HockeyAllsvenskan",
-    "stats": {
-      "gp": 17,
-      "goals": 2,
-      "assists": 4,
-      "points": 6,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480038.png",
-    "position": "C",
-    "birthDate": "1999-04-14"
   },
   {
     "id": "8484872",
@@ -1793,6 +1337,33 @@
     "hasCurrentSeasonStats": {}
   },
   {
+    "id": "8485374",
+    "name": "Lasse Boelius",
+    "nhlRights": "ANA",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8485374.png",
+    "height": 185,
+    "weight": 82,
+    "birthDate": "2007-03-16",
+    "sources": [
+      "team_prospects:ANA",
+      "draft_picks:2025"
+    ],
+    "currentTeam": "Ã„ssÃ¤t U20",
+    "league": "U20 SM-sarja",
+    "stats": {
+      "gp": 6,
+      "goals": 0,
+      "assists": 6,
+      "points": 6,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {}
+  },
+  {
     "id": "8484177",
     "name": "Lenni Hameenaho",
     "nhlRights": "NJD",
@@ -1808,7 +1379,7 @@
     "currentTeam": "New Jersey Devils",
     "league": "NHL",
     "stats": {
-      "gp": 5,
+      "gp": 6,
       "goals": 2,
       "assists": 4,
       "points": 6,
@@ -1829,7 +1400,7 @@
     "currentTeam": "VÃ¤xjÃ¶ Lakers HC",
     "league": "SHL",
     "stats": {
-      "gp": 20,
+      "gp": 21,
       "goals": 1,
       "assists": 5,
       "points": 6,
@@ -1853,7 +1424,7 @@
     "currentTeam": "Tappara",
     "league": "Liiga",
     "stats": {
-      "gp": 26,
+      "gp": 27,
       "goals": 2,
       "assists": 4,
       "points": 6,
@@ -1877,7 +1448,7 @@
     "currentTeam": "IF BjÃ¶rklÃ¶ven",
     "league": "SHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 0,
       "assists": 6,
       "points": 6,
@@ -1890,30 +1461,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479462.png",
     "position": "D",
     "birthDate": "1998-03-01"
-  },
-  {
-    "id": "8482158",
-    "name": "Topi Niemela",
-    "nhlRights": "TOR",
-    "sources": [
-      "draft_picks:2020"
-    ],
-    "currentTeam": "IF BjÃ¶rklÃ¶ven",
-    "league": "SHL",
-    "stats": {
-      "gp": 21,
-      "goals": 1,
-      "assists": 5,
-      "points": 6,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482158.png",
-    "position": "D",
-    "birthDate": "2002-03-25"
   },
   {
     "id": "8482873",
@@ -1931,7 +1478,7 @@
     "currentTeam": "Utica Comets",
     "league": "AHL",
     "stats": {
-      "gp": 20,
+      "gp": 21,
       "goals": 0,
       "assists": 6,
       "points": 6,
@@ -1941,30 +1488,6 @@
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": false
-  },
-  {
-    "id": "8480037",
-    "name": "Aleksi Heponiemi",
-    "nhlRights": "FLA",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "HV71",
-    "league": "SHL",
-    "stats": {
-      "gp": 18,
-      "goals": 0,
-      "assists": 5,
-      "points": 5,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480037.png",
-    "position": "C",
-    "birthDate": "1999-01-09"
   },
   {
     "id": "8486322",
@@ -2001,7 +1524,7 @@
     "currentTeam": "Kiekko-Espoo",
     "league": "Liiga",
     "stats": {
-      "gp": 18,
+      "gp": 19,
       "goals": 0,
       "assists": 5,
       "points": 5,
@@ -2014,33 +1537,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482170.png",
     "position": "D",
     "birthDate": "2002-04-19"
-  },
-  {
-    "id": "8485374",
-    "name": "Lasse Boelius",
-    "nhlRights": "ANA",
-    "position": "D",
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8485374.png",
-    "height": 185,
-    "weight": 82,
-    "birthDate": "2007-03-16",
-    "sources": [
-      "team_prospects:ANA",
-      "draft_picks:2025"
-    ],
-    "currentTeam": "Ã„ssÃ¤t U20",
-    "league": "U20 SM-sarja",
-    "stats": {
-      "gp": 5,
-      "goals": 0,
-      "assists": 5,
-      "points": 5,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {}
   },
   {
     "id": "8485646",
@@ -2065,6 +1561,33 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8485646.png",
     "position": "D",
     "birthDate": "2007-07-15"
+  },
+  {
+    "id": "8484466",
+    "name": "Tuomas Uronen",
+    "nhlRights": "VGK",
+    "position": "R",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8484466.png",
+    "height": 183,
+    "weight": 90,
+    "birthDate": "2005-03-19",
+    "sources": [
+      "team_prospects:VGK",
+      "draft_picks:2023"
+    ],
+    "currentTeam": "Henderson Silver Knights",
+    "league": "AHL",
+    "stats": {
+      "gp": 20,
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {}
   },
   {
     "id": "8481697",
@@ -2107,7 +1630,7 @@
     "currentTeam": "Tappara",
     "league": "Liiga",
     "stats": {
-      "gp": 15,
+      "gp": 16,
       "goals": 2,
       "assists": 3,
       "points": 5,
@@ -2117,30 +1640,6 @@
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {}
-  },
-  {
-    "id": "8480010",
-    "name": "Eemeli Rasanen",
-    "nhlRights": "TOR",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Tingsryds AIF",
-    "league": "HockeyAllsvenskan",
-    "stats": {
-      "gp": 22,
-      "goals": 0,
-      "assists": 4,
-      "points": 4,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20222023,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480010.png",
-    "position": "D",
-    "birthDate": "1999-03-06"
   },
   {
     "id": "8484473",
@@ -2203,7 +1702,7 @@
     "currentTeam": "Ã„ssÃ¤t",
     "league": "Liiga",
     "stats": {
-      "gp": 28,
+      "gp": 29,
       "goals": 2,
       "assists": 2,
       "points": 4,
@@ -2216,30 +1715,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479512.png",
     "position": "R",
     "birthDate": "1997-07-10"
-  },
-  {
-    "id": "8485052",
-    "name": "Markus Loponen",
-    "nhlRights": "WPG",
-    "sources": [
-      "draft_picks:2024"
-    ],
-    "currentTeam": "Lake Superior State Univ.",
-    "league": "NCAA",
-    "stats": {
-      "gp": 13,
-      "goals": 3,
-      "assists": 1,
-      "points": 4,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8485052.png",
-    "position": "C",
-    "birthDate": "2006-06-17"
   },
   {
     "id": "8479405",
@@ -2278,7 +1753,7 @@
     "currentTeam": "Univ. of Massachusetts",
     "league": "NCAA",
     "stats": {
-      "gp": 15,
+      "gp": 16,
       "goals": 1,
       "assists": 3,
       "points": 4,
@@ -2289,33 +1764,6 @@
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8486017.png"
-  },
-  {
-    "id": "8484466",
-    "name": "Tuomas Uronen",
-    "nhlRights": "VGK",
-    "position": "R",
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8484466.png",
-    "height": 183,
-    "weight": 90,
-    "birthDate": "2005-03-19",
-    "sources": [
-      "team_prospects:VGK",
-      "draft_picks:2023"
-    ],
-    "currentTeam": "Henderson Silver Knights",
-    "league": "AHL",
-    "stats": {
-      "gp": 19,
-      "goals": 1,
-      "assists": 3,
-      "points": 4,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {}
   },
   {
     "id": "8480001",
@@ -2333,7 +1781,7 @@
     "currentTeam": "Hartford Wolf Pack",
     "league": "AHL",
     "stats": {
-      "gp": 19,
+      "gp": 20,
       "goals": 1,
       "assists": 3,
       "points": 4,
@@ -2354,7 +1802,7 @@
     "currentTeam": "MalmÃ¶ Redhawks",
     "league": "SHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 1,
       "assists": 2,
       "points": 3,
@@ -2384,7 +1832,7 @@
     "currentTeam": "Texas Stars",
     "league": "AHL",
     "stats": {
-      "gp": 17,
+      "gp": 18,
       "goals": 2,
       "assists": 1,
       "points": 3,
@@ -2396,18 +1844,18 @@
     "hasCurrentSeasonStats": {}
   },
   {
-    "id": "8481027",
-    "name": "Lenni Killinen",
-    "nhlRights": "CAR",
+    "id": "8482868",
+    "name": "Kalle Vaisanen",
+    "nhlRights": "NYR",
     "sources": [
-      "draft_picks:2018"
+      "draft_picks:2021"
     ],
-    "currentTeam": "IF BjÃ¶rklÃ¶ven",
-    "league": "SHL",
+    "currentTeam": "Maine Mariners",
+    "league": "ECHL",
     "stats": {
-      "gp": 21,
-      "goals": 0,
-      "assists": 3,
+      "gp": 10,
+      "goals": 1,
+      "assists": 2,
       "points": 3,
       "savePct": 0.0,
       "gaa": 0.0,
@@ -2415,9 +1863,9 @@
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481027.png",
-    "position": "R",
-    "birthDate": "2000-06-15"
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482868.png",
+    "position": "L",
+    "birthDate": "2003-01-28"
   },
   {
     "id": "8481614",
@@ -2444,40 +1892,16 @@
     "birthDate": "2001-01-18"
   },
   {
-    "id": "8481066",
-    "name": "Toni Utunen",
-    "nhlRights": "VAN",
+    "id": "8482756",
+    "name": "Aleksi Malinen",
+    "nhlRights": "NYI",
     "sources": [
-      "draft_picks:2018"
+      "draft_picks:2021"
     ],
-    "currentTeam": "Ilves",
+    "currentTeam": "JYP",
     "league": "Liiga",
     "stats": {
-      "gp": 27,
-      "goals": 1,
-      "assists": 2,
-      "points": 3,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481066.png",
-    "position": "D",
-    "birthDate": "2000-04-27"
-  },
-  {
-    "id": "8480256",
-    "name": "Antti Palojarvi",
-    "nhlRights": "PIT",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Parru HT",
-    "league": "III-divisioona",
-    "stats": {
-      "gp": 3,
+      "gp": 15,
       "goals": 0,
       "assists": 2,
       "points": 2,
@@ -2485,11 +1909,38 @@
       "gaa": 0.0,
       "shutouts": 0
     },
-    "lastSeason": 20222023,
+    "lastSeason": 20232024,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480256.png",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482756.png",
     "position": "D",
-    "birthDate": "1999-01-18"
+    "birthDate": "2003-05-26"
+  },
+  {
+    "id": "8484397",
+    "name": "Arttu Karki",
+    "nhlRights": "VGK",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8484397.png",
+    "height": 188,
+    "weight": 80,
+    "birthDate": "2004-12-08",
+    "sources": [
+      "team_prospects:VGK",
+      "draft_picks:2023"
+    ],
+    "currentTeam": "Jukurit",
+    "league": "Liiga",
+    "stats": {
+      "gp": 15,
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {}
   },
   {
     "id": "8485041",
@@ -2507,7 +1958,7 @@
     "currentTeam": "Idaho Steelheads",
     "league": "ECHL",
     "stats": {
-      "gp": 16,
+      "gp": 17,
       "goals": 0,
       "assists": 2,
       "points": 2,
@@ -2543,16 +1994,16 @@
     "birthDate": "1998-09-01"
   },
   {
-    "id": "8480200",
-    "name": "Santeri Virtanen",
-    "nhlRights": "WPG",
+    "id": "8482727",
+    "name": "Samu Tuomaala",
+    "nhlRights": "PHI",
     "sources": [
-      "draft_picks:2017"
+      "draft_picks:2021"
     ],
-    "currentTeam": "Lukko",
-    "league": "Liiga",
+    "currentTeam": "LinkÃ¶ping HC",
+    "league": "SHL",
     "stats": {
-      "gp": 7,
+      "gp": 9,
       "goals": 1,
       "assists": 1,
       "points": 2,
@@ -2562,9 +2013,9 @@
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480200.png",
-    "position": "C",
-    "birthDate": "1999-05-11"
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482727.png",
+    "position": "R",
+    "birthDate": "2003-01-08"
   },
   {
     "id": "8486282",
@@ -2592,31 +2043,52 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8486282.png"
   },
   {
-    "id": "8484397",
-    "name": "Arttu Karki",
-    "nhlRights": "VGK",
-    "position": "D",
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8484397.png",
-    "height": 188,
-    "weight": 80,
-    "birthDate": "2004-12-08",
+    "id": "8482866",
+    "name": "Ville Ottavainen",
+    "nhlRights": "SEA",
     "sources": [
-      "team_prospects:VGK",
-      "draft_picks:2023"
+      "draft_picks:2021"
     ],
-    "currentTeam": "Jukurit",
-    "league": "Liiga",
+    "currentTeam": "Seattle Kraken",
+    "league": "NHL",
     "stats": {
-      "gp": 14,
-      "goals": 0,
+      "gp": 12,
+      "goals": 1,
       "assists": 1,
+      "points": 2,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482866.png",
+    "position": "D",
+    "birthDate": "2002-08-12"
+  },
+  {
+    "id": "8482691",
+    "name": "Aatu Räty",
+    "nhlRights": "NYI",
+    "sources": [
+      "draft_picks:2021"
+    ],
+    "currentTeam": "Vancouver Canucks",
+    "league": "NHL",
+    "stats": {
+      "gp": 4,
+      "goals": 1,
+      "assists": 0,
       "points": 1,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
     },
     "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {}
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482691.png",
+    "position": "C",
+    "birthDate": "2002-11-14"
   },
   {
     "id": "8483471",
@@ -2682,7 +2154,7 @@
     "currentTeam": "KÃ¤rpÃ¤t",
     "league": "Liiga",
     "stats": {
-      "gp": 8,
+      "gp": 9,
       "goals": 0,
       "assists": 1,
       "points": 1,
@@ -2736,7 +2208,7 @@
     "currentTeam": "Columbus Blue Jackets",
     "league": "NHL",
     "stats": {
-      "gp": 5,
+      "gp": 6,
       "goals": 1,
       "assists": 0,
       "points": 1,
@@ -2826,54 +2298,6 @@
     "hasCurrentSeasonStats": false
   },
   {
-    "id": "8482727",
-    "name": "Samu Tuomaala",
-    "nhlRights": "PHI",
-    "sources": [
-      "draft_picks:2021"
-    ],
-    "currentTeam": "LinkÃ¶ping HC",
-    "league": "SHL",
-    "stats": {
-      "gp": 8,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482727.png",
-    "position": "R",
-    "birthDate": "2003-01-08"
-  },
-  {
-    "id": "8480255",
-    "name": "Sebastian Repo",
-    "nhlRights": "FLA",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "HIFK",
-    "league": "Liiga",
-    "stats": {
-      "gp": 5,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20252026,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480255.png",
-    "position": "R",
-    "birthDate": "1996-06-23"
-  },
-  {
     "id": "8481572",
     "name": "Ville Heinola",
     "nhlRights": "WPG",
@@ -2898,11 +2322,11 @@
     "birthDate": "2001-03-02"
   },
   {
-    "id": "8482691",
-    "name": "Aatu Räty",
-    "nhlRights": "NYI",
+    "id": "8480237",
+    "name": "Aarne Talvitie",
+    "nhlRights": "NJD",
     "sources": [
-      "draft_picks:2021"
+      "draft_picks:2017"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -2923,17 +2347,22 @@
     "sources": [
       "draft_picks:2021"
     ],
-    "league": "Unknown",
-    "currentTeam": "Unknown",
+    "currentTeam": "Kalamazoo Wings",
+    "league": "ECHL",
     "stats": {
-      "gp": 0,
+      "gp": 9,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.0,
+      "savePct": 0.916,
       "gaa": 0.0,
       "shutouts": 0
-    }
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482875.png",
+    "position": "G",
+    "birthDate": "2003-02-26"
   },
   {
     "id": "8483463",
@@ -2955,11 +2384,30 @@
     }
   },
   {
-    "id": "8482756",
-    "name": "Aleksi Malinen",
-    "nhlRights": "NYI",
+    "id": "8480037",
+    "name": "Aleksi Heponiemi",
+    "nhlRights": "FLA",
     "sources": [
-      "draft_picks:2021"
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8480256",
+    "name": "Antti Palojarvi",
+    "nhlRights": "PIT",
+    "sources": [
+      "draft_picks:2017"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -2980,22 +2428,36 @@
     "sources": [
       "draft_picks:2025"
     ],
-    "currentTeam": "HIFK",
-    "league": "Liiga",
+    "league": "Unknown",
+    "currentTeam": "Unknown",
     "stats": {
-      "gp": 21,
+      "gp": 0,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8485617.png",
-    "position": "C",
-    "birthDate": "2007-07-21"
+    }
+  },
+  {
+    "id": "8485587",
+    "name": "Benjamin Rautiainen",
+    "nhlRights": "TBL",
+    "sources": [
+      "draft_picks:2025"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
   },
   {
     "id": "8485659",
@@ -3007,11 +2469,11 @@
     "currentTeam": "Lukko",
     "league": "Liiga",
     "stats": {
-      "gp": 20,
+      "gp": 21,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.918,
+      "savePct": 0.916,
       "gaa": 0.0,
       "shutouts": 1
     },
@@ -3022,35 +2484,68 @@
     "birthDate": "2005-12-04"
   },
   {
+    "id": "8480009",
+    "name": "Eeli Tolvanen",
+    "nhlRights": "NSH",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8480010",
+    "name": "Eemeli Rasanen",
+    "nhlRights": "TOR",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
     "id": "8484881",
     "name": "Eemil Vinni",
     "nhlRights": "EDM",
     "sources": [
       "draft_picks:2024"
     ],
-    "currentTeam": "Fort Wayne Komets",
-    "league": "ECHL",
+    "league": "Unknown",
+    "currentTeam": "Unknown",
     "stats": {
-      "gp": 6,
+      "gp": 0,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.904,
+      "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8484881.png",
-    "position": "G",
-    "birthDate": "2005-12-18"
+    }
   },
   {
-    "id": "8482882",
-    "name": "Eetu Liukas",
-    "nhlRights": "NYI",
+    "id": "8480185",
+    "name": "Eetu Luostarinen",
+    "nhlRights": "CAR",
     "sources": [
-      "draft_picks:2021"
+      "draft_picks:2017"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -3071,22 +2566,17 @@
     "sources": [
       "draft_picks:2017"
     ],
-    "currentTeam": "TPS",
-    "league": "Liiga",
+    "league": "Unknown",
+    "currentTeam": "Unknown",
     "stats": {
-      "gp": 17,
+      "gp": 0,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.88,
+      "savePct": 0.0,
       "gaa": 0.0,
-      "shutouts": 1
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480199.png",
-    "position": "G",
-    "birthDate": "1999-04-19"
+      "shutouts": 0
+    }
   },
   {
     "id": "8484492",
@@ -3132,6 +2622,25 @@
     "birthDate": "1999-01-31"
   },
   {
+    "id": "8485014",
+    "name": "Heikki Ruohonen",
+    "nhlRights": "PHI",
+    "sources": [
+      "draft_picks:2024"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
     "id": "8482472",
     "name": "Henrik Tikkanen",
     "nhlRights": "NYI",
@@ -3141,11 +2650,11 @@
     "currentTeam": "Trenton Ironhawks",
     "league": "ECHL",
     "stats": {
-      "gp": 7,
+      "gp": 8,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.894,
+      "savePct": 0.891,
       "gaa": 0.0,
       "shutouts": 0
     },
@@ -3161,6 +2670,25 @@
     "nhlRights": "SEA",
     "sources": [
       "draft_picks:2022"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8480829",
+    "name": "Jesperi Kotkaniemi",
+    "nhlRights": "MTL",
+    "sources": [
+      "draft_picks:2018"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -3259,6 +2787,63 @@
     "hasCurrentSeasonStats": false
   },
   {
+    "id": "8480038",
+    "name": "Joni Ikonen",
+    "nhlRights": "MTL",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8485047",
+    "name": "Joona Saarelainen",
+    "nhlRights": "TBL",
+    "sources": [
+      "draft_picks:2024"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8485076",
+    "name": "Joona Väisänen",
+    "nhlRights": "PIT",
+    "sources": [
+      "draft_picks:2024"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
     "id": "8484407",
     "name": "Juha Jatkola",
     "nhlRights": "NSH",
@@ -3309,22 +2894,17 @@
     "sources": [
       "draft_picks:2018"
     ],
-    "currentTeam": "Nashville Predators",
-    "league": "NHL",
+    "league": "Unknown",
+    "currentTeam": "Unknown",
     "stats": {
-      "gp": 8,
+      "gp": 0,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.877551,
+      "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8481020.png",
-    "position": "G",
-    "birthDate": "2000-03-11"
+    }
   },
   {
     "id": "8486235",
@@ -3371,11 +2951,11 @@
     }
   },
   {
-    "id": "8482868",
-    "name": "Kalle Vaisanen",
-    "nhlRights": "NYR",
+    "id": "8480000",
+    "name": "Kasper Kotkansalo",
+    "nhlRights": "DET",
     "sources": [
-      "draft_picks:2021"
+      "draft_picks:2017"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -3424,11 +3004,11 @@
     "currentTeam": "HPK",
     "league": "Liiga",
     "stats": {
-      "gp": 19,
+      "gp": 20,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.905,
+      "savePct": 0.907,
       "gaa": 0.0,
       "shutouts": 1
     },
@@ -3503,6 +3083,44 @@
     "birthDate": "2002-08-13"
   },
   {
+    "id": "8481027",
+    "name": "Lenni Killinen",
+    "nhlRights": "CAR",
+    "sources": [
+      "draft_picks:2018"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8485052",
+    "name": "Markus Loponen",
+    "nhlRights": "WPG",
+    "sources": [
+      "draft_picks:2024"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
     "id": "8479338",
     "name": "Markus Niemelainen",
     "nhlRights": "EDM",
@@ -3551,6 +3169,44 @@
     "birthDate": "2002-09-11"
   },
   {
+    "id": "8485611",
+    "name": "Max Westergard",
+    "nhlRights": "PHI",
+    "sources": [
+      "draft_picks:2025"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8481034",
+    "name": "Mikael Hakkarainen",
+    "nhlRights": "CHI",
+    "sources": [
+      "draft_picks:2018"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
     "id": "8483671",
     "name": "Miko Matikka",
     "nhlRights": "ARI",
@@ -3570,11 +3226,30 @@
     }
   },
   {
-    "id": "8482757",
-    "name": "Niko Huuhtanen",
-    "nhlRights": "TBL",
+    "id": "8480983",
+    "name": "Miska Kukkonen",
+    "nhlRights": "BUF",
     "sources": [
-      "draft_picks:2021"
+      "draft_picks:2018"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8466320",
+    "name": "Niklas Nordgren",
+    "nhlRights": "CHI",
+    "sources": [
+      "draft_picks:2018"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -3598,7 +3273,7 @@
     "currentTeam": "Jokerit",
     "league": "Liiga",
     "stats": {
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -3613,11 +3288,106 @@
     "birthDate": "1998-05-05"
   },
   {
+    "id": "8480194",
+    "name": "Oskari Laaksonen",
+    "nhlRights": "BUF",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8481047",
+    "name": "Otto Kivenmaki",
+    "nhlRights": "DET",
+    "sources": [
+      "draft_picks:2018"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
     "id": "8483509",
     "name": "Otto Salin",
     "nhlRights": "LAK",
     "sources": [
       "draft_picks:2022"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8481048",
+    "name": "Patrik Siikanen",
+    "nhlRights": "EDM",
+    "sources": [
+      "draft_picks:2018"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8480273",
+    "name": "Patrik Virta",
+    "nhlRights": "NYR",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8479610",
+    "name": "Petrus Palmu",
+    "nhlRights": "VAN",
+    "sources": [
+      "draft_picks:2017"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -3681,6 +3451,30 @@
     "sources": [
       "draft_picks:2021"
     ],
+    "currentTeam": "KalPa",
+    "league": "Liiga",
+    "stats": {
+      "gp": 13,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.918,
+      "gaa": 0.0,
+      "shutouts": 1
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482871.png",
+    "position": "G",
+    "birthDate": "2002-10-22"
+  },
+  {
+    "id": "8480845",
+    "name": "Rasmus Kupari",
+    "nhlRights": "LAK",
+    "sources": [
+      "draft_picks:2018"
+    ],
     "league": "Unknown",
     "currentTeam": "Unknown",
     "stats": {
@@ -3699,6 +3493,44 @@
     "nhlRights": "CHI",
     "sources": [
       "draft_picks:2022"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8480071",
+    "name": "Robin Salo",
+    "nhlRights": "NYI",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8480207",
+    "name": "Roope Laavainen",
+    "nhlRights": "CHI",
+    "sources": [
+      "draft_picks:2017"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -3738,17 +3570,22 @@
     "sources": [
       "draft_picks:2021"
     ],
-    "league": "Unknown",
-    "currentTeam": "Unknown",
+    "currentTeam": "Charlotte Checkers",
+    "league": "AHL",
     "stats": {
-      "gp": 0,
+      "gp": 5,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
-    }
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8482760.png",
+    "position": "C",
+    "birthDate": "2003-04-09"
   },
   {
     "id": "8481701",
@@ -3760,7 +3597,7 @@
     "currentTeam": "HV71",
     "league": "SHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -3794,28 +3631,99 @@
     }
   },
   {
-    "id": "8484861",
-    "name": "Sebastian Soini",
-    "nhlRights": "MIN",
+    "id": "8480200",
+    "name": "Santeri Virtanen",
+    "nhlRights": "WPG",
     "sources": [
-      "draft_picks:2024"
+      "draft_picks:2017"
     ],
-    "currentTeam": "Jukurit",
-    "league": "Liiga",
+    "league": "Unknown",
+    "currentTeam": "Unknown",
     "stats": {
-      "gp": 7,
+      "gp": 0,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8484861.png",
-    "position": "D",
-    "birthDate": "2006-06-10"
+    }
+  },
+  {
+    "id": "8485377",
+    "name": "Sascha Boumedienne",
+    "nhlRights": "WPG",
+    "sources": [
+      "draft_picks:2025"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8480255",
+    "name": "Sebastian Repo",
+    "nhlRights": "FLA",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8484861",
+    "name": "Sebastian Soini",
+    "nhlRights": "MIN",
+    "sources": [
+      "draft_picks:2024"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
+  },
+  {
+    "id": "8481066",
+    "name": "Toni Utunen",
+    "nhlRights": "VAN",
+    "sources": [
+      "draft_picks:2018"
+    ],
+    "league": "Unknown",
+    "currentTeam": "Unknown",
+    "stats": {
+      "gp": 0,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    }
   },
   {
     "id": "8483508",
@@ -3843,17 +3751,22 @@
     "sources": [
       "draft_picks:2022"
     ],
-    "league": "Unknown",
-    "currentTeam": "Unknown",
+    "currentTeam": "Idaho Steelheads",
+    "league": "ECHL",
     "stats": {
-      "gp": 0,
+      "gp": 6,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.0,
+      "savePct": 0.926,
       "gaa": 0.0,
       "shutouts": 0
-    }
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8483475.png",
+    "position": "G",
+    "birthDate": "2004-01-25"
   },
   {
     "id": "8480045",
@@ -3916,54 +3829,6 @@
     "sources": [
       "draft_picks:2024"
     ],
-    "currentTeam": "JYP",
-    "league": "Liiga",
-    "stats": {
-      "gp": 19,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484851.png",
-    "position": "D",
-    "birthDate": "2006-02-15"
-  },
-  {
-    "id": "8481001",
-    "name": "Veini Vehvilainen",
-    "nhlRights": "CBJ",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "Jokerit",
-    "league": "Liiga",
-    "stats": {
-      "gp": 3,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "savePct": 0.828,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481001.png",
-    "position": "G",
-    "birthDate": "1997-02-13"
-  },
-  {
-    "id": "8482759",
-    "name": "Viljami Marjala",
-    "nhlRights": "BUF",
-    "sources": [
-      "draft_picks:2021"
-    ],
     "league": "Unknown",
     "currentTeam": "Unknown",
     "stats": {
@@ -3977,11 +3842,11 @@
     }
   },
   {
-    "id": "8482866",
-    "name": "Ville Ottavainen",
-    "nhlRights": "SEA",
+    "id": "8481001",
+    "name": "Veini Vehvilainen",
+    "nhlRights": "CBJ",
     "sources": [
-      "draft_picks:2021"
+      "draft_picks:2018"
     ],
     "league": "Unknown",
     "currentTeam": "Unknown",
@@ -4002,22 +3867,17 @@
     "sources": [
       "draft_picks:2017"
     ],
-    "currentTeam": "JoKP",
-    "league": "Mestis",
+    "league": "Unknown",
+    "currentTeam": "Unknown",
     "stats": {
-      "gp": 3,
+      "gp": 0,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
-    },
-    "lastSeason": 20212022,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480265.png",
-    "position": "D",
-    "birthDate": "1998-10-08"
+    }
   },
   {
     "id": "8484451",
