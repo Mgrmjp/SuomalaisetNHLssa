@@ -1,54 +1,6 @@
 {
-  "updatedAt": "2026-12-07T18:18:40Z",
+  "updatedAt": "2026-12-08T17:46:08Z",
   "games": [
-    {
-      "gameId": 2026020483,
-      "startTime": "2026-12-08T00:00:00Z",
-      "awayTeam": "CBJ",
-      "homeTeam": "TBL",
-      "finnishPlayers": [
-        {
-          "name": "Mikael Pyyhtia",
-          "team": "CBJ"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020484,
-      "startTime": "2026-12-08T00:00:00Z",
-      "awayTeam": "NJD",
-      "homeTeam": "NYR",
-      "finnishPlayers": [
-        {
-          "name": "Lenni Hämeenaho",
-          "team": "NJD"
-        },
-        {
-          "name": "Eeli Tolvanen",
-          "team": "NYR"
-        },
-        {
-          "name": "Joonas Korpisalo",
-          "team": "NYR"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020485,
-      "startTime": "2026-12-08T02:00:00Z",
-      "awayTeam": "WSH",
-      "homeTeam": "VAN",
-      "finnishPlayers": [
-        {
-          "name": "Kevin Lankinen",
-          "team": "VAN"
-        },
-        {
-          "name": "Leevi Meriläinen",
-          "team": "VAN"
-        }
-      ]
-    },
     {
       "gameId": 2026020486,
       "startTime": "2026-12-09T00:00:00Z",
@@ -142,6 +94,54 @@
         {
           "name": "Rasmus Ristolainen",
           "team": "PHI"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020489,
+      "startTime": "2026-12-09T00:30:00Z",
+      "awayTeam": "CHI",
+      "homeTeam": "PIT",
+      "finnishPlayers": [
+        {
+          "name": "Teuvo Teravainen",
+          "team": "CHI"
+        },
+        {
+          "name": "Ville Koivunen",
+          "team": "PIT"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020491,
+      "startTime": "2026-12-09T01:00:00Z",
+      "awayTeam": "COL",
+      "homeTeam": "STL",
+      "finnishPlayers": [
+        {
+          "name": "Artturi Lehkonen",
+          "team": "COL"
+        },
+        {
+          "name": "Aleksanteri Kaskimaki",
+          "team": "STL"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020493,
+      "startTime": "2026-12-09T01:00:00Z",
+      "awayTeam": "NSH",
+      "homeTeam": "CGY",
+      "finnishPlayers": [
+        {
+          "name": "Justus Annunen",
+          "team": "NSH"
+        },
+        {
+          "name": "Juuse Saros",
+          "team": "NSH"
         }
       ]
     }
