@@ -1,70 +1,6 @@
 {
-  "updatedAt": "2026-12-09T20:00:22Z",
+  "updatedAt": "2026-12-10T21:57:46Z",
   "games": [
-    {
-      "gameId": 2026020496,
-      "startTime": "2026-12-10T00:00:00Z",
-      "awayTeam": "DET",
-      "homeTeam": "NJD",
-      "finnishPlayers": [
-        {
-          "name": "Lenni Hämeenaho",
-          "team": "NJD"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020497,
-      "startTime": "2026-12-10T00:30:00Z",
-      "awayTeam": "TOR",
-      "homeTeam": "DAL",
-      "finnishPlayers": [
-        {
-          "name": "Arttu Hyry",
-          "team": "DAL"
-        },
-        {
-          "name": "Esa Lindell",
-          "team": "DAL"
-        },
-        {
-          "name": "Joel Kiviranta",
-          "team": "DAL"
-        },
-        {
-          "name": "Mikko Rantanen",
-          "team": "DAL"
-        },
-        {
-          "name": "Miro Heiskanen",
-          "team": "DAL"
-        },
-        {
-          "name": "Roope Hintz",
-          "team": "DAL"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020498,
-      "startTime": "2026-12-10T02:30:00Z",
-      "awayTeam": "SJS",
-      "homeTeam": "LAK",
-      "finnishPlayers": [
-        {
-          "name": "Erik Haula",
-          "team": "LAK"
-        },
-        {
-          "name": "Joel Armia",
-          "team": "LAK"
-        },
-        {
-          "name": "Samuel Helenius",
-          "team": "LAK"
-        }
-      ]
-    },
     {
       "gameId": 2026020499,
       "startTime": "2026-12-11T00:00:00Z",
@@ -158,6 +94,46 @@
         {
           "name": "Matias Maccelli",
           "team": "NYI"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020505,
+      "startTime": "2026-12-11T00:00:00Z",
+      "awayTeam": "MIN",
+      "homeTeam": "CBJ",
+      "finnishPlayers": [
+        {
+          "name": "Olli Määttä",
+          "team": "MIN"
+        },
+        {
+          "name": "Mikael Pyyhtia",
+          "team": "CBJ"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020506,
+      "startTime": "2026-12-11T00:00:00Z",
+      "awayTeam": "CHI",
+      "homeTeam": "WPG",
+      "finnishPlayers": [
+        {
+          "name": "Teuvo Teravainen",
+          "team": "CHI"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020507,
+      "startTime": "2026-12-11T02:00:00Z",
+      "awayTeam": "STL",
+      "homeTeam": "UTA",
+      "finnishPlayers": [
+        {
+          "name": "Aleksanteri Kaskimaki",
+          "team": "STL"
         }
       ]
     }
