@@ -1,64 +1,148 @@
 {
-  "updatedAt": "2026-12-11T22:54:38Z",
+  "updatedAt": "2026-12-12T21:33:44Z",
   "games": [
     {
-      "gameId": 2026020510,
-      "startTime": "2026-12-12T00:00:00Z",
-      "awayTeam": "NYR",
+      "gameId": 2026020518,
+      "startTime": "2026-12-13T00:00:00Z",
+      "awayTeam": "ANA",
+      "homeTeam": "BUF",
+      "finnishPlayers": [
+        {
+          "name": "Mikael Granlund",
+          "team": "ANA"
+        },
+        {
+          "name": "Ville Husso",
+          "team": "ANA"
+        },
+        {
+          "name": "Konsta Helenius",
+          "team": "BUF"
+        },
+        {
+          "name": "Ukko-Pekka Luukkonen",
+          "team": "BUF"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020520,
+      "startTime": "2026-12-13T00:00:00Z",
+      "awayTeam": "EDM",
+      "homeTeam": "OTT",
+      "finnishPlayers": [
+        {
+          "name": "Kasperi Kapanen",
+          "team": "EDM"
+        },
+        {
+          "name": "Viljami Marjala",
+          "team": "EDM"
+        },
+        {
+          "name": "Nikolas Matinpalo",
+          "team": "OTT"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020521,
+      "startTime": "2026-12-13T00:00:00Z",
+      "awayTeam": "FLA",
       "homeTeam": "DET",
       "finnishPlayers": [
         {
-          "name": "Eeli Tolvanen",
-          "team": "NYR"
+          "name": "Aleksander Barkov",
+          "team": "FLA"
         },
         {
-          "name": "Joonas Korpisalo",
-          "team": "NYR"
+          "name": "Anton Lundell",
+          "team": "FLA"
+        },
+        {
+          "name": "Eetu Luostarinen",
+          "team": "FLA"
+        },
+        {
+          "name": "Niko Mikkola",
+          "team": "FLA"
         }
       ]
     },
     {
-      "gameId": 2026020511,
-      "startTime": "2026-12-12T00:00:00Z",
-      "awayTeam": "CGY",
-      "homeTeam": "PHI",
+      "gameId": 2026020522,
+      "startTime": "2026-12-13T00:00:00Z",
+      "awayTeam": "UTA",
+      "homeTeam": "CHI",
       "finnishPlayers": [
         {
-          "name": "Rasmus Ristolainen",
-          "team": "PHI"
+          "name": "Teuvo Teravainen",
+          "team": "CHI"
         }
       ]
     },
     {
-      "gameId": 2026020512,
-      "startTime": "2026-12-12T00:00:00Z",
-      "awayTeam": "NYI",
-      "homeTeam": "CAR",
+      "gameId": 2026020523,
+      "startTime": "2026-12-13T01:00:00Z",
+      "awayTeam": "STL",
+      "homeTeam": "DAL",
       "finnishPlayers": [
         {
-          "name": "Matias Maccelli",
-          "team": "NYI"
+          "name": "Aleksanteri Kaskimaki",
+          "team": "STL"
         },
         {
-          "name": "Jesperi Kotkaniemi",
-          "team": "CAR"
+          "name": "Arttu Hyry",
+          "team": "DAL"
         },
         {
-          "name": "Juuso Välimäki",
-          "team": "CAR"
+          "name": "Esa Lindell",
+          "team": "DAL"
         },
         {
-          "name": "Sebastian Aho",
-          "team": "CAR"
+          "name": "Joel Kiviranta",
+          "team": "DAL"
+        },
+        {
+          "name": "Mikko Rantanen",
+          "team": "DAL"
+        },
+        {
+          "name": "Miro Heiskanen",
+          "team": "DAL"
+        },
+        {
+          "name": "Roope Hintz",
+          "team": "DAL"
         }
       ]
     },
     {
-      "gameId": 2026020513,
-      "startTime": "2026-12-12T03:00:00Z",
-      "awayTeam": "LAK",
-      "homeTeam": "SJS",
+      "gameId": 2026020524,
+      "startTime": "2026-12-13T02:00:00Z",
+      "awayTeam": "WSH",
+      "homeTeam": "COL",
       "finnishPlayers": [
+        {
+          "name": "Artturi Lehkonen",
+          "team": "COL"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020525,
+      "startTime": "2026-12-13T03:00:00Z",
+      "awayTeam": "VAN",
+      "homeTeam": "LAK",
+      "finnishPlayers": [
+        {
+          "name": "Kevin Lankinen",
+          "team": "VAN"
+        },
+        {
+          "name": "Leevi Meriläinen",
+          "team": "VAN"
+        },
         {
           "name": "Erik Haula",
           "team": "LAK"
@@ -74,54 +158,22 @@
       ]
     },
     {
-      "gameId": 2026020514,
-      "startTime": "2026-12-12T18:00:00Z",
-      "awayTeam": "NJD",
-      "homeTeam": "BOS",
+      "gameId": 2026020526,
+      "startTime": "2026-12-13T03:00:00Z",
+      "awayTeam": "NSH",
+      "homeTeam": "SEA",
       "finnishPlayers": [
         {
-          "name": "Lenni Hämeenaho",
-          "team": "NJD"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020515,
-      "startTime": "2026-12-12T18:00:00Z",
-      "awayTeam": "MTL",
-      "homeTeam": "CBJ",
-      "finnishPlayers": [
-        {
-          "name": "Oliver Kapanen",
-          "team": "MTL"
+          "name": "Justus Annunen",
+          "team": "NSH"
         },
         {
-          "name": "Mikael Pyyhtia",
-          "team": "CBJ"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020516,
-      "startTime": "2026-12-12T20:30:00Z",
-      "awayTeam": "PIT",
-      "homeTeam": "TBL",
-      "finnishPlayers": [
+          "name": "Juuse Saros",
+          "team": "NSH"
+        },
         {
-          "name": "Ville Koivunen",
-          "team": "PIT"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020517,
-      "startTime": "2026-12-12T20:30:00Z",
-      "awayTeam": "WPG",
-      "homeTeam": "MIN",
-      "finnishPlayers": [
-        {
-          "name": "Olli Määttä",
-          "team": "MIN"
+          "name": "Kaapo Kakko",
+          "team": "SEA"
         }
       ]
     }
