@@ -144,6 +144,30 @@
     "birthDate": "2003-10-26"
   },
   {
+    "id": "8481705",
+    "name": "Santeri Airola",
+    "nhlRights": "PIT",
+    "sources": [
+      "draft_picks:2019"
+    ],
+    "currentTeam": "SaiPa",
+    "league": "Liiga",
+    "stats": {
+      "gp": 28,
+      "goals": 4,
+      "assists": 22,
+      "points": 26,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481705.png",
+    "position": "D",
+    "birthDate": "2000-06-29"
+  },
+  {
     "id": "8481554",
     "name": "Kaapo Kakko",
     "nhlRights": "NYR",
@@ -153,10 +177,10 @@
     "currentTeam": "Seattle Kraken",
     "league": "NHL",
     "stats": {
-      "gp": 34,
+      "gp": 35,
       "goals": 7,
-      "assists": 17,
-      "points": 24,
+      "assists": 18,
+      "points": 25,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
@@ -219,28 +243,28 @@
     "birthDate": "2002-01-10"
   },
   {
-    "id": "8481705",
-    "name": "Santeri Airola",
-    "nhlRights": "PIT",
+    "id": "8479610",
+    "name": "Petrus Palmu",
+    "nhlRights": "VAN",
     "sources": [
-      "draft_picks:2019"
+      "draft_picks:2017"
     ],
     "currentTeam": "SaiPa",
     "league": "Liiga",
     "stats": {
-      "gp": 27,
-      "goals": 4,
-      "assists": 20,
-      "points": 24,
+      "gp": 25,
+      "goals": 12,
+      "assists": 11,
+      "points": 23,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481705.png",
-    "position": "D",
-    "birthDate": "2000-06-29"
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479610.png",
+    "position": "R",
+    "birthDate": "1997-07-16"
   },
   {
     "id": "8484183",
@@ -252,7 +276,7 @@
     "currentTeam": "Grand Rapids Griffins",
     "league": "AHL",
     "stats": {
-      "gp": 31,
+      "gp": 32,
       "goals": 10,
       "assists": 12,
       "points": 22,
@@ -267,28 +291,28 @@
     "birthDate": "2005-08-23"
   },
   {
-    "id": "8479610",
-    "name": "Petrus Palmu",
-    "nhlRights": "VAN",
+    "id": "8481695",
+    "name": "Henri Nikkanen",
+    "nhlRights": "WPG",
     "sources": [
-      "draft_picks:2017"
+      "draft_picks:2019"
     ],
-    "currentTeam": "SaiPa",
+    "currentTeam": "Jokerit",
     "league": "Liiga",
     "stats": {
-      "gp": 24,
-      "goals": 12,
-      "assists": 10,
-      "points": 22,
+      "gp": 34,
+      "goals": 9,
+      "assists": 12,
+      "points": 21,
       "savePct": 0.0,
       "gaa": 0.0,
       "shutouts": 0
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479610.png",
-    "position": "R",
-    "birthDate": "1997-07-16"
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481695.png",
+    "position": "C",
+    "birthDate": "2001-04-28"
   },
   {
     "id": "8482128",
@@ -324,7 +348,7 @@
     "currentTeam": "Dallas Stars",
     "league": "NHL",
     "stats": {
-      "gp": 29,
+      "gp": 30,
       "goals": 7,
       "assists": 14,
       "points": 21,
@@ -457,30 +481,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481052.png",
     "position": "L",
     "birthDate": "1999-10-03"
-  },
-  {
-    "id": "8481695",
-    "name": "Henri Nikkanen",
-    "nhlRights": "WPG",
-    "sources": [
-      "draft_picks:2019"
-    ],
-    "currentTeam": "Jokerit",
-    "league": "Liiga",
-    "stats": {
-      "gp": 33,
-      "goals": 9,
-      "assists": 10,
-      "points": 19,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481695.png",
-    "position": "C",
-    "birthDate": "2001-04-28"
   },
   {
     "id": "8483465",
@@ -630,6 +630,33 @@
     "birthDate": "2006-04-04"
   },
   {
+    "id": "8481704",
+    "name": "Juuso Parssinen",
+    "nhlRights": "NYR",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481704.png",
+    "height": 188,
+    "weight": 96,
+    "birthDate": "2001-02-01",
+    "sources": [
+      "team_prospects:NYR",
+      "draft_picks:2019"
+    ],
+    "currentTeam": "Hartford Wolf Pack",
+    "league": "AHL",
+    "stats": {
+      "gp": 24,
+      "goals": 8,
+      "assists": 9,
+      "points": 17,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": false
+  },
+  {
     "id": "8486104",
     "name": "Oliver Suvanto",
     "nhlRights": "WSH",
@@ -713,7 +740,7 @@
     "currentTeam": "Jokerit",
     "league": "Liiga",
     "stats": {
-      "gp": 33,
+      "gp": 34,
       "goals": 6,
       "assists": 9,
       "points": 15,
@@ -752,33 +779,6 @@
     "birthDate": "1998-02-25"
   },
   {
-    "id": "8481704",
-    "name": "Juuso Parssinen",
-    "nhlRights": "NYR",
-    "position": "C",
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481704.png",
-    "height": 188,
-    "weight": 96,
-    "birthDate": "2001-02-01",
-    "sources": [
-      "team_prospects:NYR",
-      "draft_picks:2019"
-    ],
-    "currentTeam": "Hartford Wolf Pack",
-    "league": "AHL",
-    "stats": {
-      "gp": 23,
-      "goals": 7,
-      "assists": 8,
-      "points": 15,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false
-  },
-  {
     "id": "8486305",
     "name": "Luka Arkko",
     "nhlRights": "DET",
@@ -813,7 +813,7 @@
     "currentTeam": "New York Islanders",
     "league": "NHL",
     "stats": {
-      "gp": 26,
+      "gp": 27,
       "goals": 4,
       "assists": 11,
       "points": 15,
@@ -994,7 +994,7 @@
     "currentTeam": "Coachella Valley Firebirds",
     "league": "AHL",
     "stats": {
-      "gp": 29,
+      "gp": 30,
       "goals": 6,
       "assists": 7,
       "points": 13,
@@ -1079,6 +1079,30 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481047.png",
     "position": "R",
     "birthDate": "2000-03-24"
+  },
+  {
+    "id": "8481048",
+    "name": "Patrik Siikanen",
+    "nhlRights": "EDM",
+    "sources": [
+      "draft_picks:2018"
+    ],
+    "currentTeam": "SaiPa",
+    "league": "Liiga",
+    "stats": {
+      "gp": 25,
+      "goals": 10,
+      "assists": 3,
+      "points": 13,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": {},
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481048.png",
+    "position": "L",
+    "birthDate": "2000-04-16"
   },
   {
     "id": "8480207",
@@ -1348,30 +1372,6 @@
     "birthDate": "1998-09-02"
   },
   {
-    "id": "8481048",
-    "name": "Patrik Siikanen",
-    "nhlRights": "EDM",
-    "sources": [
-      "draft_picks:2018"
-    ],
-    "currentTeam": "SaiPa",
-    "league": "Liiga",
-    "stats": {
-      "gp": 24,
-      "goals": 8,
-      "assists": 3,
-      "points": 11,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": {},
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481048.png",
-    "position": "L",
-    "birthDate": "2000-04-16"
-  },
-  {
     "id": "8481703",
     "name": "Valtteri Puustinen",
     "nhlRights": "PIT",
@@ -1429,7 +1429,7 @@
     "currentTeam": "Ontario Reign",
     "league": "AHL",
     "stats": {
-      "gp": 21,
+      "gp": 23,
       "goals": 7,
       "assists": 3,
       "points": 10,
@@ -1528,7 +1528,7 @@
     "currentTeam": "Buffalo Sabres",
     "league": "NHL",
     "stats": {
-      "gp": 20,
+      "gp": 21,
       "goals": 4,
       "assists": 6,
       "points": 10,
@@ -1751,7 +1751,7 @@
     "currentTeam": "Savannah Ghost Pirates",
     "league": "ECHL",
     "stats": {
-      "gp": 17,
+      "gp": 18,
       "goals": 4,
       "assists": 4,
       "points": 8,
@@ -1877,7 +1877,7 @@
     "currentTeam": "Henderson Silver Knights",
     "league": "AHL",
     "stats": {
-      "gp": 23,
+      "gp": 24,
       "goals": 3,
       "assists": 4,
       "points": 7,
@@ -1949,7 +1949,7 @@
     "currentTeam": "HC Sparta Praha",
     "league": "Czechia",
     "stats": {
-      "gp": 27,
+      "gp": 28,
       "goals": 3,
       "assists": 4,
       "points": 7,
@@ -2027,7 +2027,7 @@
     "currentTeam": "Henderson Silver Knights",
     "league": "AHL",
     "stats": {
-      "gp": 24,
+      "gp": 25,
       "goals": 3,
       "assists": 4,
       "points": 7,
@@ -2409,6 +2409,33 @@
     "birthDate": "2001-06-22"
   },
   {
+    "id": "8480001",
+    "name": "Urho Vaakanainen",
+    "nhlRights": "NYR",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480001.png",
+    "height": 188,
+    "weight": 93,
+    "birthDate": "1999-01-01",
+    "sources": [
+      "team_prospects:NYR",
+      "draft_picks:2017"
+    ],
+    "currentTeam": "Hartford Wolf Pack",
+    "league": "AHL",
+    "stats": {
+      "gp": 26,
+      "goals": 1,
+      "assists": 4,
+      "points": 5,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": false
+  },
+  {
     "id": "8486111",
     "name": "Vilho Vanhatalo",
     "nhlRights": "FLA",
@@ -2655,33 +2682,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8483508.png",
     "position": "C",
     "birthDate": "2004-05-05"
-  },
-  {
-    "id": "8480001",
-    "name": "Urho Vaakanainen",
-    "nhlRights": "NYR",
-    "position": "D",
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480001.png",
-    "height": 188,
-    "weight": 93,
-    "birthDate": "1999-01-01",
-    "sources": [
-      "team_prospects:NYR",
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Hartford Wolf Pack",
-    "league": "AHL",
-    "stats": {
-      "gp": 25,
-      "goals": 1,
-      "assists": 3,
-      "points": 4,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false
   },
   {
     "id": "8482163",
@@ -3183,6 +3183,30 @@
     "birthDate": "2001-03-20"
   },
   {
+    "id": "8479355",
+    "name": "Olli Juolevi",
+    "nhlRights": "VAN",
+    "sources": [
+      "draft_picks:2016"
+    ],
+    "currentTeam": "Jokerit",
+    "league": "Liiga",
+    "stats": {
+      "gp": 8,
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479355.png",
+    "position": "D",
+    "birthDate": "1998-05-05"
+  },
+  {
     "id": "8479339",
     "name": "Patrik Laine",
     "nhlRights": "WPG",
@@ -3438,11 +3462,11 @@
     "currentTeam": "Fort Wayne Komets",
     "league": "ECHL",
     "stats": {
-      "gp": 9,
+      "gp": 10,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.888,
+      "savePct": 0.887,
       "gaa": 0.0,
       "shutouts": 0
     },
@@ -3510,7 +3534,7 @@
     "currentTeam": "Boston Bruins",
     "league": "NHL",
     "stats": {
-      "gp": 1,
+      "gp": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
@@ -3685,11 +3709,11 @@
     "currentTeam": "Nashville Predators",
     "league": "NHL",
     "stats": {
-      "gp": 10,
+      "gp": 11,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.868421,
+      "savePct": 0.871486,
       "gaa": 0.0,
       "shutouts": 0
     },
@@ -3872,30 +3896,6 @@
     },
     "lastSeason": 20262027,
     "hasCurrentSeasonStats": true
-  },
-  {
-    "id": "8479355",
-    "name": "Olli Juolevi",
-    "nhlRights": "VAN",
-    "sources": [
-      "draft_picks:2016"
-    ],
-    "currentTeam": "Jokerit",
-    "league": "Liiga",
-    "stats": {
-      "gp": 7,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479355.png",
-    "position": "D",
-    "birthDate": "1998-05-05"
   },
   {
     "id": "8485627",
@@ -4081,11 +4081,11 @@
     "currentTeam": "Buffalo Sabres",
     "league": "NHL",
     "stats": {
-      "gp": 20,
+      "gp": 21,
       "goals": 0,
       "assists": 0,
       "points": 0,
-      "savePct": 0.8861,
+      "savePct": 0.888278,
       "gaa": 0.0,
       "shutouts": 1
     },
