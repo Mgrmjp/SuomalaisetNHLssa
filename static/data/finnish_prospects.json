@@ -105,7 +105,7 @@
     "currentTeam": "HC Ajoie",
     "league": "NL",
     "stats": {
-      "gp": 31,
+      "gp": 32,
       "goals": 12,
       "assists": 15,
       "points": 27,
@@ -201,7 +201,7 @@
     "currentTeam": "Seattle Kraken",
     "league": "NHL",
     "stats": {
-      "gp": 35,
+      "gp": 36,
       "goals": 7,
       "assists": 18,
       "points": 25,
@@ -291,6 +291,30 @@
     "birthDate": "2005-08-23"
   },
   {
+    "id": "8480036",
+    "name": "Miro Heiskanen",
+    "nhlRights": "DAL",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "currentTeam": "Dallas Stars",
+    "league": "NHL",
+    "stats": {
+      "gp": 31,
+      "goals": 7,
+      "assists": 15,
+      "points": 22,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480036.png",
+    "position": "D",
+    "birthDate": "1999-07-18"
+  },
+  {
     "id": "8481695",
     "name": "Henri Nikkanen",
     "nhlRights": "WPG",
@@ -337,30 +361,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482128.png",
     "position": "R",
     "birthDate": "2002-01-11"
-  },
-  {
-    "id": "8480036",
-    "name": "Miro Heiskanen",
-    "nhlRights": "DAL",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "Dallas Stars",
-    "league": "NHL",
-    "stats": {
-      "gp": 30,
-      "goals": 7,
-      "assists": 14,
-      "points": 21,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480036.png",
-    "position": "D",
-    "birthDate": "1999-07-18"
   },
   {
     "id": "8481052",
@@ -779,6 +779,30 @@
     "birthDate": "1998-02-25"
   },
   {
+    "id": "8481575",
+    "name": "Lassi Thomson",
+    "nhlRights": "OTT",
+    "sources": [
+      "draft_picks:2019"
+    ],
+    "currentTeam": "HC Lugano",
+    "league": "NL",
+    "stats": {
+      "gp": 22,
+      "goals": 5,
+      "assists": 10,
+      "points": 15,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481575.png",
+    "position": "D",
+    "birthDate": "2000-09-24"
+  },
+  {
     "id": "8486305",
     "name": "Luka Arkko",
     "nhlRights": "DET",
@@ -813,7 +837,7 @@
     "currentTeam": "New York Islanders",
     "league": "NHL",
     "stats": {
-      "gp": 27,
+      "gp": 28,
       "goals": 4,
       "assists": 11,
       "points": 15,
@@ -902,30 +926,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479540.png",
     "position": "C",
     "birthDate": "1998-06-01"
-  },
-  {
-    "id": "8481575",
-    "name": "Lassi Thomson",
-    "nhlRights": "OTT",
-    "sources": [
-      "draft_picks:2019"
-    ],
-    "currentTeam": "HC Lugano",
-    "league": "NL",
-    "stats": {
-      "gp": 21,
-      "goals": 5,
-      "assists": 9,
-      "points": 14,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481575.png",
-    "position": "D",
-    "birthDate": "2000-09-24"
   },
   {
     "id": "8481034",
@@ -1153,6 +1153,30 @@
     "birthDate": "2007-01-17"
   },
   {
+    "id": "8482758",
+    "name": "Ville Koivunen",
+    "nhlRights": "CAR",
+    "sources": [
+      "draft_picks:2021"
+    ],
+    "currentTeam": "Pittsburgh Penguins",
+    "league": "NHL",
+    "stats": {
+      "gp": 33,
+      "goals": 3,
+      "assists": 10,
+      "points": 13,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482758.png",
+    "position": "R",
+    "birthDate": "2003-06-13"
+  },
+  {
     "id": "8482463",
     "name": "Axel Rindell",
     "nhlRights": "TOR",
@@ -1295,30 +1319,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480273.png",
     "position": "C",
     "birthDate": "1996-03-06"
-  },
-  {
-    "id": "8482758",
-    "name": "Ville Koivunen",
-    "nhlRights": "CAR",
-    "sources": [
-      "draft_picks:2021"
-    ],
-    "currentTeam": "Pittsburgh Penguins",
-    "league": "NHL",
-    "stats": {
-      "gp": 32,
-      "goals": 3,
-      "assists": 9,
-      "points": 12,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482758.png",
-    "position": "R",
-    "birthDate": "2003-06-13"
   },
   {
     "id": "8484877",
@@ -1471,6 +1471,30 @@
     "birthDate": "2002-07-22"
   },
   {
+    "id": "8483463",
+    "name": "Aleksanteri Kaskimaki",
+    "nhlRights": "STL",
+    "sources": [
+      "draft_picks:2022"
+    ],
+    "currentTeam": "St. Louis Blues",
+    "league": "NHL",
+    "stats": {
+      "gp": 28,
+      "goals": 3,
+      "assists": 7,
+      "points": 10,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": true,
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483463.png",
+    "position": "C",
+    "birthDate": "2004-02-06"
+  },
+  {
     "id": "8482882",
     "name": "Eetu Liukas",
     "nhlRights": "NYI",
@@ -1528,7 +1552,7 @@
     "currentTeam": "Buffalo Sabres",
     "league": "NHL",
     "stats": {
-      "gp": 21,
+      "gp": 22,
       "goals": 4,
       "assists": 6,
       "points": 10,
@@ -1613,30 +1637,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8481699.png",
     "position": "R",
     "birthDate": "2001-07-05"
-  },
-  {
-    "id": "8483463",
-    "name": "Aleksanteri Kaskimaki",
-    "nhlRights": "STL",
-    "sources": [
-      "draft_picks:2022"
-    ],
-    "currentTeam": "St. Louis Blues",
-    "league": "NHL",
-    "stats": {
-      "gp": 27,
-      "goals": 3,
-      "assists": 6,
-      "points": 9,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": true,
-    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483463.png",
-    "position": "C",
-    "birthDate": "2004-02-06"
   },
   {
     "id": "8481574",
@@ -1785,6 +1785,30 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480000.png",
     "position": "D",
     "birthDate": "1998-11-16"
+  },
+  {
+    "id": "8480005",
+    "name": "Kristian Vesalainen",
+    "nhlRights": "WPG",
+    "sources": [
+      "draft_picks:2017"
+    ],
+    "currentTeam": "HC Sparta Praha",
+    "league": "Czechia",
+    "stats": {
+      "gp": 29,
+      "goals": 4,
+      "assists": 4,
+      "points": 8,
+      "savePct": 0.0,
+      "gaa": 0.0,
+      "shutouts": 0
+    },
+    "lastSeason": 20262027,
+    "hasCurrentSeasonStats": false,
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480005.png",
+    "position": "L",
+    "birthDate": "1999-06-01"
   },
   {
     "id": "8484177",
@@ -1938,30 +1962,6 @@
     "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480009.png",
     "position": "R",
     "birthDate": "1999-04-22"
-  },
-  {
-    "id": "8480005",
-    "name": "Kristian Vesalainen",
-    "nhlRights": "WPG",
-    "sources": [
-      "draft_picks:2017"
-    ],
-    "currentTeam": "HC Sparta Praha",
-    "league": "Czechia",
-    "stats": {
-      "gp": 28,
-      "goals": 3,
-      "assists": 4,
-      "points": 7,
-      "savePct": 0.0,
-      "gaa": 0.0,
-      "shutouts": 0
-    },
-    "lastSeason": 20262027,
-    "hasCurrentSeasonStats": false,
-    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8480005.png",
-    "position": "L",
-    "birthDate": "1999-06-01"
   },
   {
     "id": "8481702",
@@ -2771,7 +2771,7 @@
     "currentTeam": "Columbus Blue Jackets",
     "league": "NHL",
     "stats": {
-      "gp": 13,
+      "gp": 14,
       "goals": 1,
       "assists": 2,
       "points": 3,
@@ -3531,7 +3531,7 @@
     "currentTeam": "Boston Bruins",
     "league": "NHL",
     "stats": {
-      "gp": 2,
+      "gp": 3,
       "goals": 0,
       "assists": 0,
       "points": 0,
