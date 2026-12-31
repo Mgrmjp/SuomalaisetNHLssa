@@ -137,4 +137,16 @@ onMount(() => {
     gap: var(--space-5);
     min-width: 0;
 }
+@media (max-width: 640px) {
+    .view-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .view-actions :global(.segmented-control) {
+        grid-column: 1/-1;
+    }
+    .view-actions :global(.segmented-control .ui-control) {
+        flex: 1;
+    }
+}
 </style>

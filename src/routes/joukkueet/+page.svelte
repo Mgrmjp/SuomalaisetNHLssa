@@ -1,6 +1,5 @@
 <script>
 // @ts-nocheck
-import { ChevronLeft } from 'lucide-svelte'
 import { base } from '$app/paths'
 import FinnishRoster from '$lib/components/game/FinnishRoster.svelte'
 import PageHeader from '$lib/components/ui/PageHeader.svelte'
@@ -43,11 +42,9 @@ import PageShell from '$lib/components/ui/PageShell.svelte'
 
 <div class="public-view min-h-screen">
     <PageShell width="wide">
-        <a class="back-link" href={base + '/'}>
-            <ChevronLeft class="h-4 w-4" aria-hidden="true" />
-            Takaisin etusivulle
-        </a>
         <PageHeader
+            backHref={base + '/'}
+            backLabel="Takaisin etusivulle"
             title="Suomalaiset joukkueittain"
             subtitle="NHL-joukkueiden suomalaispelaajat"
         />

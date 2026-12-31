@@ -75,10 +75,6 @@ const currentPath = $derived($page.url.pathname)
 
 <style>
 .nav-tabs-container {
-    --toolbar-control-height: 2.5rem;
-    --toolbar-radius: 14px;
-    --toolbar-padding: 0.25rem;
-    --card-radius-sm: calc(var(--toolbar-radius) - var(--toolbar-padding) - 1px);
     display: flex;
     justify-content: center;
     width: fit-content;
@@ -90,13 +86,6 @@ const currentPath = $derived($page.url.pathname)
 
 .nav-tabs-container :global(.nav-tabs-list) {
     gap: 0.2rem;
-    padding: var(--toolbar-padding);
-    border: 1px solid white;
-    border-radius: var(--toolbar-radius);
-    background: rgba(245, 250, 255, 0.96);
-    box-shadow:
-        0 5px 18px rgba(31, 83, 141, 0.2),
-        0 0 0 1px #bdd9f7;
 }
 
 .nav-tab-item {
@@ -110,7 +99,7 @@ const currentPath = $derived($page.url.pathname)
     min-height: var(--toolbar-control-height);
     padding: 0 1.25rem;
     border-radius: var(--card-radius-sm);
-    color: #475467;
+    color: var(--accent-ink);
     font-size: 0.8125rem;
     font-weight: 600;
     line-height: 1;
@@ -141,7 +130,7 @@ const currentPath = $derived($page.url.pathname)
 .nav-tab-item :global(.nav-tab-icon) {
     width: 1.05rem;
     height: 1.05rem;
-    color: #98a2b3;
+    color: var(--color-muted);
     flex-shrink: 0;
     transition: color 0.16s ease;
 }
@@ -156,13 +145,12 @@ const currentPath = $derived($page.url.pathname)
 
 @media (max-width: 767px) {
     .nav-tabs-container {
-        --toolbar-control-height: 2.75rem;
         width: 100%;
     }
     .nav-tabs-container :global(.nav-tabs-list) {
         display: grid;
         grid-auto-flow: column;
-        grid-auto-columns: minmax(0, 1fr);
+        grid-auto-columns: minmax(max-content, 1fr);
         width: 100%;
         overflow: visible;
     }
@@ -171,7 +159,7 @@ const currentPath = $derived($page.url.pathname)
         padding-inline: 0;
         flex-direction: column;
         gap: 0.15rem;
-        font-size: clamp(0.6rem, 2.2vw, 0.75rem);
+        font-size: clamp(0.625rem, 2.95vw, 0.75rem);
     }
     .nav-tab-item :global(.nav-tab-icon) {
         width: 1rem;

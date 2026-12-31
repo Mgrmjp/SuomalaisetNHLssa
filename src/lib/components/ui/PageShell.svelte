@@ -2,10 +2,10 @@
 // @ts-nocheck
 import NavTabs from './NavTabs.svelte'
 
-const { children, width = 'wide', compact = false, navigation = true } = $props()
+const { children, width = 'wide', navigation = true } = $props()
 </script>
 
-<div class="page-shell dashboard-bg" class:page-shell--compact={compact} data-width={width}>
+<div class="page-shell dashboard-bg" data-width={width}>
     {#if navigation}<div class="page-shell__navigation"><NavTabs /></div>{/if}
     {@render children()}
 </div>
@@ -17,7 +17,7 @@ const { children, width = 'wide', compact = false, navigation = true } = $props(
     width: min(calc(100% - 2 * var(--page-gutter)), var(--page-shell-max, var(--rail-max)));
     min-height: 100vh;
     margin-inline: auto;
-    padding: var(--space-6) 0 var(--space-10);
+    padding: var(--page-top) 0 var(--space-9);
 }
 
 .page-shell[data-width='dashboard'] {
@@ -25,7 +25,7 @@ const { children, width = 'wide', compact = false, navigation = true } = $props(
 }
 
 .page-shell__navigation {
-    margin-bottom: var(--space-6);
+    margin-bottom: var(--space-4);
 }
 
 .page-shell[data-width='content'] {
@@ -34,15 +34,5 @@ const { children, width = 'wide', compact = false, navigation = true } = $props(
 
 .page-shell[data-width='medium'] {
     --page-shell-max: 72rem;
-}
-
-.page-shell--compact {
-    padding-block-start: var(--space-7);
-}
-
-@media (max-width: 640px) {
-    .page-shell {
-        padding-block: var(--space-7) var(--space-9);
-    }
 }
 </style>

@@ -146,6 +146,7 @@ export default defineConfig({
                         '/api/finnish-players',
                         '/api/available-dates',
                         '/api/player-photo',
+                        '/api/player-form/',
                     ]
                     if (localEndpoints.some((endpoint) => path.startsWith(endpoint))) {
                         return path
@@ -159,6 +160,7 @@ export default defineConfig({
                         '/api/finnish-players',
                         '/api/available-dates',
                         '/api/player-photo',
+                        '/api/player-form/',
                     ]
                     if (localEndpoints.some((endpoint) => req.url?.startsWith(endpoint))) {
                         return req.url // Return the URL to bypass the proxy

@@ -1,6 +1,5 @@
 <script>
 // @ts-nocheck
-import { ChevronLeft } from 'lucide-svelte'
 
 import { onMount } from 'svelte'
 import { base } from '$app/paths'
@@ -102,14 +101,11 @@ onMount(() => {
     <script src="https://storage.ko-fi.com/cdn/widget/Widget_2.js" on:load={initKofi}></script>
 </svelte:head>
 
-<PageShell width="content" compact>
+<PageShell width="content">
     <div class="info-page">
-        <a href={base + '/'} class="back-link">
-            <ChevronLeft size={16} aria-hidden="true" />
-            Takaisin etusivulle
-        </a>
-
         <PageHeader
+            backHref={base + '/'}
+            backLabel="Takaisin etusivulle"
             title="Tietoa Suomi NHL -sivustosta"
             subtitle="Suomalaisten NHL-tilastot selkeästi samassa paikassa."
             align="left"
@@ -119,7 +115,7 @@ onMount(() => {
         <div class="info-sections">
             <section class="info-section">
                 <Card>
-                    <h2>Sivustosta</h2>
+                    <h2 class="section-title">Sivustosta</h2>
                     <p>
                         Suomi NHL -sivusto seuraa suomalaisten NHL-pelaajien ottelutilastoja
                         päivittäin. Voit valita minkä tahansa päivän ja nähdä kyseisenä iltana
@@ -132,7 +128,7 @@ onMount(() => {
 
             <section class="info-section">
                 <Card>
-                    <h2>Tietolähteet</h2>
+                    <h2 class="section-title">Tietolähteet</h2>
                     <p>
                         Pelaajatiedot haetaan NHL:n virallisista lähteistä (NHL.com API). Sivusto
                         päivittyy automaattisesti kun uutta pelitietoa on saatavilla. Kaikki
@@ -161,7 +157,7 @@ onMount(() => {
 
             <section class="info-section support-section">
                 <Card>
-                    <h2>Tue sivustoa</h2>
+                    <h2 class="section-title">Tue sivustoa</h2>
                     <div id="kofi-widget-container"></div>
                 </Card>
             </section>
@@ -174,11 +170,6 @@ onMount(() => {
 </PageShell>
 
 <style>
-.info-page {
-    display: grid;
-    gap: var(--space-6);
-}
-
 .info-sections {
     display: grid;
     gap: var(--space-4);
@@ -186,10 +177,6 @@ onMount(() => {
 
 h2 {
     margin: 0 0 var(--space-3);
-    color: var(--color-ink);
-    font-size: 1.2rem;
-    font-weight: 700;
-    line-height: 1.3;
 }
 
 p {
@@ -201,16 +188,6 @@ p {
 .info-copy {
     display: grid;
     gap: var(--space-2);
-}
-
-ul {
-    margin: 0 0 0 var(--space-6);
-    color: #475467;
-    list-style: disc;
-}
-
-li + li {
-    margin-top: var(--space-1);
 }
 
 .disclosure-note {
@@ -227,11 +204,6 @@ li + li {
     display: flex;
     justify-content: center;
     min-height: 2.75rem;
-}
-
-#kofi-widget-container :global(*) {
-    border-radius: 0 !important;
-    box-shadow: none !important;
 }
 
 .info-footer {

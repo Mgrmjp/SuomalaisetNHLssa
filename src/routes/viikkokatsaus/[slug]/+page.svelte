@@ -101,14 +101,11 @@ function formatDate(dateStr) {
     })}
 </svelte:head>
 
-<PageShell width="content" compact>
+<PageShell width="content">
     <div class="article-page">
-        <a href={base + '/viikkokatsaus'} class="back-link">
-            <ChevronLeft size={16} aria-hidden="true" />
-            Takaisin viikkokatsauksiin
-        </a>
-
         <PageHeader
+            backHref={base + '/viikkokatsaus'}
+            backLabel="Takaisin viikkokatsauksiin"
             title={data.article.title}
             subtitle={`${formatDate(data.article.date)} · Viikko ${data.article.week}, ${data.article.year}`}
             align="left"
@@ -168,18 +165,11 @@ function formatDate(dateStr) {
 </PageShell>
 
 <style>
-.article-page {
-    display: grid;
-    min-width: 0;
-    gap: var(--space-6);
-}
-
 .article-page > :global(*) {
     min-width: 0;
     max-width: 100%;
 }
 
-.back-link,
 .article-nav__link {
     display: inline-flex;
     align-items: center;
@@ -191,12 +181,10 @@ function formatDate(dateStr) {
     transition: color 0.16s ease;
 }
 
-.back-link:hover,
 .article-nav__link:hover {
     color: var(--accent);
 }
 
-.back-link:focus-visible,
 .article-nav__link:focus-visible {
     outline: 3px solid var(--accent-glow);
     outline-offset: 3px;
@@ -213,7 +201,7 @@ function formatDate(dateStr) {
     height: 5rem;
     overflow: hidden;
     border: 1px solid var(--color-panel-border);
-    border-radius: 0;
+    border-radius: var(--card-radius-sm);
     background: var(--accent-ice);
     box-shadow: none;
 }
@@ -221,8 +209,7 @@ function formatDate(dateStr) {
 .featured-player__image :global(.featured-player__photo) {
     width: 100%;
     height: 100%;
-    border-radius: 0 !important;
-    box-shadow: none !important;
+    border-radius: var(--card-radius-sm);
     object-fit: cover;
 }
 
@@ -278,8 +265,6 @@ function formatDate(dateStr) {
     overflow: hidden;
     border: 1px solid var(--color-panel-border);
     border-collapse: collapse;
-    border-radius: 0 !important;
-    box-shadow: none !important;
     font-size: 0.95rem;
 }
 
@@ -359,11 +344,11 @@ function formatDate(dateStr) {
 .article-content :global(video),
 .article-content :global(iframe),
 .article-content :global(button) {
-    border-radius: 0 !important;
-    box-shadow: none !important;
+    border-radius: var(--card-radius-sm);
 }
 
 .article-nav {
+    margin-top: var(--space-6);
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: start;

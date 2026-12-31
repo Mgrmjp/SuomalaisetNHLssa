@@ -49,6 +49,7 @@ async function visit(page, path) {
 }
 try {
     for (const width of process.env.UI_STATES_ONLY ? [] : [375, 768, 1440]) {
+        let navTop
         for (const path of routes) {
             const page = await browser.newPage()
             const errors = []
@@ -71,6 +72,12 @@ try {
                 const geometry = await page.evaluate(() => ({
                     width: document.documentElement.clientWidth,
                     scrollWidth: document.documentElement.scrollWidth,
+                    navTop: document.querySelector('.nav-tabs-list')?.getBoundingClientRect().top,
+                    clippedNames: [
+                        ...document.querySelectorAll(
+                            '.player-row .player-name,.player-row .player-team,.nav-tab-item'
+                        ),
+                    ].some((node) => node.scrollWidth > node.clientWidth + 1),
                     navHeight: document.querySelector('.nav-tabs-list')?.getBoundingClientRect()
                         .height,
                     surface: [...document.querySelectorAll('.ui-surface, .panel')]
@@ -109,6 +116,11 @@ try {
                     !geometry.navHeight || geometry.navHeight <= 58,
                     'Navigation stays in one scrollable row'
                 )
+                if (geometry.navTop != null) {
+                    navTop ??= geometry.navTop
+                    assert.equal(geometry.navTop, navTop, 'Navigation stays aligned across routes')
+                }
+                assert(!geometry.clippedNames, 'Navigation labels and roster names fit')
                 for (const surface of geometry.surface) {
                     assert.equal(
                         surface.top,
@@ -259,6 +271,13 @@ try {
     const tablePage = await browser.newPage()
     await tablePage.setViewport({ width: 375, height: 960 })
     await visit(tablePage, '/pisteporssi/')
+    assert(
+        await tablePage.$eval(
+            '.leaderboard-table tbody .points-cell',
+            (cell) => cell.getBoundingClientRect().right <= innerWidth
+        ),
+        'Points are visible before scrolling'
+    )
     await tablePage.focus('.ui-table-scroll')
     await tablePage.keyboard.press('ArrowRight')
     await tablePage.waitForFunction(

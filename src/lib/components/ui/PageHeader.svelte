@@ -21,12 +21,20 @@ const {
             <span>{backLabel}</span>
         </a>
     {/if}
-    {#if showLogo}
-        <a href={base + '/'} class="page-header__logo-link" aria-label="Palaa etusivulle">
-            <img src={base + '/logo.svg'} alt="" class="page-header__logo" width="64" height="64" />
-        </a>
-    {/if}
-    <h1>{title}</h1>
+    <div class="page-header__title">
+        {#if showLogo}
+            <a href={base + '/'} class="page-header__logo-link" aria-label="Palaa etusivulle">
+                <img
+                    src={base + '/logo.svg'}
+                    alt=""
+                    class="page-header__logo"
+                    width="64"
+                    height="64"
+                />
+            </a>
+        {/if}
+        <h1>{title}</h1>
+    </div>
     {#if subtitle}
         <p>{subtitle}</p>
     {/if}
@@ -37,115 +45,75 @@ const {
 
 <style>
 .page-header {
-    width: 100%;
     min-width: 0;
-    max-width: none;
-    margin: 0 auto var(--space-6);
+    margin-bottom: var(--space-6);
     overflow-wrap: anywhere;
     text-align: center;
 }
-
 .page-header--left {
-    margin-inline: 0;
     text-align: left;
 }
-
-.page-header__logo-link {
-    display: inline-block;
-    margin-bottom: var(--space-3);
-}
-
-.page-header__back {
+.page-header__back,
+.page-header__title {
     display: flex;
     align-items: center;
-    gap: var(--space-1);
-    margin-bottom: var(--space-5);
-    color: var(--color-muted);
-    font-size: 0.875rem;
-    font-weight: 700;
-    text-decoration: none;
-    width: fit-content;
-    margin-inline: auto;
+    gap: var(--space-3);
+    justify-content: center;
 }
-
+.page-header__back {
+    gap: var(--space-1);
+    min-height: 2rem;
+    margin: 0 auto var(--space-3);
+    width: fit-content;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-muted);
+    text-decoration: none;
+}
 .page-header__back:hover {
     color: var(--accent);
+    text-decoration: underline;
 }
-
 .page-header--left .page-header__back {
     margin-inline: 0;
 }
-
-.page-header__back:focus-visible {
-    outline: 3px solid var(--accent-glow);
-    outline-offset: 3px;
+.page-header--left .page-header__title {
+    justify-content: flex-start;
 }
-
-.page-header__logo-link:focus-visible {
-    outline: 3px solid var(--accent-glow);
-    outline-offset: 3px;
+.page-header__logo-link {
+    flex: none;
 }
-
 .page-header__logo {
     display: block;
-    width: 2.5rem;
-    height: 2.5rem;
-    transition: transform 0.2s ease;
+    width: clamp(2rem, 4vw, 2.5rem);
+    height: auto;
 }
-
-.page-header__logo-link:hover .page-header__logo {
-    transform: translateY(-1px);
-}
-
 h1 {
     margin: 0;
     color: var(--color-ink);
-    font-size: clamp(1.5rem, 3vw, 2.125rem);
-    font-weight: 700;
+    font-size: clamp(1.375rem, 3vw, 2rem);
+    font-weight: 750;
     line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
 }
-
 [data-size='hero'] h1 {
-    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
-    line-height: 1.2;
+    font-size: clamp(1.625rem, 3.5vw, 2.5rem);
 }
-
 [data-size='compact'] h1 {
-    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-size: clamp(1.375rem, 3vw, 1.875rem);
 }
-
 p {
     max-width: 42rem;
-    margin: var(--space-4) auto 0;
+    margin: var(--space-2) auto 0;
     color: var(--color-muted);
     font-size: 0.875rem;
-    line-height: 1.6;
+    line-height: 1.5;
 }
-
 .page-header--left p {
     margin-inline: 0;
 }
-
 .page-header__actions {
-    margin-top: var(--space-6);
-}
-
-@media (max-width: 640px) {
-    .page-header {
-        margin-bottom: var(--space-7);
-    }
-
-    h1,
-    [data-size='hero'] h1 {
-        font-size: 1.75rem;
-    }
-
-    [data-size='compact'] h1 {
-        font-size: 1.75rem;
-    }
-
-    p {
-        font-size: 0.875rem;
-    }
+    margin-top: var(--space-4);
 }
 </style>

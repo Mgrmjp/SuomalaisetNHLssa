@@ -16,11 +16,14 @@ import { replaceState } from '$app/navigation'
 import { base } from '$app/paths'
 import { page } from '$app/stores'
 import DateControls from '$lib/components/game/DateControls.svelte'
+import PlayerForm from '$lib/components/game/PlayerForm.svelte'
+import { isCompletedGame } from '$lib/utils/gameStateHelpers.mjs'
 import PlayerList from '$lib/components/game/PlayerList.svelte'
 import AdContainer from '$lib/components/ui/AdContainer.svelte'
 import NavTabs from '$lib/components/ui/NavTabs.svelte'
 import TeamLogo from '$lib/components/ui/TeamLogo.svelte'
 import {
+    error,
     followsDefaultDate,
     games,
     initializeGameData,
@@ -334,6 +337,14 @@ onMount(() => {
                         <PlayerList upcomingGames={data.upcomingGames} />
                     {/if}
 
+                    {#if !loadingResults && !$error && !activeBreak}
+                        <PlayerForm
+                            date={$selectedDate}
+                            finals={$games.games.filter((game) => isCompletedGame(game.gameState))
+                                .length}
+                        />
+                    {/if}
+
                     <!-- Playoff tracker — same card language -->
                     {#if SHOW_PLAYOFF_TRACKER}
                         <section class="panel panel--playoff" class:panel--active={activeBreak}>
@@ -467,14 +478,10 @@ onMount(() => {
     width: min(calc(100% - 2 * var(--page-gutter)), var(--rail-max));
     max-width: var(--rail-max);
     margin: 0 auto;
-    padding: 0.75rem 0 2rem;
+    padding: var(--page-top) 0 var(--space-7);
 }
 
 .dashboard__toolbar {
-    --toolbar-control-height: 2.5rem;
-    --toolbar-radius: 14px;
-    --toolbar-padding: 0.25rem;
-    --card-radius-sm: calc(var(--toolbar-radius) - var(--toolbar-padding) - 1px);
     display: flex;
     flex-wrap: wrap;
     align-items: flex-start;
@@ -486,15 +493,6 @@ onMount(() => {
     width: max-content;
     max-width: 100%;
     min-width: 0;
-}
-.dashboard__toolbar .dashboard__date :global(.date-controls__card) {
-    padding: var(--toolbar-padding);
-    border: 1px solid white;
-    border-radius: var(--toolbar-radius);
-    background: rgba(245, 250, 255, 0.96);
-    box-shadow:
-        0 5px 18px rgba(31, 83, 141, 0.2),
-        0 0 0 1px #bdd9f7;
 }
 .dashboard__date {
     flex: 0 1 360px;
@@ -963,12 +961,7 @@ onMount(() => {
        Mobile / narrow
        ============================================ */
 @media (max-width: 767px) {
-    .page-shell {
-        padding: 0.75rem 0 2rem;
-    }
-
     .dashboard__toolbar {
-        --toolbar-control-height: 2.75rem;
         flex-direction: column;
         align-items: stretch;
     }

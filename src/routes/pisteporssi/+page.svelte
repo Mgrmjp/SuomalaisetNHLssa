@@ -1,7 +1,6 @@
 <script>
 // @ts-nocheck
 
-import { ChevronLeft } from 'lucide-svelte'
 import { fade } from 'svelte/transition'
 import { base } from '$app/paths'
 import Card from '$lib/components/ui/Card.svelte'
@@ -26,14 +25,14 @@ const formattedSeason = `${seasonId.substring(0, 4)}-${seasonId.substring(6, 8)}
 </script>
 
 <svelte:head>
-    <title>Suomalaisten Pistepörssi {formattedSeason} - Tilastot per kausi - NHL</title>
+    <title>Suomalaisten pistepörssi {formattedSeason} - Tilastot per kausi - NHL</title>
     <meta
         name="description"
         content="Kaikki suomalaiset NHL-pelaajat ja tilastot per kausi. Katso kuka johtaa suomalaisten pistepörssiä kaudella {formattedSeason}."
     />
     <meta
         property="og:title"
-        content="Suomalaisten Pistepörssi {formattedSeason} - Tilastot per kausi - NHL"
+        content="Suomalaisten pistepörssi {formattedSeason} - Tilastot per kausi - NHL"
     />
     <meta
         property="og:description"
@@ -64,12 +63,10 @@ const formattedSeason = `${seasonId.substring(0, 4)}-${seasonId.substring(6, 8)}
 
 <div class="public-view min-h-screen">
     <PageShell width="wide">
-        <a class="back-link" href={base + '/'}>
-            <ChevronLeft class="h-4 w-4" aria-hidden="true" />
-            Takaisin etusivulle
-        </a>
         <PageHeader
-            title="Suomalaisten Pistepörssi"
+            backHref={base + '/'}
+            backLabel="Takaisin etusivulle"
+            title="Suomalaisten pistepörssi"
             subtitle={`NHL-kauden ${formattedSeason} tehokkaimmat suomalaispelaajat`}
         />
 
@@ -83,128 +80,51 @@ const formattedSeason = `${seasonId.substring(0, 4)}-${seasonId.substring(6, 8)}
                 <Card padding="none" accent>
                     <DataTable
                         caption={`Suomalaisten pistepörssi ${formattedSeason}`}
-                        class="leaderboard-table w-full text-left text-sm whitespace-nowrap"
+                        class="leaderboard-table"
                         scrollClass="leaderboard-scroll-area"
                     >
                         <thead>
-                            <tr
-                                class="bg-slate-50/80 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500 font-semibold"
-                            >
-                                <th scope="col" class="px-6 py-4 w-16 text-center">#</th>
-                                <th scope="col" class="px-6 py-4">Pelaaja</th>
-                                <th scope="col" class="px-6 py-4 text-center">Joukkue</th>
-                                <th scope="col" class="px-6 py-4 text-center" title="Ottelut">GP</th
-                                >
-                                <th
-                                    scope="col"
-                                    class="px-6 py-4 text-center font-bold text-slate-700"
-                                    title="Maalit">G</th
-                                >
-                                <th
-                                    scope="col"
-                                    class="px-6 py-4 text-center font-bold text-slate-700"
-                                    title="Syötöt">A</th
-                                >
-                                <th
-                                    scope="col"
-                                    class="px-6 py-4 text-center text-base font-bold text-blue-600 bg-blue-50/30"
-                                    title="Pisteet">P</th
-                                >
-                                <th
-                                    scope="col"
-                                    class="px-6 py-4 text-center hidden md:table-cell"
-                                    title="Plus/Miinus">+/-</th
-                                >
-                                <th
-                                    scope="col"
-                                    class="px-6 py-4 text-center hidden md:table-cell"
-                                    title="Rangaistusminuutit">PIM</th
-                                >
-                                <th
-                                    scope="col"
-                                    class="px-6 py-4 text-center hidden lg:table-cell"
-                                    title="Peliaika keskimäärin">TOI/G</th
-                                >
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col" class="text-left">Pelaaja</th>
+                                <th scope="col" class="team">Joukkue</th>
+                                <th scope="col" class="points-cell" title="Pisteet">P</th>
+                                <th scope="col" title="Ottelut">O</th>
+                                <th scope="col" title="Maalit">M</th>
+                                <th scope="col" title="Syötöt">S</th>
+
+                                <th scope="col" title="Plus/miinus">+/−</th>
+                                <th scope="col" title="Rangaistusminuutit">Jäähymin</th>
+                                <th scope="col" title="Keskimääräinen peliaika">Peliaika/O</th>
                             </tr>
                         </thead>
-                        <tbody class="divide-y divide-slate-100">
+                        <tbody>
                             {#each players as player, index}
-                                <tr
-                                    class="transition-colors duration-150 hover:bg-slate-50/80 {index <
-                                    3
-                                        ? 'bg-yellow-50/30'
-                                        : ''}"
-                                >
-                                    <td class="px-6 py-4 text-center font-medium text-slate-400">
-                                        {#if index === 0}
-                                            <span
-                                                class="inline-flex h-6 w-6 items-center justify-center border border-yellow-200 bg-yellow-100 text-xs font-bold text-yellow-700"
-                                                >1</span
-                                            >
-                                        {:else if index === 1}
-                                            <span
-                                                class="inline-flex h-6 w-6 items-center justify-center border border-slate-300 bg-slate-200 text-xs font-bold text-slate-700"
-                                                >2</span
-                                            >
-                                        {:else if index === 2}
-                                            <span
-                                                class="inline-flex h-6 w-6 items-center justify-center border border-amber-200 bg-amber-100 text-xs font-bold text-amber-800"
-                                                >3</span
-                                            >
-                                        {:else}
-                                            {index + 1}
-                                        {/if}
-                                    </td>
-                                    <td class="px-6 py-4">
-                                        <div class="font-bold text-slate-900 text-base">
-                                            {player.skaterFullName}
-                                        </div>
-                                        <div class="text-xs text-slate-500 md:hidden">
-                                            {player.teamAbbrevs} • {player.positionCode}
-                                        </div>
-                                    </td>
-                                    <td class="px-6 py-4 text-center">
-                                        <div class="flex justify-center">
-                                            <TeamLogo team={player.teamAbbrevs} size="32" />
-                                        </div>
-                                    </td>
-                                    <td class="px-6 py-4 text-center text-slate-600 font-medium"
-                                        >{player.gamesPlayed}</td
+                                <tr>
+                                    <td><span class="rank">{index + 1}</span></td>
+                                    <th scope="row" class="text-left">
+                                        {player.skaterFullName}
+                                        <span class="player-meta"
+                                            >{player.teamAbbrevs} · {player.positionCode}</span
+                                        >
+                                    </th>
+                                    <td class="team"
+                                        ><TeamLogo team={player.teamAbbrevs} size="32" /></td
                                     >
-                                    <td class="px-6 py-4 text-center text-slate-700 font-semibold"
-                                        >{player.goals}</td
-                                    >
-                                    <td class="px-6 py-4 text-center text-slate-700 font-semibold"
-                                        >{player.assists}</td
-                                    >
+                                    <td class="points-cell">{player.points}</td>
+                                    <td>{player.gamesPlayed}</td>
+                                    <td>{player.goals}</td>
+                                    <td>{player.assists}</td>
+
+                                    <td>{player.plusMinus > 0 ? '+' : ''}{player.plusMinus}</td>
+                                    <td>{player.penaltyMinutes}</td>
                                     <td
-                                        class="border-x border-dotted border-slate-100 bg-blue-50/30 px-6 py-4 text-center text-lg font-bold text-blue-600"
-                                    >
-                                        {player.points}
-                                    </td>
-                                    <td
-                                        class="px-6 py-4 text-center hidden md:table-cell font-medium {player.plusMinus >
-                                        0
-                                            ? 'text-green-600'
-                                            : player.plusMinus < 0
-                                              ? 'text-red-500'
-                                              : 'text-slate-400'}"
-                                    >
-                                        {player.plusMinus > 0 ? '+' : ''}{player.plusMinus}
-                                    </td>
-                                    <td
-                                        class="px-6 py-4 text-center hidden md:table-cell text-slate-500"
-                                        >{player.penaltyMinutes}</td
-                                    >
-                                    <td
-                                        class="px-6 py-4 text-center hidden lg:table-cell text-xs tabular-nums text-slate-500"
-                                    >
-                                        {Math.floor(player.timeOnIcePerGame / 60)}:{Math.floor(
+                                        >{Math.floor(player.timeOnIcePerGame / 60)}:{Math.floor(
                                             player.timeOnIcePerGame % 60
                                         )
                                             .toString()
-                                            .padStart(2, '0')}
-                                    </td>
+                                            .padStart(2, '0')}</td
+                                    >
                                 </tr>
                             {/each}
                         </tbody>
@@ -224,4 +144,64 @@ const formattedSeason = `${seasonId.substring(0, 4)}-${seasonId.substring(6, 8)}
 </div>
 
 <style>
+.rank {
+    display: inline-grid;
+    place-items: center;
+    width: 1.65rem;
+    height: 1.65rem;
+    border-radius: var(--card-radius-sm);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--color-muted);
+}
+tr:nth-child(1) .rank {
+    color: #755100;
+    background: #fff0bd;
+}
+tr:nth-child(2) .rank {
+    color: #35435b;
+    background: #dfe8f3;
+}
+tr:nth-child(3) .rank {
+    color: #813e15;
+    background: #fbe2cd;
+}
+tbody th {
+    font-size: 0.9375rem;
+}
+.player-meta {
+    display: none;
+    color: var(--color-muted);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+td.points-cell {
+    font-size: 1rem;
+}
+@media (max-width: 767px) {
+    .team {
+        display: none;
+    }
+    .player-meta {
+        display: block;
+    }
+    .text-left {
+        position: sticky;
+        left: 0;
+        white-space: normal;
+        min-width: 8rem;
+        max-width: 9rem;
+        background: var(--color-table-head);
+        box-shadow: 1px 0 var(--color-panel-border);
+    }
+    tbody .text-left {
+        background: var(--color-panel);
+    }
+    :global(.leaderboard-table) :is(td, th) {
+        padding-inline: var(--space-2);
+    }
+    tbody th {
+        font-size: 0.875rem;
+    }
+}
 </style>

@@ -1,7 +1,6 @@
 <script>
 // @ts-nocheck
 
-import { ChevronLeft } from 'lucide-svelte'
 import { base } from '$app/paths'
 import Notice from '$lib/components/ui/Notice.svelte'
 import PageHeader from '$lib/components/ui/PageHeader.svelte'
@@ -94,20 +93,21 @@ function getPlayerSlug(player) {
 
 <div class="public-view min-h-screen">
     <PageShell width="wide">
-        <a class="back-link" href={base + '/'}>
-            <ChevronLeft class="h-4 w-4" aria-hidden="true" />
-            Takaisin etusivulle
-        </a>
-        <PageHeader title="Kaikki suomalaiset NHL-pelaajat" subtitle={`Kausi ${_formattedSeason}`}>
+        <PageHeader
+            backHref={base + '/'}
+            backLabel="Takaisin etusivulle"
+            title="Kaikki suomalaiset NHL-pelaajat"
+            subtitle={`Kausi ${_formattedSeason}`}
+        >
             <!-- Search -->
-            <div class="max-w-md mx-auto">
+            <div class="max-w-md">
                 <label class="sr-only" for="player-search">Hae pelaajaa tai joukkuetta</label>
                 <input
                     id="player-search"
                     type="text"
                     bind:value={searchTerm}
                     placeholder="Hae pelaajaa tai joukkuetta..."
-                    class="ui-control w-full border border-slate-300 bg-white/70 px-4 py-3 transition-colors focus:border-blue-700 focus:outline-none"
+                    class="ui-control w-full"
                 />
             </div>
         </PageHeader>
@@ -120,24 +120,18 @@ function getPlayerSlug(player) {
                 message="Kokeile toista pelaajan tai joukkueen nimeä."
             />
         {:else}
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <div class="directory-grid">
                 {#each filteredPlayers as player}
                     <a
                         href={`${base}/pelaajat/${getPlayerSlug(player)}`}
-                        class="player-directory-card ui-surface ui-surface--interactive group flex items-center gap-4 border border-slate-200 bg-white/60 p-6 transition-colors hover:border-blue-700 hover:bg-white"
+                        class="player-directory-card ui-surface ui-surface--interactive"
                     >
-                        <div
-                            class="flex h-16 w-16 flex-shrink-0 items-center justify-center border border-slate-200 bg-slate-50"
-                        >
-                            <TeamLogo team={player.teamAbbrevs} size="48" />
+                        <div class="team-badge">
+                            <TeamLogo team={player.teamAbbrevs} size="40" />
                         </div>
                         <div>
-                            <h3
-                                class="font-bold text-slate-900 text-lg leading-tight group-hover:text-blue-600 transition-colors"
-                            >
-                                {getPlayerName(player)}
-                            </h3>
-                            <div class="text-sm text-slate-500 mt-1">
+                            <h2>{getPlayerName(player)}</h2>
+                            <div class="view-description">
                                 {player.teamAbbrevs} • {player.positionCode}
                                 {#if player.birthDate || player.age}
                                     • {player.birthDate
@@ -145,7 +139,7 @@ function getPlayerSlug(player) {
                                         : player.age}v
                                 {/if}
                             </div>
-                            <div class="text-xs text-slate-400 mt-2">
+                            <div class="view-description">
                                 {fiGames(player.gamesPlayed)}
                             </div>
                         </div>
@@ -163,4 +157,37 @@ function getPlayerSlug(player) {
 </div>
 
 <style>
+.directory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-4);
+}
+.player-directory-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--card-padding-y) var(--card-padding-x);
+    color: var(--color-ink);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+h2 {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+}
+.player-directory-card:hover h2 {
+    text-decoration: underline;
+    color: var(--accent);
+}
+input.ui-control {
+    cursor: text;
+    font-weight: 500;
+    min-height: 2.75rem;
+    font-size: 1rem;
+}
+input::placeholder {
+    color: var(--color-muted);
+}
 </style>

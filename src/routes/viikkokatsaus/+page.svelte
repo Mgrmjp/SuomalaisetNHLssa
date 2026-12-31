@@ -1,6 +1,6 @@
 <script>
 // @ts-nocheck
-import { ChevronLeft, ChevronRight } from 'lucide-svelte'
+import { ChevronRight } from 'lucide-svelte'
 
 import { base } from '$app/paths'
 import Card from '$lib/components/ui/Card.svelte'
@@ -66,14 +66,11 @@ function formatDate(dateStr) {
     })}</script>`}
 </svelte:head>
 
-<PageShell width="content" compact>
+<PageShell width="content">
     <div class="editorial-page">
-        <a href={base + '/'} class="back-link">
-            <ChevronLeft size={16} aria-hidden="true" />
-            Takaisin etusivulle
-        </a>
-
         <PageHeader
+            backHref={base + '/'}
+            backLabel="Takaisin etusivulle"
             title="Viikkokatsaus"
             subtitle="Suomalaisten NHL-pelaajien viikon tärkeimmät tapahtumat ja tilastot."
             align="left"
@@ -101,7 +98,7 @@ function formatDate(dateStr) {
                                     </div>
                                 {/if}
                                 <div class="article-copy">
-                                    <h2>{article.title}</h2>
+                                    <h2 class="section-title">{article.title}</h2>
                                     <p class="article-meta">
                                         {formatDate(article.date)} · Viikko {article.week}
                                     </p>
@@ -118,12 +115,6 @@ function formatDate(dateStr) {
 </PageShell>
 
 <style>
-.editorial-page {
-    display: grid;
-    gap: var(--space-6);
-}
-
-.back-link:focus-visible,
 .article-link:focus-visible {
     outline: 3px solid var(--accent-glow);
     outline-offset: 3px;
@@ -157,7 +148,7 @@ function formatDate(dateStr) {
     overflow: hidden;
     flex: none;
     border: 1px solid var(--color-panel-border);
-    border-radius: 0;
+    border-radius: var(--card-radius-sm);
     background: var(--accent-ice);
     box-shadow: none;
 }
@@ -165,8 +156,7 @@ function formatDate(dateStr) {
 .article-thumbnail :global(.article-thumbnail__image) {
     width: 100%;
     height: 100%;
-    border-radius: 0 !important;
-    box-shadow: none !important;
+    border-radius: var(--card-radius-sm);
     object-fit: cover;
 }
 
@@ -176,10 +166,7 @@ function formatDate(dateStr) {
 
 h2 {
     margin: 0 0 var(--space-2);
-    color: var(--color-ink);
-    font-size: 1.2rem;
-    font-weight: 700;
-    line-height: 1.3;
+
     transition: color 0.16s ease;
 }
 

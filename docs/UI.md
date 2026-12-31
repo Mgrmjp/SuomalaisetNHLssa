@@ -19,7 +19,10 @@ Reuse these components and tokens instead of creating a second design system or 
 
 ## Layout and content
 
-- Navigation styling belongs to `NavTabs` so its surface, tab dimensions and mobile layout stay consistent across routes.
+- Use `PageShell` and `PageHeader` on secondary pages. Pass `backHref` and `backLabel` to the header so the back link, logo, title and subtitle share spacing. Avoid extra layout gaps around the header.
+- All public pages use `--page-top`. The shared design stylesheet defines the toolbar surface and dimensions for navigation and date controls. `NavTabs` owns tab layout and labels.
+- Use `section-title` and `view-description` for section headings and supporting text. Use `team-badge` for the boxed team logos in the roster and player directory.
+- Keep the player name visible while scrolling the mobile leaderboard and show points before the other statistics. Let roster names and former teams wrap.
 - Keep navigation and date controls together in the top toolbar; stack them on narrow screens. The calendar opens as an overlaid popover, with a visible close button, Escape/outside dismissal and focus return on explicit close or date selection.
 - Keep the dashboard compact and player-card-first. Use the shared rail/page-gutter variables; let wide screens show useful content.
 - Use Finnish labels and numeric dates. Preserve visible game/date context when showing yesterday's feature on today's pre-game view.

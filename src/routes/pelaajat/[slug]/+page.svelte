@@ -1,7 +1,6 @@
 <script>
 // @ts-nocheck
 
-import { ChevronLeft } from 'lucide-svelte'
 import { base } from '$app/paths'
 import Card from '$lib/components/ui/Card.svelte'
 import PageHeader from '$lib/components/ui/PageHeader.svelte'
@@ -168,11 +167,9 @@ function getPlayerSlug(p) {
 
 <div class="public-view min-h-screen">
     <PageShell width="medium">
-        <a class="back-link" href={base + '/pelaajat'}>
-            <ChevronLeft class="h-4 w-4" aria-hidden="true" />
-            Takaisin pelaajiin
-        </a>
         <PageHeader
+            backHref={base + '/pelaajat'}
+            backLabel="Takaisin pelaajiin"
             title={displayName}
             subtitle={hasSeasonStats
                 ? `Kauden ${formattedSeason} pelaajaprofiili`
@@ -182,12 +179,12 @@ function getPlayerSlug(p) {
         <!-- Player Header -->
         <div class="mb-6 sm:mb-8">
             <Card padding="none" accent>
-                <div class="bg-slate-50 p-5 sm:p-6 text-slate-900 border-b border-slate-200">
+                <div class="profile-head">
                     <div
                         class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left"
                     >
                         <div
-                            class="w-24 h-24 sm:w-32 sm:h-32 bg-slate-100 flex items-center justify-center border border-slate-200"
+                            class="ui-stat-tile w-24 h-24 sm:w-32 sm:h-32 flex items-center justify-center overflow-hidden"
                         >
                             <PlayerHeadshot
                                 playerId={player.playerId}
@@ -238,156 +235,122 @@ function getPlayerSlug(p) {
                 </div>
 
                 <!-- Stats Grid -->
-                <div class="p-4 sm:p-8">
-                    <h2 class="text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-6">
+                <div class="stats-panel">
+                    <h2 class="section-title">
                         {hasSeasonStats ? `Kauden ${formattedSeason} tilastot` : 'NHL-profiili'}
                     </h2>
                     {#if hasSeasonStats}
-                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6">
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-2xl sm:text-3xl font-bold text-gray-900">
+                        <div class="profile-stats">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.gamesPlayed}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Ottelut</div>
+                                <div class="view-description">Ottelut</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-2xl sm:text-3xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.goals}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Maalit</div>
+                                <div class="view-description">Maalit</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-2xl sm:text-3xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.assists}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Syötöt</div>
+                                <div class="view-description">Syötöt</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-100 border border-slate-200"
-                            >
-                                <div class="text-2xl sm:text-3xl font-bold text-slate-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.points}
                                 </div>
-                                <div class="text-sm text-slate-500 mt-1 font-medium">Pisteet</div>
+                                <div class="view-description">Pisteet</div>
                             </div>
                         </div>
                     {:else}
-                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6">
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-2xl sm:text-3xl font-bold text-gray-900">
+                        <div class="profile-stats">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {profileGamesPlayed ?? '-'}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">NHL-ottelut</div>
+                                <div class="view-description">NHL-ottelut</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-2xl sm:text-3xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {teamName}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Joukkue</div>
+                                <div class="view-description">Joukkue</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-2xl sm:text-3xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {position}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Pelipaikka</div>
+                                <div class="view-description">Pelipaikka</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-100 border border-slate-200"
-                            >
+                            <div class="ui-stat-tile">
                                 <div class="text-base sm:text-xl font-bold text-slate-900">
                                     {player.birthplace || 'Suomi'}
                                 </div>
-                                <div class="text-sm text-slate-500 mt-1 font-medium">
-                                    Syntymäpaikka
-                                </div>
+                                <div class="view-description">Syntymäpaikka</div>
                             </div>
                         </div>
                     {/if}
 
                     {#if hasSeasonStats && !isGoalie}
-                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 mt-3 sm:mt-4">
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                        <div class="profile-stats profile-stats--secondary">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.plusMinus > 0 ? '+' : ''}{player.plusMinus}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">+/-</div>
+                                <div class="view-description">+/−</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.penaltyMinutes || 0}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">R.min</div>
+                                <div class="view-description">Jäähymin</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.pointsPerGame?.toFixed(2) || '0.00'}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Pisteka.</div>
+                                <div class="view-description">Pisteka.</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.shootingPct
                                         ? (player.shootingPct * 100).toFixed(1) + '%'
                                         : '-'}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Laukais-%</div>
+                                <div class="view-description">Laukais-%</div>
                             </div>
                         </div>
                     {:else if hasSeasonStats}
-                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 mt-3 sm:mt-4">
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                        <div class="profile-stats profile-stats--secondary">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.saves || 0}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Torjunnat</div>
+                                <div class="view-description">Torjunnat</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.goalsAgainst || 0}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Päästetyt</div>
+                                <div class="view-description">Päästetyt</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.savePercentage
                                         ? (player.savePercentage * 100).toFixed(2) + '%'
                                         : '-'}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Torjunta-%</div>
+                                <div class="view-description">Torjunta-%</div>
                             </div>
-                            <div
-                                class="ui-stat-tile text-center p-3 sm:p-4 bg-slate-50 border border-slate-200"
-                            >
-                                <div class="text-xl sm:text-2xl font-bold text-gray-900">
+                            <div class="ui-stat-tile">
+                                <div class="stat-value">
                                     {player.gamesStarted || 0}
                                 </div>
-                                <div class="text-sm text-gray-500 mt-1">Aloitukset</div>
+                                <div class="view-description">Aloitukset</div>
                             </div>
                         </div>
                     {/if}
@@ -398,9 +361,7 @@ function getPlayerSlug(p) {
         <!-- Same Team Players (Internal Linking) -->
         {#if sameTeamPlayers.length > 0}
             <Card>
-                <h2 class="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4">
-                    Samassa joukkueessa pelaavat
-                </h2>
+                <h2 class="section-title">Samassa joukkueessa pelaavat</h2>
                 <p class="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6">
                     Muut suomalaispelaajat joukkueessa {teamFullName}:
                 </p>
@@ -408,10 +369,10 @@ function getPlayerSlug(p) {
                     {#each sameTeamPlayers as teammate}
                         <a
                             href={`${base}/pelaajat/${getPlayerSlug(teammate)}`}
-                            class="ui-surface ui-surface--interactive flex items-center gap-3 sm:gap-4 p-3 sm:p-4 border border-slate-200 hover:border-slate-400 hover:bg-slate-50 transition-all group"
+                            class="ui-surface ui-surface--interactive flex items-center gap-3 sm:gap-4 p-3 sm:p-4 group"
                         >
                             <div
-                                class="w-12 h-12 sm:w-14 sm:h-14 bg-slate-100 flex-shrink-0 overflow-hidden"
+                                class="ui-stat-tile w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 overflow-hidden"
                             >
                                 <PlayerHeadshot
                                     playerId={teammate.playerId}
@@ -453,4 +414,47 @@ function getPlayerSlug(p) {
 </div>
 
 <style>
+.stats-panel,
+.profile-head {
+    padding: var(--card-padding-y) var(--card-padding-x);
+}
+.profile-head {
+    background: var(--color-table-head);
+    border-bottom: var(--card-border);
+}
+.section-title {
+    margin-bottom: var(--space-4);
+}
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-4);
+}
+.profile-stats--secondary {
+    margin-top: var(--space-4);
+}
+.profile-stats .ui-stat-tile {
+    text-align: center;
+    overflow-wrap: anywhere;
+    padding: var(--space-3);
+    color: var(--color-ink);
+}
+.stat-value {
+    font-size: clamp(1.5rem, 3vw, 1.875rem);
+    font-weight: 700;
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+}
+.profile-stats--secondary .stat-value {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+@media (max-width: 767px) {
+    .profile-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-3);
+    }
+    .profile-stats--secondary {
+        margin-top: var(--space-3);
+    }
+}
 </style>

@@ -1,12 +1,7 @@
 /* Shared public UI. Campaign artwork keeps its own visual language. */
 :root {
-    --color-page-bg: #eef3f9;
-    --color-panel: #fcfdff;
-    --color-panel-border: #d7e0ec;
     --color-table-head: #f3f6fa;
     --color-table-hover: #f4f7fc;
-    --card-bg: var(--color-panel);
-    --card-border: 1px solid var(--color-panel-border);
     --control-height: 2.25rem;
     --control-padding: 0.45rem 0.75rem;
     --table-cell-padding: 0.7rem 0.85rem;
@@ -18,8 +13,7 @@
 
 .app-shell:not(.design-system-exempt) .ui-surface,
 .app-shell:not(.design-system-exempt) .panel,
-.app-shell:not(.design-system-exempt) .empty-state-card,
-.app-shell:not(.design-system-exempt) .date-controls__card {
+.app-shell:not(.design-system-exempt) .empty-state-card {
     background: var(--card-bg);
     border: var(--card-border);
     border-radius: var(--card-radius);
@@ -31,7 +25,7 @@
         border-color 160ms ease,
         background-color 160ms ease;
 }
-.ui-surface--interactive:hover {
+.app-shell:not(.design-system-exempt) .ui-surface--interactive:hover {
     border-color: #a9bddb;
 }
 
@@ -44,6 +38,29 @@
     :is(a, button, input, select, textarea, [tabindex]):focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
+}
+.nav-tabs-container,
+.dashboard__toolbar {
+    --toolbar-radius: 14px;
+    --toolbar-padding: var(--space-1);
+    --toolbar-control-height: 2.5rem;
+    --card-radius-sm: calc(var(--toolbar-radius) - var(--toolbar-padding) - 1px);
+}
+@media (max-width: 767px) {
+    .nav-tabs-container,
+    .dashboard__toolbar {
+        --toolbar-control-height: 2.75rem;
+    }
+}
+.nav-tabs-container .nav-tabs-list,
+.dashboard__toolbar .date-controls__card {
+    padding: var(--toolbar-padding);
+    border: 1px solid white;
+    border-radius: var(--toolbar-radius);
+    background: rgba(245, 250, 255, 0.96);
+    box-shadow:
+        0 5px 18px rgba(31, 83, 141, 0.2),
+        0 0 0 1px var(--color-panel-border);
 }
 .ui-control {
     display: inline-flex;
@@ -61,7 +78,7 @@
     line-height: 1.2;
     cursor: pointer;
 }
-.ui-control:hover:not(:disabled) {
+.ui-control:not(.ui-control--selected):hover:not(:disabled) {
     background: var(--color-table-hover);
     border-color: #a9bddb;
 }
@@ -224,17 +241,27 @@
     padding: var(--table-cell-padding);
     white-space: nowrap;
     text-align: center;
-    border-bottom: 1px solid #e6ecf3;
+    border-bottom: var(--card-border);
 }
 .ui-table thead th {
     background: var(--color-table-head);
     color: var(--color-muted);
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.035em;
 }
 .ui-table .text-left {
     text-align: left;
+}
+.team-badge {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    border: var(--card-border);
+    border-radius: var(--card-radius-sm);
+    background: white;
 }
 .ui-stat-tile {
     border-radius: var(--card-radius-sm);

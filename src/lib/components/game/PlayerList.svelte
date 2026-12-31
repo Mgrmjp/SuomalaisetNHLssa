@@ -392,6 +392,7 @@ $effect(() => {
 }
 .scoring-list__controls {
     display: flex;
+    align-items: center;
     flex-wrap: wrap;
     gap: 0.75rem;
     justify-content: flex-end;
@@ -399,7 +400,7 @@ $effect(() => {
 }
 .scoring-list__controls :global(.scoring-list__view) {
     margin-right: auto;
-    align-self: flex-end;
+    align-self: center;
 }
 .scoring-list__controls label {
     display: flex;
@@ -412,7 +413,8 @@ $effect(() => {
 .scoring-list__controls select {
     min-height: 2.5rem;
     max-width: 100%;
-    padding: 0.4rem 1.6rem 0.4rem 0.6rem;
+    padding: var(--control-padding);
+    font-size: 0.8125rem;
     border: var(--card-border);
     border-radius: var(--card-radius-sm);
     background: var(--card-bg);
@@ -424,7 +426,7 @@ $effect(() => {
 .scoring-list__section-title {
     margin: 0 0 0.75rem;
     padding-bottom: 0.5rem;
-    border-bottom: 1px solid #d5dce6;
+    border-bottom: var(--card-border);
     font-family: var(--font-display);
     font-size: 1.35rem;
     font-weight: 800;

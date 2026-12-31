@@ -1,7 +1,7 @@
 <script>
 // @ts-nocheck
 
-import { BadgeCheck, ChevronLeft } from 'lucide-svelte'
+import { BadgeCheck } from 'lucide-svelte'
 import { base } from '$app/paths'
 import Card from '$lib/components/ui/Card.svelte'
 import DataTable from '$lib/components/ui/DataTable.svelte'
@@ -51,52 +51,36 @@ const winners = _winners
 
 <div class="public-view min-h-screen">
     <PageShell width="medium">
-        <a class="back-link" href={base + '/'}>
-            <ChevronLeft class="h-4 w-4" aria-hidden="true" />
-            Takaisin etusivulle
-        </a>
         <PageHeader
+            backHref={base + '/'}
+            backLabel="Takaisin etusivulle"
             title="Suomalaiset Stanley Cup -voittajat"
             subtitle={`Yhteensä ${winners.length} suomalaista pelaajaa on voittanut himoitun Stanley Cupin.`}
         />
 
         <Card padding="none" accent>
-            <DataTable
-                caption="Suomalaisten Stanley Cup -mestaruudet"
-                class="w-full text-left border-collapse"
-            >
+            <DataTable caption="Suomalaisten Stanley Cup -mestaruudet" class="championships">
                 <thead>
-                    <tr class="bg-slate-50 border-b border-slate-200">
-                        <th scope="col" class="px-6 py-4 font-semibold text-slate-700">Pelaaja</th>
-                        <th scope="col" class="px-6 py-4 text-center font-semibold text-slate-700"
-                            >Mestaruudet</th
-                        >
-                        <th scope="col" class="px-6 py-4 font-semibold text-slate-700"
-                            >Vuodet ja Joukkueet</th
-                        >
+                    <tr>
+                        <th scope="col" class="text-left">Pelaaja</th>
+                        <th scope="col">Mestaruudet</th>
+                        <th scope="col" class="text-left">Vuodet ja joukkueet</th>
                     </tr>
                 </thead>
-                <tbody class="divide-y divide-slate-100">
+                <tbody>
                     {#each winners as winner}
-                        <tr class="hover:bg-slate-50/50 transition-colors">
-                            <td class="px-6 py-4 font-bold text-slate-900">
-                                {winner.name}
-                            </td>
-                            <td class="px-6 py-4 text-center">
+                        <tr>
+                            <th scope="row" class="text-left">{winner.name}</th>
+                            <td>
                                 <div class="flex flex-col items-center">
                                     <span
-                                        class="inline-flex h-8 w-8 items-center justify-center border
-                                            {winner.wins >= 5
-                                            ? 'border-yellow-200 bg-yellow-100 text-yellow-700'
-                                            : winner.wins > 1
-                                              ? 'border-blue-200 bg-blue-100 text-blue-700'
-                                              : 'border-slate-200 bg-slate-100 text-slate-600'}"
+                                        class="ui-stat-tile inline-flex h-8 w-8 items-center justify-center points-cell"
                                     >
                                         {winner.wins}
                                     </span>
                                     {#if winner.validation?.verified && winner.validation?.hasCup}
                                         <span
-                                            class="text-[10px] text-green-600 mt-1 flex items-center gap-0.5"
+                                            class="text-xs text-green-800 mt-1 flex items-center gap-0.5"
                                             title="Vahvistettu paikallisesta datasta"
                                         >
                                             <BadgeCheck class="w-3 h-3" aria-hidden="true" />
@@ -105,7 +89,7 @@ const winners = _winners
                                     {/if}
                                 </div>
                             </td>
-                            <td class="px-6 py-4 text-slate-600">
+                            <td class="text-left">
                                 <ul class="space-y-1">
                                     {#each winner.years as win}
                                         <li class="flex items-center gap-2">

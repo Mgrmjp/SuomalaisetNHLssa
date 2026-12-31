@@ -62,6 +62,7 @@ body {
 
     /* Single rail width for the main centered dashboard content */
     --rail-max: 1280px;
+    --page-top: var(--space-3);
     --page-gutter: clamp(1rem, 3vw, 2rem);
 
     /* Single card system — controls, data, info all share this base */
@@ -122,6 +123,7 @@ body {
     --color-ink: #0b1830;
     --color-muted: #506b90;
     --color-panel-border: #bdd8f7;
+    --card-border: 1px solid var(--color-panel-border);
     --card-radius: 16px;
     --card-radius-sm: 6px;
     --card-bg: linear-gradient(125deg, rgba(255, 255, 255, 0.94), rgba(239, 247, 255, 0.94));

@@ -48,3 +48,11 @@ Future-game previews use current-roster names and future timestamps; they do not
 Venue/city extraction currently uses schedule venue/home-team place data, with boxscore venue/location fallback and optional geocoding. There is no current `VENUE_CITY_MAP` table to maintain.
 
 Empty-net and shorthanded counts are derived in the fetcher, including play-by-play/clip-URL heuristics. Missing media fields are not proof that a special goal did not occur. Existing count detection does not establish a validated event-level video-link feature. Verify a real response/fixture before adding such links.
+
+## Recent form and point streaks
+
+The [form tracker](../src/lib/server/playerForm.ts) reads snapshots in calendar order during prerendering. The [form endpoint](../src/routes/api/player-form/[date].json/+server.ts) publishes a small JSON file for each snapshot date. The [dashboard panels](../src/lib/components/game/PlayerForm.svelte) use the selected date and show the last date with completed skater appearances.
+
+**Kuumimmat pelaajat** ranks up to five Finnish skaters by total points in their last five or ten appearances. The actual number of appearances is shown for players with fewer games. Goals and Finnish alphabetical order break ties. **Käynnissä olevat pisteputket** counts consecutive scoring appearances starting at two games. A scoreless appearance ends a streak. Players keep their history across trades.
+
+Only recorded appearances in completed NHL games count. Scratches, goalies and unfinished games are excluded. Both lists reset between seasons, preseason, regular season and playoffs. Missing snapshots can affect the totals.

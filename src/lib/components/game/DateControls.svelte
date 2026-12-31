@@ -226,17 +226,6 @@ function _handleEscape(event) {
     position: relative;
     overflow: visible;
     z-index: 10;
-    border-radius: var(--card-radius, 20px);
-    background: var(--card-bg, rgba(255, 255, 255, 0.94));
-    border: var(--card-border, 1px solid rgba(16, 24, 40, 0.08));
-    box-shadow: none;
-    backdrop-filter: none;
-    clip-path: none;
-    padding: var(--card-padding-y, 1.25rem) var(--card-padding-x, 1.5rem);
-}
-
-.date-controls__card::after {
-    display: none;
 }
 
 .date-controls__label {
@@ -401,10 +390,6 @@ function _handleEscape(event) {
 }
 
 @media (max-width: 480px) {
-    .date-controls__card {
-        padding: 0.75rem;
-    }
-
     .date-controls__label {
         margin-left: 2.9rem;
         font-size: 0.64rem;

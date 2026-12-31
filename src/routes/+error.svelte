@@ -1,7 +1,7 @@
 <script>
 // @ts-nocheck
 
-import { ChevronLeft, Home, Users } from 'lucide-svelte'
+import { Home, Users } from 'lucide-svelte'
 import { onMount } from 'svelte'
 import { base } from '$app/paths'
 import { page } from '$app/stores'
@@ -42,14 +42,11 @@ onMount(() => {
     <title>{status} - {_message} | Suomalaiset NHL:ssä</title>
 </svelte:head>
 
-<PageShell width="content" compact>
+<PageShell width="content">
     <div class="error-page">
-        <a href={base + '/'} class="back-link">
-            <ChevronLeft size={16} aria-hidden="true" />
-            Takaisin etusivulle
-        </a>
-
         <PageHeader
+            backHref={base + '/'}
+            backLabel="Takaisin etusivulle"
             title={_message}
             subtitle={status === 404
                 ? 'Peli on keskeytetty - etsimääsi sivua ei löytynyt. Kenties pelaaja on vaihdossa tai sivu on siirretty.'
@@ -83,44 +80,12 @@ onMount(() => {
 </PageShell>
 
 <style>
-.error-page {
-    display: grid;
-    gap: var(--space-6);
-}
-
-.back-link {
-    display: inline-flex;
-    width: fit-content;
-    align-items: center;
-    gap: var(--space-2);
-    color: var(--color-muted);
-    font-size: 0.875rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: color 0.16s ease;
-}
-
-.back-link:hover {
-    color: var(--accent);
-}
-
-.back-link:focus-visible,
-.error-action:focus-visible {
-    outline: 3px solid var(--accent-glow);
-    outline-offset: 3px;
-}
-
-.error-surface :global(.card) {
-    border-radius: 0 !important;
-    box-shadow: none !important;
-}
-
 .error-code {
     width: fit-content;
     margin-bottom: var(--space-6);
     padding: var(--space-3) var(--space-4);
     border: 1px solid var(--color-panel-border);
-    border-radius: 0;
+    border-radius: var(--card-radius-sm);
     background: var(--accent-ice);
     box-shadow: none;
     color: var(--accent);
@@ -144,7 +109,7 @@ onMount(() => {
     gap: var(--space-2);
     padding: 0.65rem 1rem;
     border: 1px solid var(--accent);
-    border-radius: 0;
+    border-radius: var(--card-radius-sm);
     box-shadow: none;
     font-size: 0.9rem;
     font-weight: 700;
