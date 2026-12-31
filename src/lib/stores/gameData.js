@@ -3,7 +3,7 @@ import { derived, get, readonly, writable } from 'svelte/store'
 
 import { getResultsForDate } from '$lib/services/dataService.js'
 import { StandingsService } from '$lib/services/standingsService.js'
-import { formatDate as formatDateUtil } from '$lib/utils/dateUtils.js'
+import { formatDate as formatDateUtil, isHistoricalDate } from '$lib/utils/dateUtils.js'
 import logger from '$lib/utils/logger.js'
 
 // Simple date formatting function
@@ -155,25 +155,28 @@ export const yesterdayDate = derived(currentDate, ($currentDate) => {
 // Memory Management: Store interval ID for cleanup
 let currentDateInterval = null
 let initialized = false
+let latestCompletedDate = ''
 
 /**
  * Start date loading and the minute-based refresh cycle.
- * Owned by the root layout; safe to call repeatedly. Returns a cleanup
+ * Owned by the dashboard; safe to call repeatedly. Returns a cleanup
  * function that stops the timers and allows re-initialization.
  * @returns {() => void}
  */
-export function initializeGameData() {
+export function initializeGameData(completedDate = '', initialBreaks = null) {
     if (!browser || initialized) return () => {}
     initialized = true
+    latestCompletedDate = completedDate
+    currentDate.set(new Date())
 
-    fetchBreaks()
+    if (Array.isArray(initialBreaks)) breaksStore.set(initialBreaks)
+    else fetchBreaks()
     fetchAvailableDates()
 
     // Keep currentDate current and refresh visible results every minute
     currentDateInterval = setInterval(() => {
         currentDate.set(new Date())
         refreshWhenVisible()
-        fetchAvailableDates()
     }, 60000)
     document.addEventListener('visibilitychange', refreshWhenVisible)
 
@@ -182,7 +185,8 @@ export function initializeGameData() {
 
 function refreshWhenVisible() {
     if (document.visibilityState === 'visible') {
-        refreshSelectedDate()
+        const date = get(selectedDateStore)
+        if (followsYesterday || get(errorStore) || !isHistoricalDate(date)) refreshSelectedDate()
         fetchAvailableDates()
     }
 }
@@ -195,6 +199,8 @@ export function cleanupGameData() {
     }
     if (browser) document.removeEventListener('visibilitychange', refreshWhenVisible)
     initialized = false
+    resultsRequestId++
+    isLoadingStore.set(false)
 }
 
 // Core stores
@@ -205,6 +211,8 @@ const refreshErrorStore = writable(/** @type {string|null} */ (null))
 
 // Public readonly stores
 export const selectedDate = readonly(selectedDateStore)
+const fallbackDateStore = writable('')
+export const fallbackDate = readonly(fallbackDateStore)
 export const isLoading = readonly(isLoadingStore)
 export const error = readonly(errorStore)
 export const refreshError = readonly(refreshErrorStore)
@@ -447,6 +455,16 @@ export async function loadPlayersForDate(date, { background = false } = {}) {
         return fetchedPlayers
     } catch (err) {
         if (date !== get(selectedDateStore) || requestId !== resultsRequestId) return []
+        if (
+            err.status === 404 &&
+            followsYesterday &&
+            !background &&
+            latestCompletedDate &&
+            latestCompletedDate < date &&
+            !get(currentBreak)
+        ) {
+            return await setDate(latestCompletedDate, { followYesterday: true, fallback: true })
+        }
         if (background) {
             logger.warn('Results refresh failed; retaining the last results:', err)
         } else {
@@ -473,7 +491,8 @@ export async function loadPlayersForDate(date, { background = false } = {}) {
  * @param {string} date
  * @returns {Promise<Player[]>}
  */
-export async function setDate(date, { followYesterday = false } = {}) {
+export async function setDate(date, { followYesterday = false, fallback = false } = {}) {
+    fallbackDateStore.set(fallback ? date : '')
     followsYesterday = followYesterday
     if (date !== get(selectedDateStore)) {
         players.set([])
@@ -492,7 +511,22 @@ export async function refreshSelectedDate() {
         currentDate.set(new Date())
         const date = get(selectedDateStore)
         const yesterday = get(yesterdayDate)
-        if (followsYesterday && date !== yesterday) {
+        if (get(fallbackDateStore) && !get(errorStore)) {
+            // Probe for recovery without replacing the displayed snapshot on another 404.
+            const id = resultsRequestId
+            try {
+                const snapshot = await getResultsForDate(yesterday)
+                if (id !== resultsRequestId) return
+                fallbackDateStore.set('')
+                selectedDateStore.set(yesterday)
+                players.set(snapshot.players)
+                games.set(snapshot.games)
+                errorStore.set(null)
+                refreshErrorStore.set(null)
+            } catch {
+                // The dated fallback notice stays visible until recovery.
+            }
+        } else if (followsYesterday && date !== yesterday) {
             await setDate(yesterday, { followYesterday: true })
         } else {
             await loadPlayersForDate(date, { background: true })
@@ -508,15 +542,9 @@ export async function refreshSelectedDate() {
  */
 export async function resetToDefault() {
     const yesterday = get(yesterdayDate)
-    const latestDate = get(latestPrepopulatedDate)
-
     // Reset view and calendar
     selectedViewStore.set('players')
     showCalendarView.set(false)
 
-    // Reset date (prefer yesterday, fallback to latest prepopulated)
-    const defaultDate = yesterday || latestDate
-    if (defaultDate) {
-        return await setDate(defaultDate, { followYesterday: true })
-    }
+    return await setDate(yesterday, { followYesterday: true })
 }

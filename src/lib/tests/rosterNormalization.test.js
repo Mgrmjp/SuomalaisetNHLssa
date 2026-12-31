@@ -136,3 +136,12 @@ describe('normalizeRosterData', () => {
         expect(players[0]).toMatchObject({ id: 1, team: 'CAR', is_active: false })
     })
 })
+
+it('prefers explicit team history and current assignments over old headshots', () => {
+    const headshot = 'https://assets.nhle.com/mugs/nhl/20252026/COL/1.png'
+    expect(normalizeRosterPlayer({ headshot, isActive: false, lastTeam: 'PIT' }).lastTeam).toBe(
+        'PIT'
+    )
+    expect(normalizeRosterPlayer({ headshot, isActive: false }).lastTeam).toBe('COL')
+    expect(normalizeRosterPlayer({ headshot, currentTeam: 'MTL' }).team).toBe('MTL')
+})

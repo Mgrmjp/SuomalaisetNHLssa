@@ -5,7 +5,6 @@ import { base } from '$app/paths'
 import FinnishRoster from '$lib/components/game/FinnishRoster.svelte'
 import PageHeader from '$lib/components/ui/PageHeader.svelte'
 import PageShell from '$lib/components/ui/PageShell.svelte'
-import { resetToDefault } from '$lib/stores/gameData.js'
 </script>
 
 <svelte:head>
@@ -44,7 +43,7 @@ import { resetToDefault } from '$lib/stores/gameData.js'
 
 <div class="public-view min-h-screen">
     <PageShell width="wide">
-        <a class="back-link" href={base + '/'} onclick={resetToDefault}>
+        <a class="back-link" href={base + '/'}>
             <ChevronLeft class="h-4 w-4" aria-hidden="true" />
             Takaisin etusivulle
         </a>

@@ -1,10 +1,15 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { getResultsForDate } from '../services/dataService.js'
 
-afterEach(() => vi.unstubAllGlobals())
+afterEach(() => {
+    vi.unstubAllGlobals()
+    vi.useRealTimers()
+})
 
 describe('results snapshots', () => {
     it('loads scores and players with one uncached request', async () => {
+        vi.useFakeTimers()
+        vi.setSystemTime(new Date(2026, 9, 2, 12))
         const game = { gameId: 1, homeScore: 3, awayScore: 2 }
         const fetch = vi.fn(async () => ({
             ok: true,
@@ -19,6 +24,21 @@ describe('results snapshots', () => {
         )
         expect(snapshot.games.findGameById(1)).toEqual(game)
         expect(snapshot.players[0].points).toBe(1)
+    })
+
+    it('allows the browser to cache historical requests under a stable URL', async () => {
+        vi.useFakeTimers()
+        vi.setSystemTime(new Date(2026, 9, 4, 12))
+        const fetch = vi.fn(async () => ({
+            ok: true,
+            json: async () => ({ date: '2026-10-01', players: [], games: [] }),
+        }))
+        vi.stubGlobal('fetch', fetch)
+        await getResultsForDate('2026-10-01')
+        expect(fetch).toHaveBeenCalledWith(
+            '/data/prepopulated/games/2026-10-01.json',
+            expect.objectContaining({ cache: 'default' })
+        )
     })
 
     it('rejects HTTP errors so the caller can preserve the existing snapshot', async () => {

@@ -3,7 +3,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { isProspectsPath, PROSPECTS_ENABLED, TRANSFERS_ENABLED } from '$lib/config/features.js'
 import { loadRegularSeasonStatsFromDisk } from '$lib/server/playerStats.js'
-import { correctFullName } from '$lib/utils/finnishNameUtils.js'
+import { createProfileIndex } from '$lib/server/playerProfiles.js'
 
 export const prerender = true
 
@@ -139,22 +139,6 @@ function getWeeklyReviewRoutes() {
     }
 }
 
-function nameToSlug(name) {
-    return name
-        .toLowerCase()
-        .replace(/ä/g, 'a')
-        .replace(/ö/g, 'o')
-        .replace(/å/g, 'o')
-        .replace(/\s+/g, '-')
-        .replace(/[^a-z0-9-]/g, '')
-}
-
-function getRosterName(player) {
-    const firstName = player.firstName?.default || ''
-    const lastName = player.lastName?.fi || player.lastName?.default || ''
-    return correctFullName(`${firstName} ${lastName}`.trim() || player.name)
-}
-
 function getPlayerRoutes() {
     try {
         const routes = new Map()
@@ -163,12 +147,11 @@ function getPlayerRoutes() {
         const rosterLastMod = fileLastMod(rosterPath)
         const { skaters: skatersData, goalies: goaliesData } = loadRegularSeasonStatsFromDisk()
 
+        const profiles = createProfileIndex(readJson(rosterPath))
         const allPlayers = [...skatersData, ...goaliesData]
 
         for (const player of allPlayers) {
-            const playerName = player.skaterFullName || player.goalieFullName
-            const correctedName = correctFullName(playerName)
-            const slug = nameToSlug(correctedName)
+            const slug = profiles.slugFor(player)
 
             routes.set(`/pelaajat/${slug}`, {
                 path: `/pelaajat/${slug}`,
@@ -178,9 +161,7 @@ function getPlayerRoutes() {
             })
         }
 
-        const rosterData = readJson(rosterPath)
-        for (const player of Object.values(rosterData)) {
-            const slug = nameToSlug(getRosterName(player))
+        for (const [slug, player] of profiles.bySlug) {
             const path = `/pelaajat/${slug}`
             if (!routes.has(path)) {
                 routes.set(path, {

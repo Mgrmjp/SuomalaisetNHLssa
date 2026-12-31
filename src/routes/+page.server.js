@@ -3,6 +3,7 @@ import { readdir, readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { loadPlayoffStatsFromDisk } from '$lib/server/playerStats.js'
 import { formatFinnishDateWithRelative } from '$lib/utils/dateUtils.js'
+import { isCompletedGame } from '$lib/utils/gameStateHelpers.mjs'
 import { fiGames } from '$lib/utils/finnishPlural.js'
 
 export const prerender = true
@@ -31,16 +32,20 @@ function buildDateLabel(value) {
 async function getGameDates(gamesDir) {
     const files = await readdir(gamesDir)
     const dates = []
+    let latestCompletedDate = ''
 
     for (const file of files.filter((name) => name.endsWith('.json')).sort()) {
         const content = await readFile(join(gamesDir, file), 'utf-8')
         const data = JSON.parse(content)
         if (data.games?.length > 0) {
-            dates.push(file.replace('.json', ''))
+            const date = file.replace('.json', '')
+            dates.push(date)
+            if (data.games.some((game) => isCompletedGame(game.gameState)))
+                latestCompletedDate = date
         }
     }
 
-    return dates
+    return { dates, latestCompletedDate }
 }
 
 async function loadGameData(gamesDir, date) {
@@ -99,7 +104,7 @@ export async function load() {
     }
 
     try {
-        const dates = await getGameDates(gamesDir)
+        const { dates, latestCompletedDate } = await getGameDates(gamesDir)
         const today = formatLocalDate(new Date())
         const yesterday = new Date()
         yesterday.setDate(yesterday.getDate() - 1)
@@ -107,12 +112,16 @@ export async function load() {
 
         const initialDate = dates.includes(yesterdayDate)
             ? yesterdayDate
-            : dates.filter((date) => date <= today).at(-1) || dates.at(-1) || ''
+            : latestCompletedDate ||
+              dates.filter((date) => date <= today).at(-1) ||
+              dates.at(-1) ||
+              ''
 
         const gameData = await loadGameData(gamesDir, initialDate)
 
         return {
             initialDate,
+            latestCompletedDate,
             seo: buildSeo(gameData, initialDate),
             playoffStats,
             breaks,

@@ -55,7 +55,12 @@ export function extractTeamFromHeadshot(headshot) {
  * @returns {NormalizedRosterPlayer}
  */
 export function normalizeRosterPlayer(player) {
-    const team = player.teamAbbrev || player.team || extractTeamFromHeadshot(player.headshot) || ''
+    const team =
+        player.currentTeam ||
+        player.teamAbbrev ||
+        player.team ||
+        extractTeamFromHeadshot(player.headshot) ||
+        ''
     return {
         id: player.playerId ?? player.id,
         name: player.name,
@@ -75,7 +80,11 @@ export function normalizeRosterPlayer(player) {
         is_rookie: player.isRookie ?? player.is_rookie ?? false,
         is_active: player.isActive !== false && player.is_active !== false,
         games_played: player.gamesPlayed ?? player.games_played ?? null,
-        lastTeam: player.lastTeam ?? null,
+        lastTeam:
+            player.lastTeam ||
+            ((player.isActive === false || player.is_active === false) && team && team !== 'UNKNOWN'
+                ? team
+                : null),
         headshot: player.headshot ?? null,
     }
 }

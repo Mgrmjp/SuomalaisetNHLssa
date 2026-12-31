@@ -8,7 +8,7 @@ The project uses Svelte 5 and SvelteKit 2 with the static adapter. [package.json
 
 `+page.server.js` and `+layout.server.js` modules run during prerendering. Their existence does not mean GitHub Pages hosts a running SvelteKit server. Local development does run SvelteKit's development server.
 
-The root [layout](../src/routes/+layout.svelte) owns game-data initialization and timer cleanup. The results path is:
+The [dashboard](../src/routes/+page.svelte) owns game-data initialization and timer cleanup. The results path is:
 
 ```mermaid
 flowchart LR
@@ -21,7 +21,7 @@ flowchart LR
 
 ## Dashboard data lifecycle
 
-[gameData.js](../src/lib/stores/gameData.js) owns the selected date, games, players, loading/error state and date indexes. Its default follows yesterday in the visitor's local calendar until the visitor chooses another date. The root layout starts minute-based refreshes and visibility recovery.
+[gameData.js](../src/lib/stores/gameData.js) owns the selected date, games, players, loading/error state and date indexes. Its default follows yesterday in the visitor's local calendar until the visitor chooses another date. While mounted, the dashboard refreshes recent results every minute in visible tabs and on return. Earlier selections than two days ago use the browser cache and skip automatic results polling after a successful load. If yesterday’s default snapshot returns HTTP 404 outside a break, the dashboard shows the latest completed game date from the build with a warning and checks again for yesterday. Explicit selections keep their requested date.
 
 [dataService.js](../src/lib/services/dataService.js) loads games and players from one dated snapshot, so their scores stay consistent. Failed background refreshes keep the last good results and expose a separate warning. A response for a previous selection must not overwrite a newer selected date.
 

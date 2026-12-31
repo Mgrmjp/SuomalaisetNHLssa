@@ -134,11 +134,18 @@ async function fetchNHLData(url, attempt = 0) {
 
 // Track if we've warned about OpenAI key
 let openaiWarned = false
+const nameCorrections = new Map()
 
 /**
  * Correct Finnish name using OpenAI
  */
-async function correctNameWithOpenAI(name) {
+function correctNameWithOpenAI(name) {
+    // Share in-flight requests and pattern fallbacks for this collection run.
+    if (!nameCorrections.has(name)) nameCorrections.set(name, requestNameCorrection(name))
+    return nameCorrections.get(name)
+}
+
+async function requestNameCorrection(name) {
     // Verified spelling: Finnish nationality does not imply Finnish diacritics.
     if (name === 'Maccelli' || name === 'Mäccelli') return 'Maccelli'
 
@@ -154,6 +161,7 @@ async function correctNameWithOpenAI(name) {
     try {
         const response = await fetch('https://api.openai.com/v1/chat/completions', {
             method: 'POST',
+            signal: AbortSignal.timeout(5000),
             headers: {
                 'Content-Type': 'application/json',
                 Authorization: `Bearer ${apiKey}`,

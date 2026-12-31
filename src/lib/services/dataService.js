@@ -5,6 +5,7 @@
 
 import { base } from '$app/paths'
 import { isValidDateFormat } from '$lib/api/nhlApi.js'
+import { isHistoricalDate } from '$lib/utils/dateUtils.js'
 import { fetchWithTimeout } from '$lib/utils/apiHelpers.js'
 import { recoverDelayedResults } from './finalScoreRecovery.js'
 
@@ -26,12 +27,15 @@ import { recoverDelayedResults } from './finalScoreRecovery.js'
  */
 export async function getResultsForDate(date) {
     if (!isValidDateFormat(date)) throw new Error('Invalid results date')
-    const response = await fetchWithTimeout(
-        `${base}/data/prepopulated/games/${date}.json?t=${Date.now()}`,
-        10000,
-        { cache: 'no-store' }
-    )
-    if (!response.ok) throw new Error(`Could not load results: HTTP ${response.status}`)
+    const historical = isHistoricalDate(date)
+    const url = `${base}/data/prepopulated/games/${date}.json`
+    const response = await fetchWithTimeout(historical ? url : `${url}?t=${Date.now()}`, 10000, {
+        cache: historical ? 'default' : 'no-store',
+    })
+    if (!response.ok)
+        throw Object.assign(new Error(`Could not load results: HTTP ${response.status}`), {
+            status: response.status,
+        })
     const data = await response.json()
     if (data.date !== date || !Array.isArray(data.games) || !Array.isArray(data.players)) {
         throw new Error('Incomplete results snapshot')

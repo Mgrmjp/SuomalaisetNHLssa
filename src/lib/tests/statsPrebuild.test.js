@@ -105,3 +105,24 @@ it.each(['', 'test-key'])(
         expect(fetch).not.toHaveBeenCalled()
     }
 )
+
+it('bounds AI requests and reuses failed corrections during prebuild', async () => {
+    const source = readFileSync(
+        join(process.cwd(), 'scripts/prebuild/fetch-player-stats.cjs'),
+        'utf8'
+    )
+    const fetch = vi.fn(async () => ({ ok: false, status: 503 }))
+    const timeout = vi.fn()
+    const correct = runInNewContext(`${source}\ncorrectNameWithOpenAI`, {
+        module: { exports: {} },
+        require: requireNodeModule,
+        process: { cwd: () => '/nonexistent-name-test', env: { OPENAI_API_KEY: 'test' } },
+        console: { log() {}, warn() {}, error() {} },
+        fetch,
+        AbortSignal: { timeout },
+    })
+    expect(await correct('Test')).toBe('Test')
+    expect(await correct('Test')).toBe('Test')
+    expect(fetch).toHaveBeenCalledOnce()
+    expect(timeout).toHaveBeenCalledWith(5000)
+})

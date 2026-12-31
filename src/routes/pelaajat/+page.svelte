@@ -10,7 +10,7 @@ import TeamLogo from '$lib/components/ui/TeamLogo.svelte'
 import ViewMetadata from '$lib/components/ui/ViewMetadata.svelte'
 import ViewState from '$lib/components/ui/ViewState.svelte'
 import { calculateAge } from '$lib/utils/dateUtils.js'
-import { correctFullName } from '$lib/utils/finnishNameUtils.js'
+import { correctFullName, nameToSlug } from '$lib/utils/finnishNameUtils.js'
 import { fiGames } from '$lib/utils/finnishPlural.js'
 
 /** @type {{ data: { skaters: any[], goalies: any[], seasonId: string, error: string | null, updatedAt: string | null } }} */
@@ -42,19 +42,8 @@ function getPlayerName(player) {
     return correctFullName(player.skaterFullName || player.goalieFullName)
 }
 
-// Helper to convert name to URL-friendly slug
-function nameToSlug(name) {
-    return name
-        .toLowerCase()
-        .replace(/ä/g, 'a')
-        .replace(/ö/g, 'o')
-        .replace(/å/g, 'o')
-        .replace(/\s+/g, '-')
-        .replace(/[^a-z0-9-]/g, '')
-}
-
 function getPlayerSlug(player) {
-    return nameToSlug(getPlayerName(player))
+    return player.profileSlug ?? nameToSlug(getPlayerName(player))
 }
 </script>
 

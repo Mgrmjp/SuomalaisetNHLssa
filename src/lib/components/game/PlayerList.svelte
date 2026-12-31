@@ -12,6 +12,7 @@ import {
     currentBreak,
     currentDate,
     error,
+    fallbackDate,
     games,
     isLoading,
     players,
@@ -175,7 +176,7 @@ const relatedGamesLabel =
 
 // Keep the roster-based schedule current even if the page stays open overnight.
 $effect(() => {
-    const needsSchedule = !hasAnyPlayers && !isBreak
+    const needsSchedule = !loadingResults && !$error && !hasAnyPlayers && !isBreak
     scheduleRefreshMinute
     if (!needsSchedule) return
     const controller = new AbortController()
@@ -214,11 +215,28 @@ async function loadFallbackNews(selectedDateValue, variant) {
 
 $effect(() => {
     scheduleRefreshMinute
+    if (loadingResults || $error || hasAnyPlayers) {
+        newsLookupToken++
+        fallbackNews = []
+        return
+    }
     loadFallbackNews($selectedDate, emptyStateVariant)
 })
 </script>
 
-{#if $refreshError && !$isLoading && !$error}
+{#if $fallbackDate && !$isLoading && !$error}
+    <Notice variant="recovery">
+        <span
+            >Eilisen tulokset eivät ole saatavilla. Näytetään viimeisimmät tulokset päivältä {$fallbackDate
+                .split('-')
+                .reverse()
+                .join('.')}.</span
+        >
+        {#snippet actions()}
+            <Button onclick={refreshSelectedDate}>Yritä uudelleen</Button>
+        {/snippet}
+    </Notice>
+{:else if $refreshError && !$isLoading && !$error}
     <Notice variant="recovery">
         <span>Päivitys epäonnistui. Näytetään viimeisimmät tulokset.</span>
         {#snippet actions()}

@@ -12,7 +12,7 @@ import { normalizeRosterData } from '$lib/utils/rosterNormalization.js'
 import teamMapping from '$lib/utils/teamMapping.js'
 
 // State
-let _players = $state([])
+let _activeCount = $state(0)
 let _teamsMap = $state(new Map())
 let _inactivePlayers = $state([])
 let _loading = $state(true)
@@ -68,23 +68,8 @@ async function loadFinnishRoster() {
 
         _teamsMap = sortedTeams
 
-        const inactiveWithLastTeam = await Promise.all(
-            inactive.map((player) => {
-                if (
-                    player.team_abbrev &&
-                    player.team_abbrev !== 'UNKNOWN' &&
-                    player.team_abbrev !== ''
-                ) {
-                    return { ...player, last_team: player.team_abbrev }
-                }
-                return { ...player, last_team: player.lastTeam || null }
-            })
-        )
-
-        _inactivePlayers = inactiveWithLastTeam.sort(
-            (a, b) => (b.games_played ?? 0) - (a.games_played ?? 0)
-        )
-        _players = playerList
+        _inactivePlayers = inactive.sort((a, b) => (b.games_played ?? 0) - (a.games_played ?? 0))
+        _activeCount = playerList.length - inactive.length
     } catch (err) {
         console.error('Error loading Finnish roster:', err)
         _error = 'Pelaajaluettelon lataaminen epäonnistui'
@@ -145,8 +130,7 @@ function _formatBirthDate(dateStr) {
         <div class="roster-header mb-8">
             <h2 class="text-2xl font-bold text-gray-900 mb-2">Suomalaiset NHL-pelaajat</h2>
             <p class="text-gray-600">
-                Yhteensä {_players.length} suomalaista pelaajaa NHL:ssä (pelaamattomat ja loukkaantuneet
-                eivät mukana)
+                NHL-joukkueissa on yhteensä {_activeCount} aktiivista suomalaispelaajaa.
             </p>
         </div>
 
@@ -209,8 +193,8 @@ function _formatBirthDate(dateStr) {
                             <span class="player-position">{player.position || '-'}</span>
                             <span class="player-gp">{player.games_played ?? '-'}</span>
                             <span class="player-team">
-                                {#if player.last_team && player.last_team !== 'UNKNOWN'}
-                                    {teamMapping[player.last_team] || player.last_team}
+                                {#if player.lastTeam && player.lastTeam !== 'UNKNOWN'}
+                                    {teamMapping[player.lastTeam] || player.lastTeam}
                                 {:else}
                                     Ei NHL:ssa
                                 {/if}

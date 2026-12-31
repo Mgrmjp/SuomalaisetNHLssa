@@ -310,3 +310,11 @@ export function formatDate(date) {
     const day = String(d.getDate()).padStart(2, '0')
     return `${year}-${month}-${day}`
 }
+
+// Keep the last two days fresh for delayed finals and stat corrections.
+/** @param {string} date */
+export function isHistoricalDate(date, now = new Date()) {
+    const cutoff = new Date(now)
+    cutoff.setDate(cutoff.getDate() - 2)
+    return date < formatDate(cutoff)
+}

@@ -2,22 +2,18 @@
 // @ts-nocheck
 import '../app.css'
 import { onMount } from 'svelte'
-import { base } from '$app/paths'
 import { page } from '$app/stores'
 import ErrorBoundary from '$lib/components/ui/ErrorBoundary.svelte'
 import SiteNotices from '$lib/components/ui/SiteNotices.svelte'
 import VerticalAd from '$lib/components/ui/VerticalAd.svelte'
 import VerticalAdLeft from '$lib/components/ui/VerticalAdLeft.svelte'
 import siteNotices from '$lib/config/site-notices.json'
-import { initializeGameData } from '$lib/stores/gameData.js'
 
 const { children } = $props()
 let previewNotices = $state(false)
 
-// Own the app-wide data lifecycle: start on mount, stop on dispose.
 onMount(() => {
     previewNotices = ['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname)
-    return initializeGameData()
 })
 
 const _siteUrl = 'https://suomalaisetnhlssa.fi'
@@ -66,8 +62,6 @@ const _isDesignSystemExempt = $derived($page.route.id === '/ads')
     <!-- Hreflang for international Finnish speakers (dynamic per page) -->
     <link rel="alternate" hreflang="fi" href={_canonicalUrl} />
     <link rel="alternate" hreflang="x-default" href={_canonicalUrl} />
-
-    <link rel="icon" type="image/svg+xml" href={base + '/logo.svg?v=2'} sizes="any" />
 
     <!-- Note: Google Fonts loaded in app.html with async pattern -->
 

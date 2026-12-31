@@ -23,6 +23,7 @@ import TeamLogo from '$lib/components/ui/TeamLogo.svelte'
 import {
     followsDefaultDate,
     games,
+    initializeGameData,
     isLoading,
     players,
     resetToDefault,
@@ -135,6 +136,7 @@ function formatSavePct(value) {
 }
 
 onMount(() => {
+    const cleanup = initializeGameData(data.latestCompletedDate, data.breaks)
     const requested = new URL(window.location.href).searchParams.get('date')
     const parsed =
         requested && /^\d{4}-\d{2}-\d{2}$/.test(requested)
@@ -147,7 +149,7 @@ onMount(() => {
             requested &&
         parsed <= new Date()
     if (valid) setDate(requested)
-    else if (!$selectedDate) resetToDefault()
+    else resetToDefault()
     function syncDateToUrl(date) {
         if (!date) return
         const url = new URL(window.location.href)
@@ -174,6 +176,7 @@ onMount(() => {
     return () => {
         clearTimeout(timer)
         unsubscribe()
+        cleanup()
     }
 })
 </script>

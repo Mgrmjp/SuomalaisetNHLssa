@@ -62,8 +62,12 @@ try {
                     await page.waitForFunction(() => !document.querySelector('.card--skeleton'), {
                         timeout: 20000,
                     })
-                if (path === '/joukkueet/')
+                if (path === '/joukkueet/') {
                     await page.waitForSelector('.team-card', { timeout: 10000 })
+                    const count = await page.$$eval('.team-card .player-row', (rows) => rows.length)
+                    const summary = await page.$eval('.roster-header p', (node) => node.textContent)
+                    assert(summary.includes(` ${count} aktiivista`))
+                }
                 const geometry = await page.evaluate(() => ({
                     width: document.documentElement.clientWidth,
                     scrollWidth: document.documentElement.scrollWidth,
@@ -275,8 +279,12 @@ try {
         const pendingResults = new Promise((resolve) => {
             releaseResults = resolve
         })
+        const fallbackRequests = []
         await loadingPage.setRequestInterception(true)
         loadingPage.on('request', async (request) => {
+            if (/\/data\/(daily-news|upcoming-finnish-games)\.json/.test(request.url())) {
+                fallbackRequests.push(request.url())
+            }
             if (request.url().includes(`/data/prepopulated/games/${gameDate}.json`)) {
                 await pendingResults
             }
@@ -319,6 +327,7 @@ try {
         releaseResults()
         await loadingPage.waitForSelector('.scoring-list__grid .game-player-card')
         assert.equal(await loadingPage.$('.card--skeleton'), null)
+        assert.deepEqual(fallbackRequests, [])
         await loadingPage.close()
     }
     console.log('PASS initial/loading skeleton cards, responsive layout and reduced motion')
@@ -326,6 +335,18 @@ try {
     // The date picker stays compact and historical game cards remain interactive.
     for (const width of [375, 768, 1440]) {
         const dashboard = await browser.newPage()
+        // Keep the fixture in the recent-results window for the visibility retry test.
+        await dashboard.evaluateOnNewDocument((date) => {
+            const now = new Date(`${date}T12:00:00`).getTime()
+            window.Date = class extends Date {
+                constructor(...args) {
+                    super(...(args.length ? args : [now]))
+                }
+                static now() {
+                    return now
+                }
+            }
+        }, gameDate)
         await dashboard.setViewport({ width, height: 960 })
         await visit(dashboard, `/?date=${gameDate}`)
         await dashboard.click('[aria-label="Avaa kalenteri"]')

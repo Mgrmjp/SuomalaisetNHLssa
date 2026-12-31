@@ -1,3 +1,4 @@
+import { createProfileIndex } from '$lib/server/playerProfiles.js'
 import {
     fetchRegularSeasonStats,
     getCurrentSeasonId,
@@ -14,10 +15,13 @@ import {
 function augmentPlayersWithRoster(skatersData, goaliesData) {
     try {
         const rosterData = loadRosterLookupFromDisk()
+        const profiles = createProfileIndex(rosterData)
+        /** @param {any} player */
+        const addSlug = (player) => ({ ...player, profileSlug: profiles.slugFor(player) })
 
         return {
-            skaters: mergeRosterInfo(skatersData, rosterData),
-            goalies: mergeRosterInfo(goaliesData, rosterData),
+            skaters: mergeRosterInfo(skatersData, rosterData).map(addSlug),
+            goalies: mergeRosterInfo(goaliesData, rosterData).map(addSlug),
         }
     } catch (rosterError) {
         console.warn('Failed to load roster info for list augmentation:', rosterError)

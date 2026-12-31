@@ -9,7 +9,7 @@ import PageShell from '$lib/components/ui/PageShell.svelte'
 import PlayerHeadshot from '$lib/components/ui/PlayerHeadshot.svelte'
 import ViewMetadata from '$lib/components/ui/ViewMetadata.svelte'
 import { calculateAge } from '$lib/utils/dateUtils.js'
-import { correctFullName } from '$lib/utils/finnishNameUtils.js'
+import { correctFullName, nameToSlug } from '$lib/utils/finnishNameUtils.js'
 import { fiAssists, fiGames, fiGoals, fiPoints } from '$lib/utils/finnishPlural.js'
 import { jsonLdScript } from '$lib/utils/jsonLd.js'
 
@@ -70,17 +70,6 @@ function getTeamFullName(abbrev) {
     return teamNames[abbrev] || abbrev
 }
 
-// Helper to convert name to URL-friendly slug
-function nameToSlug(name) {
-    return name
-        .toLowerCase()
-        .replace(/ä/g, 'a')
-        .replace(/ö/g, 'o')
-        .replace(/å/g, 'o')
-        .replace(/\s+/g, '-')
-        .replace(/[^a-z0-9-]/g, '')
-}
-
 const teamFullName = $derived(getTeamFullName(teamName))
 const pageTitle = $derived(
     hasSeasonStats
@@ -115,7 +104,7 @@ function getPlayerName(p) {
 }
 
 function getPlayerSlug(p) {
-    return nameToSlug(getPlayerName(p))
+    return p.profileSlug ?? nameToSlug(getPlayerName(p))
 }
 </script>
 
