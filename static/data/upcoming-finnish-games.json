@@ -1,98 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:29:01Z",
+  "updatedAt": "2027-01-02T13:02:06Z",
   "games": [
-    {
-      "gameId": 2026020650,
-      "startTime": "2027-01-01T19:00:00Z",
-      "awayTeam": "FLA",
-      "homeTeam": "NSH",
-      "finnishPlayers": [
-        {
-          "name": "Aleksander Barkov",
-          "team": "FLA"
-        },
-        {
-          "name": "Anton Lundell",
-          "team": "FLA"
-        },
-        {
-          "name": "Eetu Luostarinen",
-          "team": "FLA"
-        },
-        {
-          "name": "Niko Mikkola",
-          "team": "FLA"
-        },
-        {
-          "name": "Justus Annunen",
-          "team": "NSH"
-        },
-        {
-          "name": "Juuse Saros",
-          "team": "NSH"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020651,
-      "startTime": "2027-01-01T20:00:00Z",
-      "awayTeam": "BOS",
-      "homeTeam": "CHI",
-      "finnishPlayers": [
-        {
-          "name": "Henri Jokiharju",
-          "team": "BOS"
-        },
-        {
-          "name": "Teuvo Teravainen",
-          "team": "CHI"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020652,
-      "startTime": "2027-01-01T21:00:00Z",
-      "awayTeam": "NJD",
-      "homeTeam": "ANA",
-      "finnishPlayers": [
-        {
-          "name": "Mikael Granlund",
-          "team": "ANA"
-        },
-        {
-          "name": "Ville Husso",
-          "team": "ANA"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020653,
-      "startTime": "2027-01-01T21:00:00Z",
-      "awayTeam": "PHI",
-      "homeTeam": "SJS",
-      "finnishPlayers": [
-        {
-          "name": "Rasmus Ristolainen",
-          "team": "PHI"
-        }
-      ]
-    },
-    {
-      "gameId": 2026020654,
-      "startTime": "2027-01-01T23:00:00Z",
-      "awayTeam": "MIN",
-      "homeTeam": "PIT",
-      "finnishPlayers": [
-        {
-          "name": "Olli Määttä",
-          "team": "MIN"
-        },
-        {
-          "name": "Ville Koivunen",
-          "team": "PIT"
-        }
-      ]
-    },
     {
       "gameId": 2026020656,
       "startTime": "2027-01-02T18:00:00Z",
@@ -146,6 +54,90 @@
         {
           "name": "Ukko-Pekka Luukkonen",
           "team": "BUF"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020658,
+      "startTime": "2027-01-03T00:00:00Z",
+      "awayTeam": "OTT",
+      "homeTeam": "WSH",
+      "finnishPlayers": [
+        {
+          "name": "Nikolas Matinpalo",
+          "team": "OTT"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020659,
+      "startTime": "2027-01-03T00:00:00Z",
+      "awayTeam": "NSH",
+      "homeTeam": "CAR",
+      "finnishPlayers": [
+        {
+          "name": "Justus Annunen",
+          "team": "NSH"
+        },
+        {
+          "name": "Juuse Saros",
+          "team": "NSH"
+        },
+        {
+          "name": "Jesperi Kotkaniemi",
+          "team": "CAR"
+        },
+        {
+          "name": "Juuso Välimäki",
+          "team": "CAR"
+        },
+        {
+          "name": "Sebastian Aho",
+          "team": "CAR"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020660,
+      "startTime": "2027-01-03T00:00:00Z",
+      "awayTeam": "BOS",
+      "homeTeam": "CBJ",
+      "finnishPlayers": [
+        {
+          "name": "Henri Jokiharju",
+          "team": "BOS"
+        },
+        {
+          "name": "Mikael Pyyhtia",
+          "team": "CBJ"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020661,
+      "startTime": "2027-01-03T00:00:00Z",
+      "awayTeam": "STL",
+      "homeTeam": "MIN",
+      "finnishPlayers": [
+        {
+          "name": "Aleksanteri Kaskimaki",
+          "team": "STL"
+        },
+        {
+          "name": "Olli Määttä",
+          "team": "MIN"
+        }
+      ]
+    },
+    {
+      "gameId": 2026020663,
+      "startTime": "2027-01-03T00:00:00Z",
+      "awayTeam": "TOR",
+      "homeTeam": "SJS",
+      "finnishPlayers": [
+        {
+          "name": "Aatu Raty",
+          "team": "TOR"
         }
       ]
     }
